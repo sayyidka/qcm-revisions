@@ -1,4 +1,4 @@
-import type { Matiere, Question, Reglages, Serie, TypeQuestion } from './types'
+import type { Matiere, Question, Reglages, Serie, Source, TypeQuestion } from './types'
 
 export const LIBELLES: Record<TypeQuestion, string> = {
   unique: 'Une seule réponse',
@@ -43,8 +43,25 @@ export function creerSerie(questions: readonly Question[], nombre = 0): Serie {
   }
 }
 
+/** « page 3 », « pages 3 et 4 », « pages 3 à 5 », « pages 3, 7 à 9 et 12 ». */
 export function textePages(pages: readonly number[]): string {
-  if (pages.length === 1) return `page ${pages[0]}`
-  if (pages.length === 2) return `pages ${pages[0]} et ${pages[1]}`
-  return `pages ${pages[0]} à ${pages[pages.length - 1]}`
+  const blocs: number[][] = []
+  for (const page of pages) {
+    const bloc = blocs.at(-1)
+    if (bloc && page === bloc.at(-1)! + 1) bloc.push(page)
+    else blocs.push([page])
+  }
+  const textes = blocs.flatMap((b) => (b.length > 2 ? `${b[0]} à ${b.at(-1)}` : b.map(String)))
+  const fin = textes.pop()
+  return `page${pages.length > 1 ? 's' : ''} ${textes.length ? `${textes.join(', ')} et ${fin}` : fin}`
+}
+
+export function sourcesDe(matiere: Matiere, question: Question): Source[] {
+  if (question.sources) return question.sources
+  const cours = matiere.cours.find((c) => c.id === question.cours)
+  return [{ fichier: cours!.fichier!, pages: question.pages! }]
+}
+
+export function texteSources(sources: readonly Source[]): string {
+  return sources.map((s) => `${s.fichier}, ${textePages(s.pages)}`).join(' ; ')
 }

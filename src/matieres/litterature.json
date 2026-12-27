@@ -7,7 +7,7 @@
     "multiple": "Plusieurs bonnes réponses",
     "vrai_faux": "Vrai ou faux"
   },
-  "nombre_questions": 310,
+  "nombre_questions": 370,
   "cours": [
     {
       "id": 1,
@@ -68,6 +68,20 @@
         "Réappropriation et distanciation"
       ],
       "nombre_questions": 30
+    },
+    {
+      "id": 5,
+      "titre": "Préparer l’examen écrit : repères, notions et liens",
+      "transversal": true,
+      "themes": [
+        "Chronologie",
+        "Causes et conséquences",
+        "Notions",
+        "Liens entre auteurs",
+        "Citations critiques",
+        "Méthode de recherche"
+      ],
+      "nombre_questions": 60
     }
   ],
   "questions": [
@@ -10018,6 +10032,3176 @@
       "pages": [
         10,
         11
+      ]
+    },
+    {
+      "id": "lit-c5-001",
+      "cours": 5,
+      "theme": "Chronologie",
+      "type": "unique",
+      "question": "Dans quel ordre se succèdent ces étapes de la carrière de Maroun Naqqash ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Al-Bakhil, Abou Hassan al-Moughaffal, Al-Salit al-Hasud, retour au commerce"
+        },
+        {
+          "id": "b",
+          "texte": "Abou Hassan al-Moughaffal, Al-Bakhil, Al-Salit al-Hasud, retour au commerce"
+        },
+        {
+          "id": "c",
+          "texte": "Al-Bakhil, Al-Salit al-Hasud, retour au commerce, Abou Hassan al-Moughaffal"
+        },
+        {
+          "id": "d",
+          "texte": "Al-Salit al-Hasud, Al-Bakhil, retour au commerce, Abou Hassan al-Moughaffal"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Al-Bakhil date de 1847, Abou Hassan al-Moughaffal de 1850 et Al-Salit al-Hasud de 1853. Déçu par ses contemporains, Naqqash reprend ensuite ses activités commerciales et meurt en 1855.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            8,
+            32,
+            40
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-002",
+      "cours": 5,
+      "theme": "Chronologie",
+      "type": "unique",
+      "question": "Dans quel ordre apparaissent ces étapes de l’œuvre de Tawfiq al-Hakim ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Théâtre de l’esprit, al-Safqa, Ô toi qui grimpes à l’arbre, Qalibuna al-masrahi"
+        },
+        {
+          "id": "b",
+          "texte": "Théâtre de l’esprit, Ô toi qui grimpes à l’arbre, al-Safqa, Qalibuna al-masrahi"
+        },
+        {
+          "id": "c",
+          "texte": "Al-Safqa, théâtre de l’esprit, Qalibuna al-masrahi, Ô toi qui grimpes à l’arbre"
+        },
+        {
+          "id": "d",
+          "texte": "Qalibuna al-masrahi, al-Safqa, théâtre de l’esprit, Ô toi qui grimpes à l’arbre"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le théâtre de l’esprit naît à partir de 1933, al-Safqa paraît en 1956, Ô toi qui grimpes à l’arbre en 1962 et Qalibuna al-masrahi en 1967.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            11,
+            12,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-003",
+      "cours": 5,
+      "theme": "Chronologie",
+      "type": "unique",
+      "question": "Quel est l’ordre chronologique de ces étapes de la diffusion de Molière au Proche-Orient ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Traduction arménienne du Médecin malgré lui, représentations rapportées par Galland, Al-Bakhil, versions de Safvet Bey"
+        },
+        {
+          "id": "b",
+          "texte": "Versions de Safvet Bey, représentations rapportées par Galland, traduction arménienne du Médecin malgré lui, Al-Bakhil"
+        },
+        {
+          "id": "c",
+          "texte": "Représentations rapportées par Galland, traduction arménienne du Médecin malgré lui, versions de Safvet Bey, Al-Bakhil"
+        },
+        {
+          "id": "d",
+          "texte": "Représentations rapportées par Galland, Al-Bakhil, traduction arménienne du Médecin malgré lui, versions de Safvet Bey"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Galland témoigne en 1672, la traduction arménienne date de 1813, les versions de Safvet Bey de 1845 et Al-Bakhil de 1847.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            4,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-004",
+      "cours": 5,
+      "theme": "Chronologie",
+      "type": "unique",
+      "question": "Dans quel ordre la scène des mains de l’avare passe-t-elle d’une œuvre à l’autre ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Naqqash, Molière, Plaute"
+        },
+        {
+          "id": "b",
+          "texte": "Plaute, Molière, Naqqash"
+        },
+        {
+          "id": "c",
+          "texte": "Molière, Plaute, Naqqash"
+        },
+        {
+          "id": "d",
+          "texte": "Plaute, Naqqash, Molière"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "La scène existe dans l’Aulularia de Plaute, puis dans L’Avare de Molière (1668), et enfin dans Al-Bakhil (1847). Le Caragueuse l’a aussi rendue familière au public ottoman.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            8,
+            15,
+            22,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-005",
+      "cours": 5,
+      "theme": "Chronologie",
+      "type": "unique",
+      "question": "Selon Tawfiq al-Hakim, quelles phases l’art dramatique égyptien a-t-il traversées ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La composition originale, puis la traduction, puis l’adaptation et l’imitation"
+        },
+        {
+          "id": "b",
+          "texte": "La composition originale, puis l’adaptation et l’imitation, puis la traduction"
+        },
+        {
+          "id": "c",
+          "texte": "La traduction, puis l’adaptation et l’imitation, puis la composition originale"
+        },
+        {
+          "id": "d",
+          "texte": "L’adaptation et l’imitation, puis la composition originale, puis la traduction"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Pour al-Hakim, tout art commence par la traduction et l’imitation avant d’aboutir à l’originalité et à la créativité.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-006",
+      "cours": 5,
+      "theme": "Chronologie",
+      "type": "unique",
+      "question": "Combien d’années séparent Al-Bakhil de Naqqash de Qalibuna al-masrahi d’al-Hakim ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Plus de 150 ans"
+        },
+        {
+          "id": "b",
+          "texte": "Environ 90 ans"
+        },
+        {
+          "id": "c",
+          "texte": "120 ans"
+        },
+        {
+          "id": "d",
+          "texte": "Environ 60 ans"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Al-Bakhil est joué en 1847 et Qalibuna al-masrahi paraît en 1967. Ces deux dates encadrent plus d’un siècle de recherche d’un théâtre arabe.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-007",
+      "cours": 5,
+      "theme": "Chronologie",
+      "type": "multiple",
+      "question": "Quelles œuvres datent de 1847 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La pièce d’Abraham Daninos située à Tiryaq"
+        },
+        {
+          "id": "b",
+          "texte": "Al-Bakhil de Maroun Naqqash"
+        },
+        {
+          "id": "c",
+          "texte": "Abou Hassan al-Moughaffal de Maroun Naqqash"
+        },
+        {
+          "id": "d",
+          "texte": "Haroun al-Rashid d’Ahmed Abou Khalil al-Qabbani"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b"
+      ],
+      "explication": "Al-Bakhil et la pièce de Daninos sont de 1847. Abou Hassan al-Moughaffal est présenté en 1850 et la pièce d’al-Qabbani est écrite en 1865.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-008",
+      "cours": 5,
+      "theme": "Chronologie",
+      "type": "multiple",
+      "question": "Quels événements ont lieu dans la seconde moitié du 19e siècle ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "L’enquête de Thalasso sur le Caragueuse"
+        },
+        {
+          "id": "b",
+          "texte": "La première représentation d’Al-Bakhil"
+        },
+        {
+          "id": "c",
+          "texte": "La pièce d’al-Qabbani sur Haroun al-Rashid"
+        },
+        {
+          "id": "d",
+          "texte": "La parution de Voyage en Orient de Nerval, selon la date du cours"
+        },
+        {
+          "id": "e",
+          "texte": "La publication d’al-Safqa par al-Hakim"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explication": "Le cours date le texte de Nerval de 1851, la pièce d’al-Qabbani de 1865 et l’enquête de Thalasso de 1888. Al-Bakhil est de 1847, al-Safqa de 1956.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            3,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-009",
+      "cours": 5,
+      "theme": "Chronologie",
+      "type": "vrai_faux",
+      "question": "Les pièces d’ombres d’Al-Mausili sont postérieures aux premières représentations de Molière à Istanbul.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Al-Mausili a vécu de 1248 à 1311. Molière est joué à Istanbul en 1672, plus de trois siècles après.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            14
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-010",
+      "cours": 5,
+      "theme": "Chronologie",
+      "type": "vrai_faux",
+      "question": "Al-Bakhil est joué avant la description du karagöz par Nerval, que le cours date de 1851.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Al-Bakhil est de 1847. La naissance du théâtre arabe moderne et les récits de voyage sur le karagöz sont donc presque contemporains.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-011",
+      "cours": 5,
+      "theme": "Causes et conséquences",
+      "type": "unique",
+      "question": "Quelle est la conséquence du choix d’un sujet déjà connu par le Caragueuse pour Al-Bakhil ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La pièce perd son intérêt moral et ne garde que ses effets comiques"
+        },
+        {
+          "id": "b",
+          "texte": "Le genre nouveau devient plus facile à accepter pour le public"
+        },
+        {
+          "id": "c",
+          "texte": "Les autorités ottomanes reconnaissent la pièce comme un genre officiel"
+        },
+        {
+          "id": "d",
+          "texte": "Le public rejette une pièce qu’il juge trop populaire et déjà vue"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Le sentiment de déjà connu familiarise le public avec le genre dramatique, qui a ainsi plus de chances d’être adopté.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            8,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-012",
+      "cours": 5,
+      "theme": "Causes et conséquences",
+      "type": "unique",
+      "question": "Qu’est-ce qui pousse Naqqash à abandonner le théâtre ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le succès de la troupe rivale de son neveu Salim"
+        },
+        {
+          "id": "b",
+          "texte": "L’incompréhension de ses contemporains"
+        },
+        {
+          "id": "c",
+          "texte": "La fièvre qui le frappe pendant son voyage à Tarse"
+        },
+        {
+          "id": "d",
+          "texte": "L’interdiction du théâtre par les autorités ottomanes"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Après Al-Salit al-Hasud, moins bien reçue, il est désespéré par l’attitude de ses contemporains et reprend le commerce. La fièvre ne survient qu’ensuite.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-013",
+      "cours": 5,
+      "theme": "Causes et conséquences",
+      "type": "unique",
+      "question": "Selon al-Hakim, pourquoi les dramaturges arabes modernes ont-ils du mal à innover ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le public arabe refuse par principe toute œuvre qui ne vient pas du conte"
+        },
+        {
+          "id": "b",
+          "texte": "La langue arabe classique se prête mal à l’écriture du dialogue"
+        },
+        {
+          "id": "c",
+          "texte": "La censure empêche les auteurs de publier des compositions originales"
+        },
+        {
+          "id": "d",
+          "texte": "Ils n’ont pas de longue tradition dramatique sur laquelle s’appuyer"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "Les Européens s’appuient sur environ 2000 ans d’expérience théâtrale. Al-Hakim veut donc fournir aux générations suivantes une base solide.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-014",
+      "cours": 5,
+      "theme": "Causes et conséquences",
+      "type": "unique",
+      "question": "Qu’est-ce qui conduit al-Hakim à se tourner vers le conteur populaire en 1967 ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La découverte des textes de Maroun Naqqash"
+        },
+        {
+          "id": "b",
+          "texte": "Le succès de la pièce soudanaise Hakawati Napata"
+        },
+        {
+          "id": "c",
+          "texte": "La demande des troupes européennes de théâtre"
+        },
+        {
+          "id": "d",
+          "texte": "L’échec des formes expérimentées jusque-là"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "Ses essais et ceux de ses contemporains restaient liés aux modèles européens. Il cherche alors une structure dans le folklore arabe. Hakawati Napata est bien postérieure.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-015",
+      "cours": 5,
+      "theme": "Causes et conséquences",
+      "type": "unique",
+      "question": "Quelle est la conséquence du mensonge accepté par Sali et Farmas ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Il pousse le public à prendre le pouvoir dans la dernière scène"
+        },
+        {
+          "id": "b",
+          "texte": "Il leur permet de vaincre définitivement le grand prêtre"
+        },
+        {
+          "id": "c",
+          "texte": "Il leur rend le statut princier qu’ils avaient perdu à Napata"
+        },
+        {
+          "id": "d",
+          "texte": "Il les disqualifie comme conteurs et comme arme contre la tyrannie"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "La force du conteur vient de la sincérité de sa parole. En falsifiant le récit, Sali et Farmas perdent leur pouvoir de persuasion.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            51,
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-016",
+      "cours": 5,
+      "theme": "Causes et conséquences",
+      "type": "unique",
+      "question": "Quelle est l’une des causes des malentendus entre le film Goha et le public tunisien ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "L’emploi d’un scénario écrit par un historien"
+        },
+        {
+          "id": "b",
+          "texte": "Le refus de Baratier de montrer un conteur"
+        },
+        {
+          "id": "c",
+          "texte": "L’absence de tout décor ou lieu tunisien"
+        },
+        {
+          "id": "d",
+          "texte": "La liberté prise avec le personnage traditionnel"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "Schehadé s’est libéré du poids du personnage traditionnel et du poids du réel. Baratier a même regretté d’avoir gardé ce titre.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 4 _ Goha de Baratier et Schehadé.pdf",
+          "pages": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-017",
+      "cours": 5,
+      "theme": "Causes et conséquences",
+      "type": "multiple",
+      "question": "Quelles causes expliquent la place des Libanais et des Égyptiens dans le développement du théâtre arabe ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La disparition du théâtre d’ombres en Égypte"
+        },
+        {
+          "id": "b",
+          "texte": "Les écoles jésuites, où l’on joue des pièces"
+        },
+        {
+          "id": "c",
+          "texte": "Les traductions de pièces publiées par la presse"
+        },
+        {
+          "id": "d",
+          "texte": "La tradition dramatique égyptienne, ancienne"
+        },
+        {
+          "id": "e",
+          "texte": "L’indépendance du Liban, acquise avant 1847"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explication": "Le cours cite la tradition égyptienne remontant aux Fatimides et, pour le Liban, les missions, les écoles et la presse. Le Proche-Orient est encore une province ottomane à cette époque.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-018",
+      "cours": 5,
+      "theme": "Causes et conséquences",
+      "type": "multiple",
+      "question": "Quelles contraintes sociales expliquent les changements que Naqqash apporte à L’Avare ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le refus du public d’entendre de la musique"
+        },
+        {
+          "id": "b",
+          "texte": "L’hostilité des milieux traditionalistes au spectacle"
+        },
+        {
+          "id": "c",
+          "texte": "Le respect dû aux parents"
+        },
+        {
+          "id": "d",
+          "texte": "L’obligation légale de jouer en langue turque"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "c"
+      ],
+      "explication": "Un fils qui vole son père ou une jeune fille qui conteste son autorité auraient choqué. D’où la veuve et le second avare, que le cours appelle une « commodité sociologique ».",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            27,
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-019",
+      "cours": 5,
+      "theme": "Causes et conséquences",
+      "type": "multiple",
+      "question": "Pourquoi l’influence artistique des formes anciennes sur le théâtre arabe moderne reste-t-elle limitée, selon le cours ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La différence entre doctrines sunnite et chiite limite l’influence du Ta’zieh"
+        },
+        {
+          "id": "b",
+          "texte": "Le Ta’zieh n’est apparu qu’au 20e siècle"
+        },
+        {
+          "id": "c",
+          "texte": "Le théâtre d’ombres était inconnu en Égypte"
+        },
+        {
+          "id": "d",
+          "texte": "Le théâtre d’ombres a surtout entretenu l’intérêt pour le genre"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "d"
+      ],
+      "explication": "L’influence du théâtre d’ombres est davantage psychologique qu’artistique. Le Ta’zieh est un fait théâtral important, mais sans véritable influence sur le théâtre arabe du 19e siècle.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            15,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-020",
+      "cours": 5,
+      "theme": "Causes et conséquences",
+      "type": "multiple",
+      "question": "Quels éléments réduisent la distance entre le public soudanais et la légende antique de Napata ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le choix d’une langue proche du nubien antique"
+        },
+        {
+          "id": "b",
+          "texte": "L’élan de fierté nationale des conteurs"
+        },
+        {
+          "id": "c",
+          "texte": "Les allers-retours entre passé et présent"
+        },
+        {
+          "id": "d",
+          "texte": "L’emploi du dialecte soudanais"
+        },
+        {
+          "id": "e",
+          "texte": "La suppression de toute allusion politique"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explication": "Ces procédés relient la Nubie antique au Soudan contemporain et poussent les spectateurs à la prise de conscience.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            39,
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-021",
+      "cours": 5,
+      "theme": "Causes et conséquences",
+      "type": "vrai_faux",
+      "question": "Le faux Turc n’a pas la même portée chez Molière et chez Naqqash, parce que leurs publics sont différents.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "En France, la turquerie suit une mode et répond à une vexation du roi. Au Liban, province ottomane, elle peut viser l’autorité turque.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            28,
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-022",
+      "cours": 5,
+      "theme": "Causes et conséquences",
+      "type": "vrai_faux",
+      "question": "Pour al-Hakim, il suffit de choisir des thèmes populaires pour obtenir un théâtre vraiment arabe.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Ses premières pièces utilisaient des thèmes locaux dans des structures étrangères. Elles n’étaient donc que superficiellement arabes : la forme aussi doit changer.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-023",
+      "cours": 5,
+      "theme": "Notions",
+      "type": "unique",
+      "question": "Que désigne le « syncrétisme » du théâtre arabe ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La combinaison d’éléments issus de deux pôles culturels"
+        },
+        {
+          "id": "b",
+          "texte": "La traduction fidèle d’une pièce européenne en arabe classique"
+        },
+        {
+          "id": "c",
+          "texte": "Le retour à un théâtre antérieur à tout contact avec l’Europe"
+        },
+        {
+          "id": "d",
+          "texte": "Le rejet des traditions locales au profit des seules règles européennes"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le théâtre arabe mêle des éléments étrangers et des éléments locaux, choisis différemment selon les objectifs de chaque auteur.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-024",
+      "cours": 5,
+      "theme": "Notions",
+      "type": "unique",
+      "question": "Pourquoi parle-t-on de formes « parathéâtrales » pour le conteur, le karagöz ou le Ta’zieh ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Elles viennent après le théâtre moderne et en imitent les conventions"
+        },
+        {
+          "id": "b",
+          "texte": "Elles se jouent toujours à côté d’un bâtiment de théâtre officiel"
+        },
+        {
+          "id": "c",
+          "texte": "Elles ont des traits du théâtre sans en suivre toutes les règles"
+        },
+        {
+          "id": "d",
+          "texte": "Elles sont écrites pour parodier les grandes pièces du théâtre européen"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Au sens strict, le théâtre suppose des règles et une séparation entre scène et public. Ces spectacles s’en approchent sans les remplir toutes.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            2,
+            17,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-025",
+      "cours": 5,
+      "theme": "Notions",
+      "type": "unique",
+      "question": "Quelle opposition correspond à celle entre théâtralité européenne et oralité du conte ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Prose et vers"
+        },
+        {
+          "id": "b",
+          "texte": "Réécriture et extension"
+        },
+        {
+          "id": "c",
+          "texte": "Farce et tragédie"
+        },
+        {
+          "id": "d",
+          "texte": "Mimésis et diégésis"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "La mimésis est l’imitation par le geste, la diégésis est le récit. Al-Hakim et Hamdanallah cherchent à les combiner.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            19,
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-026",
+      "cours": 5,
+      "theme": "Notions",
+      "type": "unique",
+      "question": "Quelle différence y a-t-il entre « réécriture » et « extension » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La réécriture concerne le théâtre, l’extension ne concerne que le roman"
+        },
+        {
+          "id": "b",
+          "texte": "La réécriture reprend une histoire, l’extension en invente une suite"
+        },
+        {
+          "id": "c",
+          "texte": "La réécriture change la langue d’un texte, l’extension en change l’auteur"
+        },
+        {
+          "id": "d",
+          "texte": "La réécriture abrège une œuvre, l’extension la traduit intégralement"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Hakawati Napata reprend une légende de Nubie (réécriture), puis imagine le sort des conteurs après la légende (extension, terme emprunté à Genette).",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            35,
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-027",
+      "cours": 5,
+      "theme": "Notions",
+      "type": "unique",
+      "question": "Que reproche-t-on à l’« exotisme » dans l’analyse de Goha ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "De réduire le film à un documentaire objectif"
+        },
+        {
+          "id": "b",
+          "texte": "De refuser toute description de l’Orient"
+        },
+        {
+          "id": "c",
+          "texte": "De privilégier les impressions de l’observateur"
+        },
+        {
+          "id": "d",
+          "texte": "De donner trop de place aux auteurs orientaux"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "L’exotisme s’intéresse moins aux pays et aux êtres qu’aux impressions qu’ils laissent. Il risque la partialité, la stéréotypie et l’erreur.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 4 _ Goha de Baratier et Schehadé.pdf",
+          "pages": [
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-028",
+      "cours": 5,
+      "theme": "Notions",
+      "type": "unique",
+      "question": "Qu’est-ce qui distingue la comédie de mœurs de la comédie de caractère ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Elle exclut toute intention morale et cherche seulement le rire"
+        },
+        {
+          "id": "b",
+          "texte": "Elle vise les travers d’un groupe social à une époque donnée"
+        },
+        {
+          "id": "c",
+          "texte": "Elle vise le défaut obsessionnel d’un personnage intemporel"
+        },
+        {
+          "id": "d",
+          "texte": "Elle repose seulement sur les coups de bâton et les chutes"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "La comédie de caractère dénonce un trait individuel, souvent universel. La comédie de mœurs est une satire sociale, plus liée à son temps.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            33,
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-029",
+      "cours": 5,
+      "theme": "Notions",
+      "type": "multiple",
+      "question": "Quels traits définissent le théâtre à l’italienne, par opposition aux spectacles participatifs ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La définition préalable des rôles"
+        },
+        {
+          "id": "b",
+          "texte": "La non-participation du public"
+        },
+        {
+          "id": "c",
+          "texte": "Le rejet de l’historicité"
+        },
+        {
+          "id": "d",
+          "texte": "La séparation entre acteurs et spectateurs"
+        },
+        {
+          "id": "e",
+          "texte": "L’improvisation sur un sujet donné"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explication": "L’improvisation, l’interactivité et le rejet des notions d’historicité et d’abstraction caractérisent au contraire les spectacles participatifs.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            18
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-030",
+      "cours": 5,
+      "theme": "Notions",
+      "type": "multiple",
+      "question": "Sur quels plans l’« arabisation » du théâtre peut-elle porter ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La structure de la représentation"
+        },
+        {
+          "id": "b",
+          "texte": "La langue"
+        },
+        {
+          "id": "c",
+          "texte": "La suppression de tout public"
+        },
+        {
+          "id": "d",
+          "texte": "L’interdiction des sources européennes"
+        },
+        {
+          "id": "e",
+          "texte": "Les thèmes"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explication": "Elle commence par les thèmes et la langue, avec Naqqash. Al-Hakim la pousse jusqu’à la forme elle-même avec son modèle fondé sur le conteur.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            3,
+            8,
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-031",
+      "cours": 5,
+      "theme": "Notions",
+      "type": "multiple",
+      "question": "Quels procédés de transposition al-Hakim utilise-t-il dans son qalib ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La transposition musicale en opéra"
+        },
+        {
+          "id": "b",
+          "texte": "La transmodalisation"
+        },
+        {
+          "id": "c",
+          "texte": "La narrativisation"
+        },
+        {
+          "id": "d",
+          "texte": "La prosification"
+        },
+        {
+          "id": "e",
+          "texte": "La versification"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explication": "Il passe du mode théâtral au mode narratif, met en prose des textes en vers et rapporte des paroles à la troisième personne.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            18,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-032",
+      "cours": 5,
+      "theme": "Notions",
+      "type": "vrai_faux",
+      "question": "L’« acculturation » désigne ici l’appropriation d’éléments d’une autre culture, comme les modèles du théâtre européen.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le cours relie la naissance du théâtre arabe à l’acculturation. Al-Hakim défend même une acculturation consciente, étape vers une création originale.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-033",
+      "cours": 5,
+      "theme": "Notions",
+      "type": "vrai_faux",
+      "question": "Dire que Goha est un objet « hybride » signifie qu’il appartient entièrement à la culture tunisienne.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Le film n’est ni oriental ni occidental, ni tunisien ni français : il hésite entre réappropriation et distanciation.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 4 _ Goha de Baratier et Schehadé.pdf",
+          "pages": [
+            9,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-034",
+      "cours": 5,
+      "theme": "Notions",
+      "type": "vrai_faux",
+      "question": "La « double mise en abîme » de Hakawati Napata vient de comédiens qui jouent des conteurs, qui jouent à leur tour d’autres personnages.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Sali et Farmas sont des rôles de conteurs, et ils interprètent par moments le roi ou le grand prêtre. Mimésis et diégésis s’emboîtent.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            38
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-035",
+      "cours": 5,
+      "theme": "Liens entre auteurs",
+      "type": "unique",
+      "question": "Quel point commun relie Idriss, Wannous, al-Hakim et Hamdanallah ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le choix exclusif de l’arabe classique"
+        },
+        {
+          "id": "b",
+          "texte": "Le rejet de toute tradition populaire"
+        },
+        {
+          "id": "c",
+          "texte": "La défense du théâtre d’opéra italien"
+        },
+        {
+          "id": "d",
+          "texte": "L’importance donnée au rapport avec le public"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "Idriss défend la participation du public, Wannous sa prise de conscience, al-Hakim la relation directe du conteur, et Hamdanallah fait du public un acteur du drame.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            18,
+            19
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            14,
+            39
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-036",
+      "cours": 5,
+      "theme": "Liens entre auteurs",
+      "type": "unique",
+      "question": "En quoi l’arabisation d’al-Hakim dans Qalibuna al-masrahi va-t-elle plus loin que celle de Naqqash dans Al-Bakhil ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Elle ajoute pour la première fois des chants et de la musique au texte"
+        },
+        {
+          "id": "b",
+          "texte": "Elle remplace toutes les œuvres étrangères par des contes des Mille et Une Nuits"
+        },
+        {
+          "id": "c",
+          "texte": "Elle introduit pour la première fois des dialectes dans une pièce arabe"
+        },
+        {
+          "id": "d",
+          "texte": "Elle porte sur la forme du spectacle, et non surtout sur la langue et les situations"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "Naqqash garde la structure de la comédie européenne. Al-Hakim propose un modèle sans scène ni décor, dans lequel couler des œuvres du monde entier.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            17,
+            18
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-037",
+      "cours": 5,
+      "theme": "Liens entre auteurs",
+      "type": "unique",
+      "question": "Quelle différence y a-t-il entre le conteur d’al-Hakim et ceux de Hamdanallah ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Chez al-Hakim, le conteur ment au public sous la pression d’un prêtre"
+        },
+        {
+          "id": "b",
+          "texte": "Chez al-Hakim, le conteur porte un costume et joue dans un décor de temple"
+        },
+        {
+          "id": "c",
+          "texte": "Chez Hamdanallah, les conteurs ne s’adressent jamais directement au public"
+        },
+        {
+          "id": "d",
+          "texte": "Chez Hamdanallah, les conteurs sont des rôles joués par des comédiens"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "Le hakawati d’al-Hakim se présente sous sa propre identité. Sali et Farmas sont des personnages, d’où une double mise en abîme.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            14,
+            15,
+            33,
+            37,
+            38
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-038",
+      "cours": 5,
+      "theme": "Liens entre auteurs",
+      "type": "unique",
+      "question": "Quelle ressource Abou Hassan al-Moughaffal et le film Goha ont-ils en commun ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "L’univers du conte"
+        },
+        {
+          "id": "b",
+          "texte": "Un drame historique"
+        },
+        {
+          "id": "c",
+          "texte": "Une comédie de Molière"
+        },
+        {
+          "id": "d",
+          "texte": "Une légende de Nubie"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Naqqash adapte un conte des Mille et Une Nuits. Baratier et Schehadé font raconter l’histoire de Goha par un conteur de café.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 4 _ Goha de Baratier et Schehadé.pdf",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-039",
+      "cours": 5,
+      "theme": "Liens entre auteurs",
+      "type": "unique",
+      "question": "Quelle fonction du spectacle retrouve-t-on dans le karagöz vu par Rolland, Al-Bakhil et Hakawati Napata ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La reconstitution fidèle de l’histoire"
+        },
+        {
+          "id": "b",
+          "texte": "La critique de la société ou du pouvoir"
+        },
+        {
+          "id": "c",
+          "texte": "La célébration du pouvoir en place"
+        },
+        {
+          "id": "d",
+          "texte": "La commémoration d’un événement religieux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Le karagöz se moque de toutes les couches sociales, le faux Turc d’Al-Bakhil peut viser l’autorité ottomane, et Hakawati Napata dénonce la tyrannie.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            29
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-040",
+      "cours": 5,
+      "theme": "Liens entre auteurs",
+      "type": "unique",
+      "question": "Comment les regards de Nerval et de Rolland sur le karagöz se distinguent-ils ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Nerval étudie les textes, Rolland interroge les montreurs sur leur métier"
+        },
+        {
+          "id": "b",
+          "texte": "Nerval condamne le spectacle, Rolland en admire surtout les couleurs"
+        },
+        {
+          "id": "c",
+          "texte": "Nerval ignore le public, Rolland décrit surtout la musique du spectacle"
+        },
+        {
+          "id": "d",
+          "texte": "Nerval raconte la pièce, Rolland la commente et relève la satire politique"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "Nerval détaille l’intrigue et la forme. Rolland, indigné, insiste sur le fond : licence morale, mais aussi critique de toute la société.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            10,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-041",
+      "cours": 5,
+      "theme": "Liens entre auteurs",
+      "type": "multiple",
+      "question": "Quelles œuvres ou formes mêlent un héritage populaire et un spectacle joué devant un public ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Hakawati Napata de Hamdanallah"
+        },
+        {
+          "id": "b",
+          "texte": "La Turquie contemporaine de Rolland"
+        },
+        {
+          "id": "c",
+          "texte": "Voyage en Orient de Nerval"
+        },
+        {
+          "id": "d",
+          "texte": "Al-Bakhil de Naqqash"
+        },
+        {
+          "id": "e",
+          "texte": "Le Rayel Zil égyptien"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explication": "Les deux derniers titres sont des récits ou études de voyageurs, pas des spectacles. Ils servent de témoignages sur le karagöz.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            10,
+            14
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            18,
+            19
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            33,
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-042",
+      "cours": 5,
+      "theme": "Liens entre auteurs",
+      "type": "multiple",
+      "question": "Quels procédés Naqqash et Hamdanallah partagent-ils ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le recours à un chœur d’opéra bouffe"
+        },
+        {
+          "id": "b",
+          "texte": "L’appui sur un patrimoine connu du public"
+        },
+        {
+          "id": "c",
+          "texte": "Le mélange d’arabe classique et de dialecte"
+        },
+        {
+          "id": "d",
+          "texte": "L’abandon complet du dialogue"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "c"
+      ],
+      "explication": "Tous deux jouent sur les niveaux de langue et s’appuient sur un fonds familier : la tradition de l’avare ou les Mille et Une Nuits pour l’un, la légende de Napata pour l’autre.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            13,
+            18
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            8,
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-043",
+      "cours": 5,
+      "theme": "Liens entre auteurs",
+      "type": "multiple",
+      "question": "Quels points communs rapprochent les projets de Naqqash et d’al-Hakim ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Ils s’inspirent d’œuvres européennes"
+        },
+        {
+          "id": "b",
+          "texte": "Ils réservent le théâtre à une élite savante"
+        },
+        {
+          "id": "c",
+          "texte": "Ils constatent un retard sur l’Europe"
+        },
+        {
+          "id": "d",
+          "texte": "Ils condamnent toute imitation comme inutile"
+        },
+        {
+          "id": "e",
+          "texte": "Ils veulent adapter le théâtre à un public arabe"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explication": "Pour les deux auteurs, l’imitation est une étape. Naqqash parle d’or européen coulé dans un moule arabe, al-Hakim d’un modèle issu de l’héritage arabe.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-044",
+      "cours": 5,
+      "theme": "Liens entre auteurs",
+      "type": "multiple",
+      "question": "Quel rôle Molière joue-t-il chez Naqqash et chez al-Hakim ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Un auteur parmi d’autres à couler dans le modèle arabe pour al-Hakim"
+        },
+        {
+          "id": "b",
+          "texte": "Un auteur que Naqqash a toujours traduit mot à mot"
+        },
+        {
+          "id": "c",
+          "texte": "Un modèle qu’al-Hakim refuse d’utiliser dans son livre"
+        },
+        {
+          "id": "d",
+          "texte": "Une source de scènes et de procédés comiques pour Naqqash"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "d"
+      ],
+      "explication": "Al-Bakhil est une adaptation très libre de L’Avare. Al-Hakim transpose Dom Juan à côté d’Eschyle, de Shakespeare ou de Tchekhov.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            14,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-045",
+      "cours": 5,
+      "theme": "Liens entre auteurs",
+      "type": "vrai_faux",
+      "question": "Hakawati Napata et Goha associent chacun des éléments de traditions culturelles différentes.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Hamdanallah superpose le conte arabe et la scène occidentale. Baratier et Schehadé créent un objet hybride, entre Orient et Occident.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            36,
+            37
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 4 _ Goha de Baratier et Schehadé.pdf",
+          "pages": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-046",
+      "cours": 5,
+      "theme": "Liens entre auteurs",
+      "type": "vrai_faux",
+      "question": "Wannous et Idriss veulent un public silencieux, simple observateur de la scène.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Idriss défend la participation du public. Wannous veut lui faire prendre conscience de son appartenance à un groupe au destin commun.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            18,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-047",
+      "cours": 5,
+      "theme": "Citations critiques",
+      "type": "unique",
+      "question": "Naqqash présente son théâtre comme « de l’or européen coulé dans un moule arabe ». Que montre cette image ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Il critique la richesse de l’Europe et la pauvreté du monde arabe"
+        },
+        {
+          "id": "b",
+          "texte": "Il traduit les pièces européennes sans rien changer à leur contenu"
+        },
+        {
+          "id": "c",
+          "texte": "Il emprunte une matière étrangère et l’adapte à la culture de son public"
+        },
+        {
+          "id": "d",
+          "texte": "Il renonce à l’Europe et ne garde que les formes arabes traditionnelles"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "L’or est l’apport européen, le moule est la forme donnée pour le public arabe. L’image résume une adoption qui est aussi une adaptation.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-048",
+      "cours": 5,
+      "theme": "Citations critiques",
+      "type": "unique",
+      "question": "« Cette pièce est le triomphe de l’amitié » : que révèle cette conclusion de Nerval sur le karagöz ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Une lecture morale d’un spectacle pourtant licencieux"
+        },
+        {
+          "id": "b",
+          "texte": "Une condamnation ferme de la pièce et de son public"
+        },
+        {
+          "id": "c",
+          "texte": "Une critique politique de l’Empire ottoman et de ses alliés"
+        },
+        {
+          "id": "d",
+          "texte": "Une preuve que la pièce ne contient aucune scène choquante"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Nerval relève le caractère didactique et moralisateur du karagöz, tout en évoquant avec pudeur ses scènes scabreuses.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-049",
+      "cours": 5,
+      "theme": "Citations critiques",
+      "type": "unique",
+      "question": "« La mort du conteur signifie la mort de la nation. » Quelle idée cette phrase défend-elle ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le conteur doit gouverner le pays à la place du roi et des prêtres"
+        },
+        {
+          "id": "b",
+          "texte": "Une parole libre et sincère est nécessaire à la vie d’un peuple"
+        },
+        {
+          "id": "c",
+          "texte": "Les conteurs doivent obéir au pouvoir pour protéger leur pays"
+        },
+        {
+          "id": "d",
+          "texte": "Le conte est un genre mort qui n’intéresse plus le public actuel"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Pour Hamdanallah, la sincérité du récit est l’arme la plus efficace contre la tyrannie. Quand elle disparaît, la résistance s’éteint.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-050",
+      "cours": 5,
+      "theme": "Citations critiques",
+      "type": "unique",
+      "question": "Al-Hakim écrit que l’art « commence par l’imitation et aboutit à la créativité ». À quoi sert cet argument ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "À demander l’abandon immédiat de toutes les traductions"
+        },
+        {
+          "id": "b",
+          "texte": "À prouver que le théâtre arabe a précédé le théâtre européen"
+        },
+        {
+          "id": "c",
+          "texte": "À démontrer que l’imitateur a moins de talent que l’acteur"
+        },
+        {
+          "id": "d",
+          "texte": "À justifier les emprunts à l’Europe comme une étape normale"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "L’imitation n’est pas une honte mais une étape commune à tous les arts, qu’il faut ensuite dépasser par la création.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-051",
+      "cours": 5,
+      "theme": "Citations critiques",
+      "type": "unique",
+      "question": "Selon Féral, la théâtralité naît du rapport entre un « regardé » et un « regardant ». Quelle conséquence en tirer pour les spectacles arabes ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "On peut leur reconnaître une théâtralité, même sans scène séparée"
+        },
+        {
+          "id": "b",
+          "texte": "Ils ne sont pas du théâtre, faute de texte écrit à l’avance"
+        },
+        {
+          "id": "c",
+          "texte": "On doit les classer parmi les récits, puisqu’ils ont un narrateur"
+        },
+        {
+          "id": "d",
+          "texte": "Ils sont du théâtre seulement s’ils respectent les trois unités"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Cette définition large dépend du regard, pas d’un bâtiment ni de règles fixes. La définition du dictionnaire citée ensuite est bien plus restrictive.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-052",
+      "cours": 5,
+      "theme": "Citations critiques",
+      "type": "multiple",
+      "question": "Baratier déclare en 1986 qu’il n’aurait pas dû donner ce titre à son film. Que peut-on en déduire ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Il pense que le film aurait dû être un documentaire"
+        },
+        {
+          "id": "b",
+          "texte": "Il a conscience d’avoir pu choquer le public tunisien"
+        },
+        {
+          "id": "c",
+          "texte": "Il considère que le film trahit entièrement la pensée de Schehadé"
+        },
+        {
+          "id": "d",
+          "texte": "Le nom de Goha créait une attente liée au personnage traditionnel"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "d"
+      ],
+      "explication": "Sous un autre titre, le film aurait moins été comparé au Goha de la tradition. Le propos porte sur la réception, pas sur la valeur du film.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 4 _ Goha de Baratier et Schehadé.pdf",
+          "pages": [
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-053",
+      "cours": 5,
+      "theme": "Citations critiques",
+      "type": "multiple",
+      "question": "Al-Hakim parle de « la popularité de la culture supérieure ». Quelles idées cette formule contient-elle ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Seules les élites peuvent comprendre Eschyle"
+        },
+        {
+          "id": "b",
+          "texte": "Les grandes œuvres doivent atteindre tout le peuple"
+        },
+        {
+          "id": "c",
+          "texte": "Le théâtre populaire doit renoncer aux chefs-d’œuvre"
+        },
+        {
+          "id": "d",
+          "texte": "Un dispositif simple permet de jouer partout"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "d"
+      ],
+      "explication": "Trois artistes en vêtements habituels peuvent porter Shakespeare ou Molière dans les villages et les faubourgs, sans séparer le peuple des chefs-d’œuvre.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-054",
+      "cours": 5,
+      "theme": "Citations critiques",
+      "type": "vrai_faux",
+      "question": "Quand Naqqash écrit que les Arabes sont « les racines » et les Européens « les branches », il affirme que l’Europe n’a rien à apporter au théâtre arabe.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Il rappelle une gloire passée pour encourager ses concitoyens, mais il reconnaît l’avance des Européens et leur emprunte le théâtre.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-055",
+      "cours": 5,
+      "theme": "Méthode de recherche",
+      "type": "unique",
+      "question": "Un chercheur veut étudier Al-Bakhil. Par quoi doit-il commencer pour travailler en profondeur ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Par une impression personnelle de lecture"
+        },
+        {
+          "id": "b",
+          "texte": "Par l’avis du premier critique trouvé"
+        },
+        {
+          "id": "c",
+          "texte": "Par le texte de la pièce lui-même"
+        },
+        {
+          "id": "d",
+          "texte": "Par le résumé d’une encyclopédie"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Le chercheur en littérature étudie d’abord le corpus littéraire en profondeur, puis le croise avec des archives, des biographies et des analyses scientifiques.",
+      "sources": [
+        {
+          "fichier": "littérature_Modalités d'avaluation des connaissances et des compétences.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-056",
+      "cours": 5,
+      "theme": "Méthode de recherche",
+      "type": "unique",
+      "question": "Comment utiliser avec esprit critique le texte de Rolland sur le karagöz ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "L’écarter complètement, puisque l’auteur juge ce qu’il voit"
+        },
+        {
+          "id": "b",
+          "texte": "Tenir compte de son jugement moral et le comparer à d’autres témoignages"
+        },
+        {
+          "id": "c",
+          "texte": "Le tenir pour une description neutre, puisque l’auteur était présent"
+        },
+        {
+          "id": "d",
+          "texte": "Le citer sans commentaire, puisque le texte date du 19e siècle"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Un témoignage est utile mais situé. On identifie le point de vue de l’auteur, puis on le confronte à d’autres sources comme Nerval, Gautier ou Thalasso.",
+      "sources": [
+        {
+          "fichier": "littérature_Modalités d'avaluation des connaissances et des compétences.pdf",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            10,
+            12,
+            13
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-057",
+      "cours": 5,
+      "theme": "Méthode de recherche",
+      "type": "multiple",
+      "question": "Sur quels documents un chercheur en littérature s’appuie-t-il, selon les consignes de l’examen ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Les rumeurs sur la vie privée"
+        },
+        {
+          "id": "b",
+          "texte": "Les biographies d’auteurs"
+        },
+        {
+          "id": "c",
+          "texte": "Les analyses d’autres chercheurs"
+        },
+        {
+          "id": "d",
+          "texte": "Les résumés sans auteur ni source"
+        },
+        {
+          "id": "e",
+          "texte": "Les archives"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explication": "Les consignes citent le corpus littéraire, les archives, les biographies, les encyclopédies et les analyses scientifiques, ainsi que les entretiens pour les auteurs modernes.",
+      "sources": [
+        {
+          "fichier": "littérature_Modalités d'avaluation des connaissances et des compétences.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-058",
+      "cours": 5,
+      "theme": "Méthode de recherche",
+      "type": "multiple",
+      "question": "Qu’est-ce qui fait perdre des points dans la réponse d’examen ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "L’à-peu-près"
+        },
+        {
+          "id": "b",
+          "texte": "Le hors-sujet"
+        },
+        {
+          "id": "c",
+          "texte": "Une réponse courte mais complète"
+        },
+        {
+          "id": "d",
+          "texte": "Un exemple précis tiré du cours"
+        },
+        {
+          "id": "e",
+          "texte": "Le remplissage"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explication": "Il faut répondre clairement et précisément à la question, ni plus ni moins. Les exemples pertinents font au contraire partie des compétences évaluées.",
+      "sources": [
+        {
+          "fichier": "littérature_Modalités d'avaluation des connaissances et des compétences.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-059",
+      "cours": 5,
+      "theme": "Méthode de recherche",
+      "type": "vrai_faux",
+      "question": "L’interview de Baratier de 1986 est une source utile, mais elle ne suffit pas pour analyser Goha.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Les entretiens sont admis pour les auteurs modernes. Il faut les croiser avec le film lui-même, le scénario et les analyses critiques.",
+      "sources": [
+        {
+          "fichier": "littérature_Modalités d'avaluation des connaissances et des compétences.pdf",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 4 _ Goha de Baratier et Schehadé.pdf",
+          "pages": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-c5-060",
+      "cours": 5,
+      "theme": "Méthode de recherche",
+      "type": "vrai_faux",
+      "question": "Dans une réponse argumentée, une affirmation célèbre n’a pas besoin d’être prouvée.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Les consignes rappellent que tout doit être prouvé et argumenté, en littérature comme en histoire.",
+      "sources": [
+        {
+          "fichier": "littérature_Modalités d'avaluation des connaissances et des compétences.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "sujets": [
+    {
+      "id": "lit-s-01",
+      "genre": "connaissance",
+      "duree": 30,
+      "titre": "Biographie de Maroun Naqqash",
+      "sujet": "Présentez la vie de Maroun Naqqash et montrez pourquoi il est considéré comme le fondateur du théâtre arabe moderne.",
+      "demande": "Une biographie sélective : chaque fait retenu doit éclairer son rôle dans l’histoire du théâtre.",
+      "plan": [
+        {
+          "titre": "Une formation ouverte sur plusieurs cultures",
+          "points": [
+            "Né à Saïda en 1817 dans une famille maronite, installé à Beyrouth en 1825.",
+            "Études de philologie, musique, poésie. Il semble connaître le turc, l’italien et le français.",
+            "Le commerce le fait voyager : Le Caire et Alexandrie en 1846, puis l’Italie, où il découvre le théâtre à Naples."
+          ]
+        },
+        {
+          "titre": "Trois pièces fondatrices",
+          "points": [
+            "Al-Bakhil (1847), jouée chez lui à Beyrouth : l’acte de naissance du théâtre arabe.",
+            "Abou Hassan al-Moughaffal (1850), tirée des Mille et Une Nuits : première création originale.",
+            "Al-Salit al-Hasud (1853), jouée sur la scène qu’il a fait construire, moins bien reçue."
+          ]
+        },
+        {
+          "titre": "Une fin amère, mais un héritage",
+          "points": [
+            "Incompris, il retourne au commerce et meurt à Tarse en 1855, à 38 ans.",
+            "Son neveu Salim fonde une troupe, y fait entrer des actrices et l’emmène en Égypte."
+          ]
+        }
+      ],
+      "attendus": [
+        "Les dates de 1817, 1847 et 1855 sont exactes.",
+        "Le voyage en Italie est présenté comme l’élément déclencheur.",
+        "Les trois pièces sont citées dans l’ordre.",
+        "Le discours préliminaire est lié à la Nahda et à la réforme des mœurs.",
+        "La réponse explique pourquoi il est un fondateur, au lieu de seulement l’affirmer."
+      ],
+      "piege": "Ne raconte pas l’intrigue des pièces : le sujet porte sur l’auteur et sur son rôle.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            8,
+            9,
+            10,
+            11,
+            32,
+            40,
+            41
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-s-02",
+      "genre": "connaissance",
+      "duree": 30,
+      "titre": "Définition et évolution du théâtre d’ombres",
+      "sujet": "Définissez le karagöz et le Rayel Zil, puis expliquez leur évolution et leur influence sur le théâtre arabe.",
+      "demande": "Deux définitions nettes, une évolution, puis un bilan nuancé de l’influence.",
+      "plan": [
+        {
+          "titre": "Le karagöz turco-ottoman",
+          "points": [
+            "Théâtre de figures animées par un seul montreur caché, avec musique et participation du public.",
+            "Deux héros : karagöz, bon sens populaire et grossier, et Hagivat, l’homme qui a étudié.",
+            "Il apparaît en Anatolie, à partir de Brousse, et se joue surtout pendant les fêtes et le Ramadan."
+          ]
+        },
+        {
+          "titre": "Le Rayel Zil égyptien",
+          "points": [
+            "Fusion du Sandouq al-Ajab, venu de Chine, et du karagöz.",
+            "Un montreur, le muqaddam, improvise sur un scénario vague lié à l’actualité.",
+            "Premier auteur connu : Mohammed ibn Daniel Al-Mausili (1248-1311), dont trois pièces subsistent."
+          ]
+        },
+        {
+          "titre": "Une influence réelle mais limitée",
+          "points": [
+            "Influence surtout psychologique : ces spectacles entretiennent le goût du genre dramatique.",
+            "Le Caragueuse transmet pourtant des scènes de Molière au public populaire, comme la fouille du valet."
+          ]
+        }
+      ],
+      "attendus": [
+        "Les deux formes sont définies sans être confondues.",
+        "Le montreur unique, la musique et l’interactivité sont mentionnés.",
+        "Al-Mausili est cité et situé au Moyen Âge.",
+        "L’influence est nuancée : plus psychologique qu’artistique.",
+        "Au moins un exemple précis de pièce ou de scène est donné."
+      ],
+      "piege": "Ne réduis pas ces spectacles à leur obscénité : leur dimension satirique et sociale est essentielle.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            3,
+            14,
+            15
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            5,
+            6,
+            22,
+            23,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-s-03",
+      "genre": "connaissance",
+      "duree": 30,
+      "titre": "Naissance du théâtre arabe : causes et conséquences",
+      "sujet": "Quelles sont les causes de la naissance du théâtre arabe moderne au milieu du 19e siècle, et quelles en sont les conséquences ?",
+      "demande": "Distinguer clairement les causes, l’événement et ses suites, avec des liens logiques.",
+      "plan": [
+        {
+          "titre": "Des causes multiples",
+          "points": [
+            "Les écoles des missions, où l’on joue et où l’on apprend à écrire des pièces.",
+            "La presse, qui publie des traductions, et le contexte de la Nahda.",
+            "La présence ancienne de Molière dans l’Empire ottoman et le rôle personnel de Naqqash."
+          ]
+        },
+        {
+          "titre": "Un événement : Al-Bakhil, 1847",
+          "points": [
+            "Représentation privée à Beyrouth, précédée d’un discours qui justifie ce genre nouveau.",
+            "Une pièce en vers et en musique, inspirée de Molière et adaptée au goût local."
+          ]
+        },
+        {
+          "titre": "Des conséquences durables",
+          "points": [
+            "À court terme : imitateurs, premières troupes, mais aussi résistance des conservateurs.",
+            "À long terme : une recherche d’identité théâtrale, de Naqqash à al-Hakim puis à Hamdanallah."
+          ]
+        }
+      ],
+      "attendus": [
+        "Au moins trois causes différentes sont expliquées.",
+        "La Nahda est définie.",
+        "La date de 1847 et le lieu sont donnés.",
+        "Les résistances sont évoquées, par exemple à travers Karad.",
+        "Les conséquences sont distinguées selon leur durée."
+      ],
+      "piege": "N’écris pas une simple liste : utilise des liens comme « parce que », « ce qui permet » ou « il en résulte ».",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            3,
+            7,
+            8,
+            9,
+            10,
+            19,
+            20
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-s-04",
+      "genre": "connaissance",
+      "duree": 30,
+      "titre": "Chronologie de l’arabisation du théâtre",
+      "sujet": "Retracez les grandes étapes de l’arabisation du théâtre, de 1847 à 2003.",
+      "demande": "Une chronologie commentée : pour chaque date, dire ce qui change par rapport à l’étape précédente.",
+      "plan": [
+        {
+          "titre": "Adapter l’Europe (19e siècle)",
+          "points": [
+            "1847, Al-Bakhil : comédie inspirée de Molière, dialectes, musique.",
+            "1850, Abou Hassan al-Moughaffal : thème arabe, techniques encore européennes.",
+            "1865 : al-Qabbani reprend à son tour la figure de Haroun al-Rashid."
+          ]
+        },
+        {
+          "titre": "Chercher une forme arabe (20e siècle)",
+          "points": [
+            "À partir de 1933, le théâtre de l’esprit d’al-Hakim, aux thèmes locaux et à la structure étrangère.",
+            "1956, al-Safqa et ses arts populaires. 1962, Ô toi qui grimpes à l’arbre.",
+            "1967, Qalibuna al-masrahi : le conteur, l’imitateur et le chantre remplacent la scène."
+          ]
+        },
+        {
+          "titre": "Fusionner conte et théâtre",
+          "points": [
+            "2003, Hakawati Napata : le conte est joué sur une scène, et le public devient un acteur du drame.",
+            "La forme arabe sert désormais une contestation politique."
+          ]
+        }
+      ],
+      "attendus": [
+        "Les étapes sont dans le bon ordre.",
+        "Au moins cinq dates sont exactes.",
+        "Chaque date est associée à un changement.",
+        "La réponse distingue l’arabisation des thèmes et celle de la forme.",
+        "Un mouvement d’ensemble se dégage : imitation, adaptation, création."
+      ],
+      "piege": "Une suite de dates sans explication ne suffit pas : montre ce que chaque étape apporte.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            8,
+            13,
+            14,
+            18
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            3,
+            4,
+            11,
+            12,
+            13,
+            14,
+            15,
+            33,
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-s-05",
+      "genre": "connaissance",
+      "duree": 30,
+      "titre": "Théâtralité et parathéâtralité",
+      "sujet": "Définissez les notions de théâtralité et de parathéâtralité. Les spectacles traditionnels arabes sont-ils du théâtre ?",
+      "demande": "Définir d’abord, puis répondre à la question en montrant que tout dépend de la définition choisie.",
+      "plan": [
+        {
+          "titre": "Deux définitions du théâtre",
+          "points": [
+            "Une définition large, celle de Féral : la théâtralité naît du regard entre un regardé et un regardant.",
+            "Une définition restrictive, celle du dictionnaire : un art de la représentation devant un public, selon des conventions."
+          ]
+        },
+        {
+          "titre": "Deux conceptions du spectacle",
+          "points": [
+            "À l’italienne : règles fixes, rôles définis, public séparé et non participant.",
+            "Participative : improvisation, interactivité, rejet de l’historicité et de l’abstraction."
+          ]
+        },
+        {
+          "titre": "Une réponse nuancée",
+          "points": [
+            "Au sens strict, le karagöz, le conteur ou le Ta’zieh sont parathéâtraux : proches du théâtre, sans toutes ses règles.",
+            "Au sens large, ils ont une vraie théâtralité. Idriss, Wannous et al-Hakim en feront un point de départ."
+          ]
+        }
+      ],
+      "attendus": [
+        "Les deux notions sont définies.",
+        "Féral est cité ou reformulé fidèlement.",
+        "Au moins deux spectacles traditionnels servent d’exemples.",
+        "Les deux conceptions du spectacle sont opposées sur des critères précis.",
+        "La conclusion répond clairement à la question."
+      ],
+      "piege": "Ne présente pas ces formes comme un théâtre « inférieur » : le débat porte sur la définition, pas sur la valeur.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            3,
+            16,
+            17,
+            18,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-s-06",
+      "genre": "connaissance",
+      "duree": 30,
+      "titre": "Le modèle de Qalibuna al-masrahi",
+      "sujet": "Présentez le modèle théâtral proposé par Tawfiq al-Hakim en 1967 : principes, artistes et objectifs.",
+      "demande": "Une présentation organisée et exacte, avec le vocabulaire du cours.",
+      "plan": [
+        {
+          "titre": "Pourquoi un nouveau modèle ?",
+          "points": [
+            "Ses essais précédents restaient tributaires de structures européennes.",
+            "Il remonte à ce qui précède le « cabaret de nuit » : narration, panégyrique et parodie."
+          ]
+        },
+        {
+          "titre": "Un dispositif simple",
+          "points": [
+            "Trois artistes : le hakawati (narrateur), le muqallid (imitateur) et le maddah (chantre).",
+            "Ni décor, ni costume, ni éclairage, ni maquillage.",
+            "L’imitateur garde sa personnalité, alors que l’acteur se métamorphose."
+          ]
+        },
+        {
+          "titre": "Une ambition populaire et universelle",
+          "points": [
+            "Pouvoir y couler toute œuvre : Eschyle, Shakespeare, Molière, Tchekhov.",
+            "Porter les grandes œuvres jusque dans les villages.",
+            "Un complément au théâtre mondial, sans rupture avec lui."
+          ]
+        }
+      ],
+      "attendus": [
+        "Les trois artistes et leurs fonctions sont exacts.",
+        "L’opposition entre imitation et représentation est expliquée.",
+        "Les expressions « théâtre concentré » ou « théâtre anatomique » sont comprises.",
+        "Des œuvres transposées sont citées.",
+        "Il est précisé qu’al-Hakim ne rejette pas le théâtre mondial."
+      ],
+      "piege": "Ne confonds pas l’imitateur et l’acteur : c’est le cœur du modèle.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            24,
+            25,
+            26,
+            27,
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-s-07",
+      "genre": "reflexion",
+      "duree": 60,
+      "titre": "Al-Bakhil et L’Avare",
+      "sujet": "Al-Bakhil de Maroun Naqqash n’est-elle qu’une traduction de L’Avare de Molière ?",
+      "demande": "Une discussion : reconnaître la dette envers Molière, montrer les écarts, puis dépasser l’opposition.",
+      "plan": [
+        {
+          "titre": "Une dette évidente",
+          "points": [
+            "Thème de l’avarice, mariage contrarié, avare qui soupçonne son valet.",
+            "Scènes presque traduites : la fouille des mains, la peur de l’usure, « manger pour vivre ».",
+            "Emprunts à d’autres pièces : Le Mariage forcé, Le Bourgeois gentilhomme, Les Fourberies de Scapin."
+          ]
+        },
+        {
+          "titre": "Une adaptation pensée pour Beyrouth",
+          "points": [
+            "Hind est veuve et un second avare est ajouté, pour ne pas heurter le respect dû au père.",
+            "Vers, musique, dialectes et accents rapprochent la pièce du public.",
+            "L’avare se repent dans le chœur final, alors qu’Harpagon retourne à sa cassette."
+          ]
+        },
+        {
+          "titre": "Une œuvre au croisement de plusieurs héritages",
+          "points": [
+            "Plaute, Molière, le Caragueuse et le Kitab al-Bukhala’ d’Al-Jahiz se superposent.",
+            "La pièce porte un projet propre : réformer les mœurs, défendre le théâtre, peut-être viser l’autorité ottomane."
+          ]
+        }
+      ],
+      "attendus": [
+        "La réponse prend position et ne se contente pas d’une liste.",
+        "Au moins deux scènes précises sont comparées.",
+        "Les changements sont expliqués par le contexte social.",
+        "Le rôle du Caragueuse comme intermédiaire est signalé.",
+        "Les hypothèses restent des hypothèses, par exemple la critique des Ottomans.",
+        "La conclusion répond à la question avec nuance."
+      ],
+      "piege": "Évite de résumer les deux pièces l’une après l’autre : compare-les point par point.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-s-08",
+      "genre": "reflexion",
+      "duree": 60,
+      "titre": "Une citation de Naqqash",
+      "sujet": "Analysez cette citation et montrez dans quelle mesure elle définit le théâtre de Naqqash.",
+      "documents": [
+        {
+          "reference": "Maroun Naqqash, discours préliminaire à Al-Bakhil",
+          "texte": "« […] un théâtre de qualité, de l’or européen coulé dans un moule arabe. »"
+        }
+      ],
+      "demande": "Expliquer l’image terme à terme, la situer, puis la confronter aux œuvres.",
+      "plan": [
+        {
+          "titre": "Expliquer l’image",
+          "points": [
+            "L’or : une matière précieuse, le théâtre découvert en Italie et chez Molière.",
+            "Le moule : la forme donnée pour le public arabe, sa langue, sa musique, ses valeurs.",
+            "Le contexte : un discours prononcé avant Al-Bakhil pour convaincre un public qui découvre le genre."
+          ]
+        },
+        {
+          "titre": "Une définition fidèle à ses pièces",
+          "points": [
+            "Al-Bakhil : intrigue de Molière, mais vers, mélodies et dialectes.",
+            "Al-Salit al-Hasud : Le Misanthrope et Le Bourgeois gentilhomme dans la société libanaise."
+          ]
+        },
+        {
+          "titre": "Les limites de l’image",
+          "points": [
+            "Dans Abou Hassan, c’est la matière qui est arabe et la technique qui est européenne : l’image s’inverse.",
+            "Un siècle plus tard, al-Hakim juge qu’adapter le contenu ne suffit pas et cherche un moule vraiment arabe."
+          ]
+        }
+      ],
+      "attendus": [
+        "Les deux termes de l’image sont expliqués.",
+        "La citation est située : auteur, discours, 1847, Nahda.",
+        "Au moins deux pièces servent d’exemples.",
+        "Une limite de la citation est discutée.",
+        "Un lien est fait avec al-Hakim ou un autre auteur."
+      ],
+      "piege": "Ne prends pas la citation comme prétexte pour réciter la biographie de Naqqash : reviens toujours à l’image.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            34,
+            35,
+            36,
+            37
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            25,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-s-09",
+      "genre": "reflexion",
+      "duree": 60,
+      "titre": "Imiter pour créer",
+      "sujet": "À partir de cette citation, montrez les liens entre l’imitation et la création chez Naqqash, al-Hakim et Hamdanallah.",
+      "documents": [
+        {
+          "reference": "Tawfiq al-Hakim, introduction de Qalibuna al-masrahi, 1967 (traduction citée dans le cours)",
+          "texte": "« L’art commence toujours par la traduction et aboutit à l’originalité, il commence par l’imitation et aboutit à la créativité… »"
+        }
+      ],
+      "demande": "Une question de synthèse : organiser par idées et faire dialoguer les trois auteurs dans chaque partie.",
+      "plan": [
+        {
+          "titre": "L’imitation, point de départ assumé",
+          "points": [
+            "Naqqash s’inspire de Molière et de l’opéra italien.",
+            "Al-Hakim s’exerce à tous les genres européens pour combler un retard."
+          ]
+        },
+        {
+          "titre": "L’adaptation, premier pas vers l’originalité",
+          "points": [
+            "Naqqash change la langue, la musique et la morale des pièces.",
+            "Al-Hakim introduit thèmes et arts populaires, mais juge le résultat encore superficiel."
+          ]
+        },
+        {
+          "titre": "La création d’une forme propre",
+          "points": [
+            "Qalibuna al-masrahi inverse le rapport : les œuvres européennes entrent dans un modèle arabe.",
+            "Hakawati Napata fusionne conte et scène, et met cette forme au service d’une critique politique."
+          ]
+        }
+      ],
+      "attendus": [
+        "La thèse d’al-Hakim est reformulée avec précision.",
+        "Les trois auteurs sont mis en relation dans le développement.",
+        "Chaque idée s’appuie sur une œuvre citée.",
+        "La réponse montre une progression, sans mépriser les premières étapes.",
+        "Une nuance est apportée : la création garde des emprunts."
+      ],
+      "piege": "Ne fais pas une partie par auteur : le jury attend des liens, pas trois fiches.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            23,
+            33,
+            34,
+            35,
+            36,
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-s-10",
+      "genre": "reflexion",
+      "duree": 60,
+      "titre": "Deux témoins du karagöz",
+      "sujet": "Comparez ces deux témoignages de voyageurs. Qu’apprend-on sur le karagöz, et sur leurs auteurs ?",
+      "documents": [
+        {
+          "reference": "Document 1 : Gérard de Nerval, Voyage en Orient",
+          "texte": "« Le mari revient et s’applaudit d’apprendre que la chasteté de karagöz lui a conservé une femme pure. Cette pièce est le triomphe de l’amitié. »"
+        },
+        {
+          "reference": "Document 2 : Charles Rolland, La Turquie contemporaine",
+          "texte": "« Je viens d’assister à une représentation du Polichinelle turc, karagöz, l’homme aux yeux noirs. J’en suis sorti stupéfait, consterné, dirais-je, pour mieux peindre mes impressions. »"
+        }
+      ],
+      "demande": "Une analyse critique de documents : ce qu’ils disent, d’où ils parlent, ce qu’on peut en retenir.",
+      "plan": [
+        {
+          "titre": "Présenter et comparer",
+          "points": [
+            "Nerval, Voyage en Orient : il raconte la pièce et conclut sur sa morale.",
+            "Rolland, La Turquie contemporaine : il commente et s’indigne, surtout de la présence d’enfants."
+          ]
+        },
+        {
+          "titre": "Ce qu’ils apprennent sur le spectacle",
+          "points": [
+            "Forme : montreur unique, musique, interactivité chez Nerval, absence de suspense chez Rolland.",
+            "Fond : licence sexuelle chez les deux, satire de toute la société surtout chez Rolland."
+          ]
+        },
+        {
+          "titre": "Ce qu’ils révèlent des voyageurs",
+          "points": [
+            "Des critères européens : pudeur, comparaison avec Polichinelle, les Atellanes ou Molière.",
+            "Des sources utiles, mais situées : il faut les croiser, par exemple avec Gautier ou Thalasso."
+          ]
+        }
+      ],
+      "attendus": [
+        "Les deux documents sont présentés : auteur, ouvrage, époque.",
+        "Les ressemblances et les différences sont précises.",
+        "L’analyse s’appuie sur des mots des extraits.",
+        "Le jugement moral est distingué du fait observé.",
+        "Le point de vue européen des auteurs est discuté.",
+        "Une autre source est proposée pour vérifier."
+      ],
+      "piege": "Ne prends pas ces récits pour des descriptions neutres, mais ne les rejette pas non plus : un témoignage partial reste une source.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-s-11",
+      "genre": "reflexion",
+      "duree": 60,
+      "titre": "La place du public",
+      "sujet": "Quel rôle le public joue-t-il dans les spectacles arabes, du karagöz à Hakawati Napata ?",
+      "demande": "Une question globale : suivre une idée à travers les cours et montrer comment elle évolue.",
+      "plan": [
+        {
+          "titre": "Un public participant dans les formes traditionnelles",
+          "points": [
+            "Le montreur de karagöz ou de Rayel Zil réagit à la salle.",
+            "Autour du conteur, dans la halqa, le spectateur peut intervenir dans le récit."
+          ]
+        },
+        {
+          "titre": "Un public à conquérir, puis mis à distance",
+          "points": [
+            "Le théâtre à l’italienne sépare la scène et la salle.",
+            "Naqqash doit expliquer le genre : discours préliminaire, dialogue chanté entre Rali et Karad."
+          ]
+        },
+        {
+          "titre": "Un public redevenu acteur",
+          "points": [
+            "Idriss et Wannous réclament sa participation ou sa prise de conscience.",
+            "Al-Hakim le met en contact direct avec trois artistes.",
+            "Hamdanallah en fait tour à tour un auditoire, un témoin, un public de théâtre et un peuple berné."
+          ]
+        }
+      ],
+      "attendus": [
+        "Une idée directrice est annoncée dès l’introduction.",
+        "Au moins trois cours ou auteurs sont mobilisés.",
+        "La halqa ou l’interactivité est définie.",
+        "Les étapes du rôle du public dans Hakawati Napata sont expliquées.",
+        "La dimension politique de la participation est abordée.",
+        "La conclusion fait le bilan de l’évolution."
+      ],
+      "piege": "Ne transforme pas ta réponse en histoire générale du théâtre arabe : chaque paragraphe doit parler du public.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 1 _ Introduction.pdf",
+          "pages": [
+            4,
+            10,
+            14,
+            18,
+            19
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 2 _ Le théâtre arabe de Molière à l'arabisation.pdf",
+          "pages": [
+            9,
+            10,
+            11,
+            12,
+            19,
+            20
+          ]
+        },
+        {
+          "fichier": "Littérature S5 - 3 _ L'arabisation du théâtre De Maroun an-Naqqash à Hakawati Napata.pdf",
+          "pages": [
+            14,
+            15,
+            16,
+            39,
+            40,
+            41,
+            42,
+            43
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lit-s-12",
+      "genre": "reflexion",
+      "duree": 60,
+      "titre": "Goha : pont ou exotisme ?",
+      "sujet": "Le film Goha de Baratier et Schehadé est-il un pont entre deux cultures ou un regard exotique sur l’Orient ?",
+      "demande": "Une discussion équilibrée qui s’appuie sur des images précises du film et sur sa réception.",
+      "plan": [
+        {
+          "titre": "Un projet de rencontre",
+          "points": [
+            "Un film réalisé un an après l’indépendance de la Tunisie, avec Schehadé, « poète des deux rives ».",
+            "Le conteur, le café et le personnage de Goha citent le monde arabo-musulman."
+          ]
+        },
+        {
+          "titre": "Le risque de l’exotisme",
+          "points": [
+            "Un Orient rêvé, que la critique rapproche de Loti ou de Farrère.",
+            "Segalen dénonce la partialité et la stéréotypie de ce regard.",
+            "Le malaise du public tunisien, que Baratier reconnaît en 1986."
+          ]
+        },
+        {
+          "titre": "Une réponse poétique",
+          "points": [
+            "Le film ne prétend pas copier le réel : couleurs de peintre, bal des ombres, portraits animés.",
+            "L’eau, tour à tour enfermement, amour et mort, construit un second récit.",
+            "Un objet hybride, entre réappropriation et distanciation."
+          ]
+        }
+      ],
+      "attendus": [
+        "Les deux thèses sont défendues avec des arguments.",
+        "L’exotisme est défini à l’aide de Segalen.",
+        "Au moins deux séquences ou images précises sont analysées.",
+        "La réception tunisienne est prise en compte.",
+        "La notion d’hybridité est utilisée correctement.",
+        "La conclusion prend position."
+      ],
+      "piege": "Ne juge pas le film sur sa fidélité au réel : il se présente comme un conte poétique.",
+      "sources": [
+        {
+          "fichier": "Littérature S5 - 4 _ Goha de Baratier et Schehadé.pdf",
+          "pages": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
       ]
     }
   ]

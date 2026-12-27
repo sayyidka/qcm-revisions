@@ -34,4 +34,5 @@ it('écrit les pages en toutes lettres', () => {
   expect(textePages([3])).toBe('page 3')
   expect(textePages([3, 4])).toBe('pages 3 et 4')
   expect(textePages([3, 4, 5])).toBe('pages 3 à 5')
+  expect(textePages([3, 7, 8, 9, 12])).toBe('pages 3, 7 à 9 et 12')
 })

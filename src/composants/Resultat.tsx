@@ -1,4 +1,4 @@
-import { LIBELLES, TYPES, estJuste, textePages } from '../lib/serie'
+import { LIBELLES, TYPES, estJuste, sourcesDe, texteSources } from '../lib/serie'
 import type { Matiere, Question, Serie } from '../lib/types'
 
 interface Props {
@@ -73,7 +73,7 @@ export default function Resultat({ matiere, serie, questions, ...actions }: Prop
             </p>
             <p>{q.explication}</p>
             <p className="note">
-              À relire : {matiere.cours.find((c) => c.id === q.cours)!.fichier}, {textePages(q.pages)}
+              À relire : {texteSources(sourcesDe(matiere, q))}
             </p>
           </details>
         ))}

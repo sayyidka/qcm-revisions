@@ -1,8 +1,9 @@
 import { useMemo, useState } from 'react'
 import { useProgression } from '../lib/progression'
-import { creerSerie, estJuste } from '../lib/serie'
+import { creerSerie, estJuste, sourcesDe } from '../lib/serie'
 import type { Matiere, Question } from '../lib/types'
 import Accueil from './Accueil'
+import Ecrits from './Ecrits'
 import Quiz from './Quiz'
 import Resultat from './Resultat'
 
@@ -12,7 +13,7 @@ interface Props {
   onMatiere: (cle: string) => void
 }
 
-type Vue = 'accueil' | 'quiz' | 'resultat'
+type Vue = 'accueil' | 'quiz' | 'resultat' | 'ecrits'
 
 /** Une matière : réglages, série en cours et résultat. */
 export default function Espace({ matiere, matieres, onMatiere }: Props) {
@@ -37,7 +38,7 @@ export default function Espace({ matiere, matieres, onMatiere }: Props) {
       <Quiz
         key={element.id}
         question={question}
-        fichier={matiere.cours.find((c) => c.id === question.cours)!.fichier}
+        sources={sourcesDe(matiere, question)}
         ordre={element.ordre}
         reponse={serie.reponses[element.id]}
         position={serie.position}
@@ -80,6 +81,17 @@ export default function Espace({ matiere, matieres, onMatiere }: Props) {
     )
   }
 
+  if (vue === 'ecrits' && matiere.sujets) {
+    return (
+      <Ecrits
+        sujets={matiere.sujets}
+        ecrits={progression.ecrits}
+        onModifier={(id, ecrit) => modifier({ ecrits: { ...progression.ecrits, [id]: ecrit } })}
+        onAccueil={() => aller('accueil')}
+      />
+    )
+  }
+
   return (
     <Accueil
       matiere={matiere}
@@ -89,6 +101,7 @@ export default function Espace({ matiere, matieres, onMatiere }: Props) {
       modifier={modifier}
       onCommencer={commencer}
       onReprendre={() => aller('quiz')}
+      onEcrits={() => aller('ecrits')}
     />
   )
 }

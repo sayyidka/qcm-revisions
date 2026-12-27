@@ -11,6 +11,7 @@ interface Props {
   modifier: (changement: Partial<Progression>) => void
   onCommencer: (questions: Question[], nombre?: number) => void
   onReprendre: () => void
+  onEcrits: () => void
 }
 
 const NOMBRES = [10, 20, 50, 0]
@@ -30,7 +31,8 @@ export default function Accueil(props: Props) {
     <>
       <h1>QCM de révision</h1>
       <p className="sous-titre">
-        {matiere.matiere} : {matiere.questions.length} questions, {matiere.cours.length} cours
+        {matiere.matiere} : {matiere.questions.length} questions, {matiere.cours.filter((c) => !c.transversal).length}{' '}
+        cours
       </p>
       <Scene />
       <div className="panneau sous-scene">
@@ -124,6 +126,15 @@ export default function Accueil(props: Props) {
             </button>
           )}
         </div>
+        {!!matiere.sujets?.length && (
+          <section className="ecrit-accueil">
+            <h2>S’entraîner à l’écrit</h2>
+            <p>
+              {matiere.sujets.length} sujets type examen à rédiger, avec un plan et les points attendus.
+            </p>
+            <button onClick={props.onEcrits}>Voir les sujets</button>
+          </section>
+        )}
         {signalees.length > 0 && (
           <Signalees
             questions={matiere.questions.filter((q) => signalees.includes(q.id))}

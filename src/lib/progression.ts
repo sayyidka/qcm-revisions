@@ -29,6 +29,7 @@ function initiale(matiere: Matiere): Progression {
     serie: null,
     derniers: {},
     signalees: [],
+    ecrits: {},
   }
 }
 

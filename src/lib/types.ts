@@ -5,6 +5,12 @@ export interface Choix {
   texte: string
 }
 
+/** Pages à relire dans un PDF. */
+export interface Source {
+  fichier: string
+  pages: number[]
+}
+
 export interface Question {
   id: string
   cours: number
@@ -14,15 +20,44 @@ export interface Question {
   choix: Choix[]
   bonnes_reponses: string[]
   explication: string
-  pages: number[]
+  /** Pages du PDF du cours. Remplacé par `sources` pour une question qui porte sur plusieurs PDF. */
+  pages?: number[]
+  sources?: Source[]
 }
 
 export interface Cours {
   id: number
   titre: string
-  fichier: string
+  /** Absent pour un cours transversal, dont chaque question cite ses `sources`. */
+  fichier?: string
+  transversal?: boolean
   themes: string[]
   nombre_questions: number
+}
+
+export type GenreSujet = 'connaissance' | 'reflexion'
+
+/** Sujet d'examen à rédiger, avec son plan et ses points attendus. */
+export interface Sujet {
+  id: string
+  genre: GenreSujet
+  /** Durée conseillée, en minutes. */
+  duree: number
+  titre: string
+  sujet: string
+  documents?: { reference: string; texte: string }[]
+  demande: string
+  plan: { titre: string; points: string[] }[]
+  attendus: string[]
+  piege: string
+  sources: Source[]
+}
+
+/** Travail sur un sujet : brouillon, corrigé ouvert ou non, points attendus cochés. */
+export interface Ecrit {
+  texte: string
+  corrige: boolean
+  coches: number[]
 }
 
 /** Contenu d'un fichier de src/matieres. */
@@ -33,6 +68,7 @@ export interface FichierMatiere {
   nombre_questions: number
   cours: Cours[]
   questions: Question[]
+  sujets?: Sujet[]
 }
 
 /** Matière chargée. `cle` est le nom du fichier sans extension : la progression est enregistrée sous ce nom. */
@@ -65,4 +101,5 @@ export interface Progression {
   /** Dernier résultat connu pour chaque question. */
   derniers: Record<string, boolean>
   signalees: string[]
+  ecrits: Record<string, Ecrit>
 }

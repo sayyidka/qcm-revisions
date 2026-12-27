@@ -314,7 +314,7 @@ details p {
 }
 textarea {
   width: 100%;
-  font: 16px/1.4 inherit;
+  font: inherit;
   padding: 10px;
   border: 1.5px solid var(--line);
   border-radius: 10px;
@@ -323,11 +323,15 @@ textarea {
 }
 @media (max-width: 480px) {
   .choix em {
+    flex: none;
     font-size: 13px;
-    max-width: 90px;
+    max-width: 66px;
+  }
+  .choix button {
+    padding: 12px;
   }
   .actions button {
-    flex: 1;
+    flex: 1 1 130px;
   }
 }
 .signalees {
@@ -338,4 +342,90 @@ textarea {
 }
 .ratees {
   margin-top: 24px;
+}
+
+h3 {
+  font-size: 18px;
+  margin: 24px 0 6px;
+}
+.titre-panneau {
+  color: var(--ink);
+}
+.ecrit-accueil {
+  border-top: 1px solid var(--line);
+  margin-top: 26px;
+  padding-top: 22px;
+}
+.ecrit-accueil p {
+  margin: 6px 0 14px;
+}
+.groupe-sujets {
+  margin-top: 26px;
+}
+.liste-sujets {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+.liste-sujets button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+}
+.liste-sujets small {
+  flex: none;
+  color: #4c5f56;
+  font-size: 14px;
+}
+figure {
+  margin: 20px 0 0;
+  padding: 14px 18px;
+  border-radius: 10px;
+  background: var(--choisi);
+}
+blockquote {
+  margin: 0;
+}
+figcaption {
+  margin-top: 6px;
+  font-size: 15px;
+  color: #4c5f56;
+}
+.reponse {
+  display: block;
+  margin-top: 22px;
+}
+.reponse span {
+  font-weight: 700;
+}
+.reponse textarea {
+  margin-top: 8px;
+  resize: vertical;
+}
+.corrige {
+  border-top: 1px solid var(--line);
+  margin-top: 26px;
+}
+.corrige p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.corrige ol,
+.corrige ul {
+  margin: 6px 0;
+  padding-left: 22px;
+}
+.corrige ol > li {
+  margin-bottom: 12px;
+}
+.corrige fieldset {
+  margin: 24px 0 0;
+}
+.corrige fieldset .note {
+  margin-bottom: 10px;
+}
+.corrige > .note {
+  margin-top: 20px;
 }

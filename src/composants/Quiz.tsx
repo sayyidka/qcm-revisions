@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
-import { LIBELLES, estJuste, textePages } from '../lib/serie'
-import type { Question } from '../lib/types'
+import { LIBELLES, estJuste, texteSources } from '../lib/serie'
+import type { Question, Source } from '../lib/types'
 
 interface Props {
   question: Question
-  /** Nom du PDF du cours, affiché dans la correction. */
-  fichier: string
+  /** PDF et pages à relire, affichés dans la correction. */
+  sources: Source[]
   ordre: string[]
   /** Absente tant que la question n'est pas validée. */
   reponse?: string[]
@@ -115,7 +115,7 @@ export default function Quiz(props: Props) {
               <strong>{juste ? 'Bonne réponse' : 'Mauvaise réponse'}</strong>
               <p>{question.explication}</p>
               <p className="note">
-                À relire : {props.fichier}, {textePages(question.pages)}
+                À relire : {texteSources(props.sources)}
               </p>
             </div>
           )}
