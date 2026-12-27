@@ -1,16 +1,18 @@
 :root {
   color-scheme: light;
-  --fond: #1d3a8a;
-  --deep: #112459;
+  --fond: #14513f;
+  --deep: #0c3629;
   --lamp: #f2b632;
-  --ink: #141a30;
+  --ink: #14201b;
   --paper: #fff;
-  --blue: #1b4f9c;
+  --accent: #14513f;
+  --choisi: #fdf3d6;
+  --choisi-bord: #a87708;
   --ok: #0b6b4f;
   --okbg: #dcf3e8;
   --ko: #b3161f;
   --kobg: #fde3e1;
-  --line: #bcc4d8;
+  --line: #bccac3;
 }
 * {
   box-sizing: border-box;
@@ -49,7 +51,7 @@ h2 {
   line-height: 1.25;
 }
 .sous-titre {
-  color: #dde6ff;
+  color: #d8efe5;
   margin: 6px 0 20px;
 }
 .scene {
@@ -96,18 +98,18 @@ legend {
   cursor: pointer;
 }
 .option:has(:checked) {
-  border-color: var(--blue);
-  background: #e9f0fb;
+  border-color: var(--choisi-bord);
+  background: var(--choisi);
 }
 .option span:nth-child(2) {
   flex: 1;
 }
 .option small {
-  color: #4f5a78;
+  color: #4c5f56;
   font-size: 14px;
 }
 input {
-  accent-color: var(--blue);
+  accent-color: var(--accent);
   width: 18px;
   height: 18px;
   margin: 0;
@@ -124,8 +126,8 @@ button {
   padding: 9px 18px;
 }
 .principal {
-  background: var(--blue);
-  border-color: var(--blue);
+  background: var(--accent);
+  border-color: var(--accent);
   color: #fff;
   font-weight: 700;
 }
@@ -133,9 +135,9 @@ button:disabled {
   cursor: default;
 }
 .principal:disabled {
-  background: #d3d8e4;
-  border-color: #d3d8e4;
-  color: #4a5470;
+  background: #d3ddd8;
+  border-color: #d3ddd8;
+  color: #46564f;
 }
 :focus-visible {
   outline: 3px solid #e39a00;
@@ -164,7 +166,7 @@ h2:focus {
 .entete button {
   background: none;
   color: #fff;
-  border-color: #8ea3dc;
+  border-color: #7fb5a1;
 }
 .avancement {
   height: 8px;
@@ -180,7 +182,7 @@ h2:focus {
 }
 .repere {
   font-size: 15px;
-  color: #4f5a78;
+  color: #4c5f56;
   margin: 0 0 10px;
 }
 .type {
@@ -210,7 +212,7 @@ h2:focus {
   flex: none;
   width: 26px;
   height: 26px;
-  border: 2px solid #6c7896;
+  border: 2px solid #67796f;
   border-radius: 50%;
   display: grid;
   place-items: center;
@@ -220,12 +222,12 @@ h2:focus {
   border-radius: 6px;
 }
 .choix [aria-checked='true'] {
-  border-color: var(--blue);
-  background: #e9f0fb;
+  border-color: var(--choisi-bord);
+  background: var(--choisi);
 }
 .choix [aria-checked='true'] b {
-  background: var(--blue);
-  border-color: var(--blue);
+  background: var(--accent);
+  border-color: var(--accent);
   color: #fff;
 }
 .choix em {
@@ -285,7 +287,7 @@ h2:focus {
 }
 .jauge {
   height: 12px;
-  background: #dfe4f0;
+  background: #dde7e2;
   border-radius: 9px;
   overflow: hidden;
   margin-top: 4px;
@@ -293,7 +295,7 @@ h2:focus {
 .jauge i {
   display: block;
   height: 100%;
-  background: var(--blue);
+  background: var(--accent);
 }
 details {
   border-top: 1px solid var(--line);
@@ -308,7 +310,7 @@ details p {
 }
 .note {
   font-size: 15px;
-  color: #4f5a78;
+  color: #4c5f56;
 }
 textarea {
   width: 100%;

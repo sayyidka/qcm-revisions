@@ -30,14 +30,14 @@ const ETOILES = Array.from({ length: 2 * 11 }, (_, n) => {
 export default function Scene() {
   return (
     <svg className="scene" viewBox={`0 0 860 ${PAS}`} aria-hidden="true">
-      <rect width="860" height={PAS} fill="#16296b" />
+      <rect width="860" height={PAS} fill="#0c3629" />
       {ETOILES.map(({ x, y, couleur }) => (
         <g key={`${x}-${y}`} transform={`translate(${x} ${y})`}>
           <polygon points={GRANDE} fill={couleur} />
-          <polygon points={MOYENNE} fill="#1d3a8a" />
+          <polygon points={MOYENNE} fill="#14513f" />
           <polygon points={PETITE} fill={couleur} />
           {/* Losange entre quatre étoiles, en haut à gauche de celle-ci. */}
-          <path d={`M${-PAS / 2} ${-PAS / 2 - 14}l14 14-14 14-14-14z`} fill="#5fb7c9" />
+          <path d={`M${-PAS / 2} ${-PAS / 2 - 14}l14 14-14 14-14-14z`} fill="#8fd0b4" />
         </g>
       ))}
     </svg>
