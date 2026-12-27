@@ -1,16 +1,16 @@
 :root {
   color-scheme: light;
-  --red: #7a1230;
-  --deep: #560a20;
-  --lamp: #ffd873;
-  --ink: #230a12;
+  --fond: #1d3a8a;
+  --deep: #112459;
+  --lamp: #f2b632;
+  --ink: #141a30;
   --paper: #fff;
   --blue: #1b4f9c;
   --ok: #0b6b4f;
   --okbg: #dcf3e8;
   --ko: #b3161f;
   --kobg: #fde3e1;
-  --line: #cdb9be;
+  --line: #bcc4d8;
 }
 * {
   box-sizing: border-box;
@@ -19,7 +19,7 @@
 body {
   margin: 0;
   min-height: 100vh;
-  background: var(--red);
+  background: var(--fond);
   color: var(--ink);
   font:
     17px/1.5 'Figtree Variable',
@@ -49,7 +49,7 @@ h2 {
   line-height: 1.25;
 }
 .sous-titre {
-  color: #ffe3ea;
+  color: #dde6ff;
   margin: 6px 0 20px;
 }
 .scene {
@@ -103,7 +103,7 @@ legend {
   flex: 1;
 }
 .option small {
-  color: #6d4d56;
+  color: #4f5a78;
   font-size: 14px;
 }
 input {
@@ -133,9 +133,9 @@ button:disabled {
   cursor: default;
 }
 .principal:disabled {
-  background: #d9ced1;
-  border-color: #d9ced1;
-  color: #5d454c;
+  background: #d3d8e4;
+  border-color: #d3d8e4;
+  color: #4a5470;
 }
 :focus-visible {
   outline: 3px solid #e39a00;
@@ -164,7 +164,7 @@ h2:focus {
 .entete button {
   background: none;
   color: #fff;
-  border-color: #c98a9b;
+  border-color: #8ea3dc;
 }
 .avancement {
   height: 8px;
@@ -180,7 +180,7 @@ h2:focus {
 }
 .repere {
   font-size: 15px;
-  color: #6d4d56;
+  color: #4f5a78;
   margin: 0 0 10px;
 }
 .type {
@@ -210,7 +210,7 @@ h2:focus {
   flex: none;
   width: 26px;
   height: 26px;
-  border: 2px solid #8b6b74;
+  border: 2px solid #6c7896;
   border-radius: 50%;
   display: grid;
   place-items: center;
@@ -284,7 +284,7 @@ h2:focus {
 }
 .jauge {
   height: 12px;
-  background: #eadfe2;
+  background: #dfe4f0;
   border-radius: 9px;
   overflow: hidden;
   margin-top: 4px;
@@ -307,7 +307,7 @@ details p {
 }
 .note {
   font-size: 15px;
-  color: #6d4d56;
+  color: #4f5a78;
 }
 textarea {
   width: 100%;
