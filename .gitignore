@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+*.local
+
+# Les cours ne vont pas dans le dépôt
+*.pdf
