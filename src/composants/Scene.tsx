@@ -1,4 +1,4 @@
-/** Décor de l'accueil : un motif d'étoiles à huit branches, commun à toutes les matières. */
+/** Décor de l'accueil : une frise d'étoiles à huit branches, commun à toutes les matières. */
 const PAS = 86
 const COULEURS = ['#f2b632', '#ffffff', '#e8623f']
 
@@ -16,20 +16,21 @@ const GRANDE = etoile(PAS / 2)
 const MOYENNE = etoile((PAS / 2) * 0.62)
 const PETITE = etoile((PAS / 2) * 0.3)
 
-const ETOILES = Array.from({ length: 4 * 11 }, (_, n) => {
+// Une seule rangée d'étoiles, plus une colonne et une ligne pour compléter les losanges des bords.
+const ETOILES = Array.from({ length: 2 * 11 }, (_, n) => {
   const ligne = Math.floor(n / 11)
   const colonne = n % 11
   return {
     x: colonne * PAS + PAS / 2,
-    y: ligne * PAS + 39,
+    y: ligne * PAS + PAS / 2,
     couleur: COULEURS[(colonne + 2 * ligne) % 3],
   }
 })
 
 export default function Scene() {
   return (
-    <svg className="scene" viewBox="0 0 860 250" aria-hidden="true">
-      <rect width="860" height="250" fill="#16296b" />
+    <svg className="scene" viewBox={`0 0 860 ${PAS}`} aria-hidden="true">
+      <rect width="860" height={PAS} fill="#16296b" />
       {ETOILES.map(({ x, y, couleur }) => (
         <g key={`${x}-${y}`} transform={`translate(${x} ${y})`}>
           <polygon points={GRANDE} fill={couleur} />
