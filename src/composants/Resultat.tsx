@@ -73,7 +73,7 @@ export default function Resultat({ matiere, serie, questions, ...actions }: Prop
             </p>
             <p>{q.explication}</p>
             <p className="note">
-              Cours {q.cours}, {textePages(q.pages)}
+              À relire : {matiere.cours.find((c) => c.id === q.cours)!.fichier}, {textePages(q.pages)}
             </p>
           </details>
         ))}

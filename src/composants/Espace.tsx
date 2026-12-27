@@ -37,6 +37,7 @@ export default function Espace({ matiere, matieres, onMatiere }: Props) {
       <Quiz
         key={element.id}
         question={question}
+        fichier={matiere.cours.find((c) => c.id === question.cours)!.fichier}
         ordre={element.ordre}
         reponse={serie.reponses[element.id]}
         position={serie.position}

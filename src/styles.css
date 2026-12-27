@@ -264,6 +264,7 @@ h2:focus {
 }
 .correction p {
   margin: 4px 0 0;
+  overflow-wrap: anywhere;
 }
 .correction strong {
   color: var(--ko);

@@ -12,6 +12,10 @@ describe.each(matieres)('$cle.json', ({ cours, questions, nombre_questions }) =>
       expect(questions.filter((q) => q.cours === c.id)).toHaveLength(c.nombre_questions)
   })
 
+  it('indique le PDF source de chaque cours', () => {
+    for (const c of cours) expect(c.fichier, `cours ${c.id}`).toMatch(/\S\.pdf$/)
+  })
+
   it('a des identifiants uniques', () => {
     expect(new Set(questions.map((q) => q.id)).size).toBe(questions.length)
   })

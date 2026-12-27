@@ -4,6 +4,8 @@ import type { Question } from '../lib/types'
 
 interface Props {
   question: Question
+  /** Nom du PDF du cours, affiché dans la correction. */
+  fichier: string
   ordre: string[]
   /** Absente tant que la question n'est pas validée. */
   reponse?: string[]
@@ -113,7 +115,7 @@ export default function Quiz(props: Props) {
               <strong>{juste ? 'Bonne réponse' : 'Mauvaise réponse'}</strong>
               <p>{question.explication}</p>
               <p className="note">
-                À relire : cours {question.cours}, {textePages(question.pages)}
+                À relire : {props.fichier}, {textePages(question.pages)}
               </p>
             </div>
           )}
