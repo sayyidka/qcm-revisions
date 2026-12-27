@@ -4,6 +4,25 @@ import type { Matiere, Progression } from './types'
 
 const cleStockage = (matiere: Matiere) => `qcm-revision:${matiere.cle}`
 
+const CLE_DERNIERE_MATIERE = 'qcm-derniere-matiere'
+
+/** Dernière matière choisie, pour la rouvrir à la visite suivante. */
+export function lireDerniereMatiere(): string | null {
+  try {
+    return localStorage.getItem(CLE_DERNIERE_MATIERE)
+  } catch {
+    return null
+  }
+}
+
+export function enregistrerDerniereMatiere(cle: string) {
+  try {
+    localStorage.setItem(CLE_DERNIERE_MATIERE, cle)
+  } catch {
+    // Stockage indisponible (navigation privée) : le choix vaut pour cette visite.
+  }
+}
+
 function initiale(matiere: Matiere): Progression {
   return {
     reglages: { cours: matiere.cours.map((c) => c.id), types: TYPES, nombre: 20 },

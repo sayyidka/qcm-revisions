@@ -1,16 +1,22 @@
 import { useEffect, useState } from 'react'
 import Espace from './composants/Espace'
 import { chargerMatieres } from './lib/matieres'
+import { enregistrerDerniereMatiere, lireDerniereMatiere } from './lib/progression'
 import type { Matiere } from './lib/types'
 
 export default function App() {
   const [matieres, setMatieres] = useState<Matiere[] | null>(null)
   const [erreur, setErreur] = useState(false)
-  const [cle, setCle] = useState<string | null>(null)
+  const [cle, setCle] = useState(lireDerniereMatiere)
 
   useEffect(() => {
     chargerMatieres().then(setMatieres, () => setErreur(true))
   }, [])
+
+  const choisirMatiere = (nouvelle: string) => {
+    setCle(nouvelle)
+    enregistrerDerniereMatiere(nouvelle)
+  }
 
   if (!matieres?.length) {
     return (
@@ -30,7 +36,7 @@ export default function App() {
   const matiere = matieres.find((m) => m.cle === cle) ?? matieres[0]
   return (
     <main>
-      <Espace key={matiere.cle} matiere={matiere} matieres={matieres} onMatiere={setCle} />
+      <Espace key={matiere.cle} matiere={matiere} matieres={matieres} onMatiere={choisirMatiere} />
     </main>
   )
 }
