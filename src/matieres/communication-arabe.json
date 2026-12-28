@@ -1,0 +1,6680 @@
+{
+  "version": 1,
+  "matiere": "Communication arabe",
+  "langue": "fr",
+  "types": {
+    "unique": "Une seule bonne réponse",
+    "multiple": "Plusieurs bonnes réponses",
+    "vrai_faux": "Vrai ou faux"
+  },
+  "nombre_questions": 200,
+  "cours": [
+    {
+      "id": 1,
+      "titre": "Se présenter et parler de soi",
+      "fichier": "Se présenter-parler de soi dans un cadre professionnel.pdf",
+      "themes": [
+        "Dialogue",
+        "Lexique",
+        "Se présenter"
+      ],
+      "nombre_questions": 18
+    },
+    {
+      "id": 2,
+      "titre": "La lettre et l’e-mail professionnels",
+      "fichier": "Rédiger une lettre et un email professionnels.pdf",
+      "themes": [
+        "Règles",
+        "En-tête",
+        "Structure",
+        "Titres",
+        "Clôture",
+        "Exemples",
+        "Lexique",
+        "Formules",
+        "Rédiger un mail"
+      ],
+      "nombre_questions": 36
+    },
+    {
+      "id": 3,
+      "titre": "Les mémos et notes de service",
+      "fichier": "Rédaction de mémos et de notes de service.pdf",
+      "themes": [
+        "Définition",
+        "Longueur",
+        "En-tête",
+        "Ouverture",
+        "Contexte",
+        "Présentation",
+        "Suite",
+        "Clôture",
+        "Exemple",
+        "Lexique",
+        "Rédiger"
+      ],
+      "nombre_questions": 22
+    },
+    {
+      "id": 4,
+      "titre": "Les questionnaires",
+      "fichier": "Élaboration de questionnaires.pdf",
+      "themes": [
+        "Objectif",
+        "Types",
+        "Formulation",
+        "Structure",
+        "Éthique",
+        "Exemple",
+        "Lexique",
+        "Rédiger"
+      ],
+      "nombre_questions": 27
+    },
+    {
+      "id": 5,
+      "titre": "Les offres d’emploi",
+      "fichier": "Rédaction des offres demploi.pdf",
+      "themes": [
+        "Contexte",
+        "Lexique",
+        "Offre 1",
+        "Offre 2",
+        "Candidature"
+      ],
+      "nombre_questions": 27
+    },
+    {
+      "id": 6,
+      "titre": "La lettre de motivation",
+      "fichier": "Rédaction d’une lettre de motivation.pdf",
+      "themes": [
+        "Importance",
+        "En-tête",
+        "Salutation",
+        "Introduction",
+        "Compétences",
+        "Personnalisation",
+        "Erreurs",
+        "Motivations",
+        "Exemples",
+        "Lexique",
+        "Exercice"
+      ],
+      "nombre_questions": 32
+    },
+    {
+      "id": 7,
+      "titre": "Les communiqués de presse",
+      "fichier": "Rédaction de communiqués de presse.pdf",
+      "themes": [
+        "Définition",
+        "Importance",
+        "Public",
+        "Titre",
+        "Structure",
+        "Style",
+        "Pyramide",
+        "Mise en forme",
+        "Citations",
+        "Données",
+        "Adaptation",
+        "Lexique",
+        "Formules",
+        "Exemples",
+        "Exercice",
+        "Objectif"
+      ],
+      "nombre_questions": 38
+    }
+  ],
+  "questions": [
+    {
+      "id": "com-c1-001",
+      "cours": 1,
+      "theme": "Dialogue",
+      "type": "unique",
+      "question": "Dans le dialogue, où Ahmed et Sarah discutent-ils ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Au téléphone, pendant la pause déjeuner"
+        },
+        {
+          "id": "b",
+          "texte": "Dans le bureau du directeur, avant la réunion"
+        },
+        {
+          "id": "c",
+          "texte": "Au restaurant de l’entreprise, après la réunion"
+        },
+        {
+          "id": "d",
+          "texte": "Dans une salle de cours de l’université"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Ils sont assis à une table du restaurant de l’entreprise après la réunion, et parlent d’eux et de leur métier. C’est le cadre d’une présentation professionnelle détendue.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c1-002",
+      "cours": 1,
+      "theme": "Dialogue",
+      "type": "unique",
+      "question": "Quel poste Ahmed occupe-t-il dans le dialogue ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Responsable des ressources humaines"
+        },
+        {
+          "id": "b",
+          "texte": "Stagiaire au service de communication"
+        },
+        {
+          "id": "c",
+          "texte": "Traducteur dans le département commercial"
+        },
+        {
+          "id": "d",
+          "texte": "Nouveau directeur du département marketing"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "Ahmed se présente comme le nouveau directeur du département marketing, arrivé récemment et enthousiaste à l’idée de collaborer. C’est Sarah qui travaille dans ce département depuis cinq ans.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c1-003",
+      "cours": 1,
+      "theme": "Dialogue",
+      "type": "unique",
+      "question": "Depuis combien de temps Sarah travaille-t-elle au marketing ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Deux ans"
+        },
+        {
+          "id": "b",
+          "texte": "Cinq ans"
+        },
+        {
+          "id": "c",
+          "texte": "Dix ans"
+        },
+        {
+          "id": "d",
+          "texte": "Trois ans"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Sarah dit travailler au département marketing depuis cinq ans. Elle est donc plus ancienne dans le service qu’Ahmed, même s’il en est le nouveau directeur.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c1-004",
+      "cours": 1,
+      "theme": "Dialogue",
+      "type": "unique",
+      "question": "De quelle origine est Sarah ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Égyptienne"
+        },
+        {
+          "id": "b",
+          "texte": "Marocaine"
+        },
+        {
+          "id": "c",
+          "texte": "Jordanienne"
+        },
+        {
+          "id": "d",
+          "texte": "Libanaise"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Sarah explique qu’elle est d’origine jordanienne et que l’arabe est sa langue maternelle. La formule à retenir pour l’origine est « من أصول ».",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c1-005",
+      "cours": 1,
+      "theme": "Dialogue",
+      "type": "multiple",
+      "question": "Quels intérêts culturels Ahmed et Sarah mentionnent-ils ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Les films arabes"
+        },
+        {
+          "id": "b",
+          "texte": "La culture populaire"
+        },
+        {
+          "id": "c",
+          "texte": "La poésie arabe"
+        },
+        {
+          "id": "d",
+          "texte": "La musique andalouse"
+        },
+        {
+          "id": "e",
+          "texte": "La calligraphie"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explication": "Ahmed aime la littérature arabe, surtout la poésie, et Sarah s’intéresse à la culture populaire et aux films arabes, qui reflètent l’histoire et les traditions.",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "com-c1-006",
+      "cours": 1,
+      "theme": "Dialogue",
+      "type": "vrai_faux",
+      "question": "Ahmed n’a jamais étudié l’arabe avant de rencontrer Sarah.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Ahmed a des connaissances de base, car il a étudié la langue à l’université. Il souhaite seulement améliorer sa conversation, et demande à Sarah de l’aider.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c1-007",
+      "cours": 1,
+      "theme": "Dialogue",
+      "type": "vrai_faux",
+      "question": "Sarah propose de pratiquer la conversation pendant la pause déjeuner.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Elle trouve l’idée excellente et propose de s’asseoir à l’heure du déjeuner pour manger et parler d’un sujet qui leur plaît. Ils se donnent rendez-vous le lendemain.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c1-008",
+      "cours": 1,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Comment dit-on « Ravi d’avoir fait votre connaissance » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "في انتظار ردكم"
+        },
+        {
+          "id": "b",
+          "texte": "أتطلع إلى ردكم"
+        },
+        {
+          "id": "c",
+          "texte": "شكرا على تعاونكم"
+        },
+        {
+          "id": "d",
+          "texte": "تشرفت بمعرفتك"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« تشرفت بمعرفتك », ou « تشرفت بلقائك », exprime le plaisir d’avoir rencontré quelqu’un. Les autres formules concluent plutôt un courrier en attendant une réponse ou en remerciant.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c1-009",
+      "cours": 1,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Que signifie « قسم التسويق » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La direction des ressources humaines"
+        },
+        {
+          "id": "b",
+          "texte": "Le bureau de la communication"
+        },
+        {
+          "id": "c",
+          "texte": "Le service de la comptabilité"
+        },
+        {
+          "id": "d",
+          "texte": "Le département marketing"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« قسم » désigne un département ou un service, et « التسويق » le marketing. On retrouve « مدير قسم » pour chef de département.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c1-010",
+      "cours": 1,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Comment dit-on « Je souhaite » ou « Je voudrais » en arabe soutenu ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "أجد"
+        },
+        {
+          "id": "b",
+          "texte": "أحب"
+        },
+        {
+          "id": "c",
+          "texte": "أود"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« أود » exprime le souhait, comme dans « أود أن أتعلم », je voudrais apprendre. « أجد » signifie je trouve, et « أحب » j’aime.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c1-011",
+      "cours": 1,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Que signifie « من أصول » dans une présentation ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "De résidence"
+        },
+        {
+          "id": "b",
+          "texte": "De formation"
+        },
+        {
+          "id": "c",
+          "texte": "D’origine"
+        },
+        {
+          "id": "d",
+          "texte": "De métier"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« من أصول » introduit l’origine : « أنا من أصول أردنية » veut dire je suis d’origine jordanienne. Pour la résidence, on dit plutôt « أعيش في », je vis à.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c1-012",
+      "cours": 1,
+      "theme": "Lexique",
+      "type": "multiple",
+      "question": "Quels mots appartiennent au vocabulaire des savoirs et des aptitudes ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "متاح"
+        },
+        {
+          "id": "b",
+          "texte": "معرفة أساسية"
+        },
+        {
+          "id": "c",
+          "texte": "التقاليد"
+        },
+        {
+          "id": "d",
+          "texte": "خلفية"
+        },
+        {
+          "id": "e",
+          "texte": "مهارات"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explication": "Ces mots signifient compétences, contexte ou parcours, et connaissance de base : ils servent à parler de son profil. « التقاليد » désigne les traditions et « متاح » disponible.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c1-013",
+      "cours": 1,
+      "theme": "Lexique",
+      "type": "vrai_faux",
+      "question": "« التعاون » signifie la concurrence.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« التعاون » signifie la coopération. Le mot est utile pour se dire prêt à travailler avec une équipe, comme Ahmed au début du dialogue.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c1-014",
+      "cours": 1,
+      "theme": "Se présenter",
+      "type": "multiple",
+      "question": "Quelles informations la consigne demande-t-elle quand on se présente ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La situation familiale"
+        },
+        {
+          "id": "b",
+          "texte": "Le salaire souhaité"
+        },
+        {
+          "id": "c",
+          "texte": "La profession"
+        },
+        {
+          "id": "d",
+          "texte": "Le nom et l’âge"
+        },
+        {
+          "id": "e",
+          "texte": "La ville ou le pays de résidence"
+        }
+      ],
+      "bonnes_reponses": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explication": "La consigne demande le nom, l’âge, la ville ou le pays de résidence et la profession. On peut ajouter une expérience passée ou le métier que l’on vise.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c1-015",
+      "cours": 1,
+      "theme": "Se présenter",
+      "type": "unique",
+      "question": "Quelle formule convient pour annoncer son âge ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "أعيش حاليا في"
+        },
+        {
+          "id": "b",
+          "texte": "أبلغ من العمر"
+        },
+        {
+          "id": "c",
+          "texte": "حصلت على"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« أبلغ من العمر » suivi du nombre d’années sert à dire son âge. « أعيش حاليا في » indique le lieu de résidence, et « حصلت على » un diplôme obtenu.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c1-016",
+      "cours": 1,
+      "theme": "Se présenter",
+      "type": "unique",
+      "question": "Quelle formule introduit une ambition professionnelle ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "عملت سابقا في"
+        },
+        {
+          "id": "b",
+          "texte": "لدي خبرة في"
+        },
+        {
+          "id": "c",
+          "texte": "أطمح إلى العمل في"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« أطمح إلى » signifie j’aspire à : elle tourne la présentation vers l’avenir. Les deux autres formules parlent du passé et de l’expérience déjà acquise.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c1-017",
+      "cours": 1,
+      "theme": "Se présenter",
+      "type": "unique",
+      "question": "Laquelle de ces formules parle d’une expérience passée ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "أعيش حاليا في"
+        },
+        {
+          "id": "b",
+          "texte": "عملت سابقا في"
+        },
+        {
+          "id": "c",
+          "texte": "أود أن أصبح"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« عملت سابقا في » signifie j’ai travaillé auparavant à. « أود أن أصبح » exprime un projet et « أعيش حاليا في » le lieu où l’on vit.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c1-018",
+      "cours": 1,
+      "theme": "Se présenter",
+      "type": "vrai_faux",
+      "question": "Une présentation professionnelle peut évoquer le métier que l’on aspire à exercer.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "La consigne propose au choix de raconter une expérience passée ou de parler du métier visé. Conclure sur une ambition donne une direction à la présentation.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c2-001",
+      "cours": 2,
+      "theme": "Règles",
+      "type": "multiple",
+      "question": "Quelles qualités une lettre officielle doit-elle avoir ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La concision"
+        },
+        {
+          "id": "b",
+          "texte": "La familiarité"
+        },
+        {
+          "id": "c",
+          "texte": "L’objectivité"
+        },
+        {
+          "id": "d",
+          "texte": "La clarté et la précision"
+        },
+        {
+          "id": "e",
+          "texte": "L’imagination"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explication": "Le cours veut une lettre claire, précise, sans ambiguïté, courte et objective. Ce n’est pas une lettre entre amis, et la fiction n’y a pas sa place.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c2-002",
+      "cours": 2,
+      "theme": "Règles",
+      "type": "unique",
+      "question": "Dans quelle langue rédige-t-on une lettre officielle en arabe ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "En arabe classique, sans mots dialectaux"
+        },
+        {
+          "id": "b",
+          "texte": "En mélangeant arabe classique et dialecte"
+        },
+        {
+          "id": "c",
+          "texte": "En arabe familier pour paraître proche"
+        },
+        {
+          "id": "d",
+          "texte": "En dialecte du destinataire"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "La lettre officielle s’écrit en arabe classique, « الفصحى », et le langage familier doit être totalement évité. Cela garantit clarté et sérieux quel que soit le pays du destinataire.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c2-003",
+      "cours": 2,
+      "theme": "Règles",
+      "type": "vrai_faux",
+      "question": "Une lettre officielle doit être longue pour montrer son respect.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Elle doit au contraire être courte et concise. Le respect se marque par le titre, les salutations et les formules de clôture, pas par la longueur.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c2-004",
+      "cours": 2,
+      "theme": "En-tête",
+      "type": "multiple",
+      "question": "Quelles données figurent dans l’en-tête d’une lettre ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le destinataire et l’expéditeur"
+        },
+        {
+          "id": "b",
+          "texte": "La date"
+        },
+        {
+          "id": "c",
+          "texte": "La signature"
+        },
+        {
+          "id": "d",
+          "texte": "La conclusion"
+        },
+        {
+          "id": "e",
+          "texte": "L’objet"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explication": "L’en-tête, « الترويسة », réunit le destinataire, l’expéditeur, la date et l’objet. La signature vient à la fin de la lettre.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c2-005",
+      "cours": 2,
+      "theme": "En-tête",
+      "type": "unique",
+      "question": "Que signifie « المرسل إليه » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La pièce jointe"
+        },
+        {
+          "id": "b",
+          "texte": "Le destinataire"
+        },
+        {
+          "id": "c",
+          "texte": "L’expéditeur"
+        },
+        {
+          "id": "d",
+          "texte": "L’objet"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« المرسل إليه » est celui à qui l’on envoie, donc le destinataire. « المرسل » seul désigne l’expéditeur : la préposition fait toute la différence.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c2-006",
+      "cours": 2,
+      "theme": "En-tête",
+      "type": "unique",
+      "question": "Quel mot désigne l’objet d’une lettre ou d’un mail ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "المحتوى"
+        },
+        {
+          "id": "b",
+          "texte": "الترويسة"
+        },
+        {
+          "id": "c",
+          "texte": "الموضوع"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« الموضوع » est l’objet ou le sujet. « المحتوى » désigne le contenu et « الترويسة » l’en-tête tout entier.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c2-007",
+      "cours": 2,
+      "theme": "Structure",
+      "type": "unique",
+      "question": "Par quoi le titre adressé au destinataire doit-il commencer ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Les remerciements de l’expéditeur"
+        },
+        {
+          "id": "b",
+          "texte": "La date et le lieu d’envoi"
+        },
+        {
+          "id": "c",
+          "texte": "La demande principale"
+        },
+        {
+          "id": "d",
+          "texte": "Son nom complet et sa fonction"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "Le titre commence par le nom complet du destinataire, avec sa fonction et, s’il en a, son grade scientifique. On montre ainsi à qui la lettre s’adresse et avec quel respect.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c2-008",
+      "cours": 2,
+      "theme": "Structure",
+      "type": "unique",
+      "question": "Quelle formule d’ouverture le cours donne-t-il en exemple ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "تحية طيبة وبعد"
+        },
+        {
+          "id": "b",
+          "texte": "وتفضلوا بقبول فائق الاحترام"
+        },
+        {
+          "id": "c",
+          "texte": "في انتظار ردكم"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« تحية طيبة وبعد », salutations puis venons-en au fait, ouvre la lettre après le titre. Les deux autres formules servent à la terminer.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c2-009",
+      "cours": 2,
+      "theme": "Structure",
+      "type": "unique",
+      "question": "Comment le contenu d’une lettre doit-il être présenté ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "En paragraphes successifs au style fluide"
+        },
+        {
+          "id": "b",
+          "texte": "En un seul long bloc de texte sans aucun alinéa"
+        },
+        {
+          "id": "c",
+          "texte": "En vers rimés ou dans une prose très ornée"
+        },
+        {
+          "id": "d",
+          "texte": "En une simple liste de mots clés sans verbes"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le corps de la lettre est divisé en paragraphes qui se suivent logiquement, dans un style fluide. Cette organisation aide le destinataire à saisir vite la demande.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c2-010",
+      "cours": 2,
+      "theme": "Structure",
+      "type": "multiple",
+      "question": "Qu’expriment les phrases de conclusion d’une lettre ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Une plaisanterie"
+        },
+        {
+          "id": "b",
+          "texte": "Les remerciements"
+        },
+        {
+          "id": "c",
+          "texte": "Un reproche"
+        },
+        {
+          "id": "d",
+          "texte": "Le respect"
+        },
+        {
+          "id": "e",
+          "texte": "L’appréciation du destinataire"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explication": "La lettre se termine généralement par des phrases de respect, de remerciement et d’appréciation. Par exemple « شاكرين لكم حسن تعاونكم » remercie pour la coopération.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c2-011",
+      "cours": 2,
+      "theme": "Titres",
+      "type": "unique",
+      "question": "Quel titre emploie-t-on pour un chef d’État ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "معالي"
+        },
+        {
+          "id": "b",
+          "texte": "حضرة صاحب الجلالة"
+        },
+        {
+          "id": "c",
+          "texte": "حضرة صاحب الفخامة"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« الفخامة » est réservé aux chefs d’État. « الجلالة » s’adresse aux rois, sultans et empereurs, et « معالي » aux ministres.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c2-012",
+      "cours": 2,
+      "theme": "Titres",
+      "type": "unique",
+      "question": "À qui adresse-t-on le titre « معالي » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "À un ministre"
+        },
+        {
+          "id": "b",
+          "texte": "À un ambassadeur"
+        },
+        {
+          "id": "c",
+          "texte": "À un juge"
+        },
+        {
+          "id": "d",
+          "texte": "À un roi"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« معالي » est le titre des ministres. Le Premier ministre reçoit « دولة », et les ambassadeurs comme les députés « سعادة ».",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c2-013",
+      "cours": 2,
+      "theme": "Titres",
+      "type": "unique",
+      "question": "Quel titre convient à un ambassadeur ou à un député ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "فضيلة"
+        },
+        {
+          "id": "b",
+          "texte": "سماحة"
+        },
+        {
+          "id": "c",
+          "texte": "سعادة"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« سعادة » s’emploie pour les ambassadeurs et les députés. « سماحة » vise de hauts érudits comme le mufti, et « فضيلة » d’autres savants religieux comme les juges.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c2-014",
+      "cours": 2,
+      "theme": "Titres",
+      "type": "unique",
+      "question": "Quel titre emploie-t-on pour les rois et les sultans ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "حضرة صاحب الجلالة"
+        },
+        {
+          "id": "b",
+          "texte": "حضرة صاحب الفخامة"
+        },
+        {
+          "id": "c",
+          "texte": "حضرة صاحب السمو"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« الجلالة », la majesté, est réservée aux rois, sultans et empereurs. « السمو » désigne l’altesse des princes, et « الفخامة » l’excellence des chefs d’État.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c2-015",
+      "cours": 2,
+      "theme": "Titres",
+      "type": "unique",
+      "question": "Que met-on si l’on ignore le nom du destinataire ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "لمن يهمه الأمر"
+        },
+        {
+          "id": "b",
+          "texte": "قداسة"
+        },
+        {
+          "id": "c",
+          "texte": "حضرة صاحب السمو"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« لمن يهمه الأمر » correspond à « À qui de droit ». On l’utilise quand on ne connaît pas la personne qui traitera la lettre.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c2-016",
+      "cours": 2,
+      "theme": "Titres",
+      "type": "vrai_faux",
+      "question": "Le titre « قداسة » est utilisé pour le pape.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le pape, plus haute fonction cléricale de la chrétienté, reçoit « قداسة », la sainteté. Les patriarches et le haut clergé reçoivent « غبطة ».",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c2-017",
+      "cours": 2,
+      "theme": "Titres",
+      "type": "vrai_faux",
+      "question": "Le titre « حضرة صاحب السمو » s’adresse au Premier ministre.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« السمو », l’altesse, s’adresse aux princes. Le Premier ministre reçoit le titre « دولة ».",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c2-018",
+      "cours": 2,
+      "theme": "Clôture",
+      "type": "multiple",
+      "question": "Quelles expressions servent à clore une lettre officielle ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "وتفضلوا بقبول فائق الاحترام"
+        },
+        {
+          "id": "b",
+          "texte": "مع أطيب التحيات"
+        },
+        {
+          "id": "c",
+          "texte": "شاكرين لكم حسن تعاونكم"
+        },
+        {
+          "id": "d",
+          "texte": "تحية طيبة وبعد"
+        },
+        {
+          "id": "e",
+          "texte": "السيد المحترم"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explication": "Les trois expressions expriment respect, salutations et remerciements en fin de lettre. « تحية طيبة وبعد » ouvre la lettre, et « السيد المحترم » interpelle le destinataire.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c2-019",
+      "cours": 2,
+      "theme": "Exemples",
+      "type": "unique",
+      "question": "Que demande l’étudiant dans le premier exemple de lettre ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Un emploi à la bibliothèque"
+        },
+        {
+          "id": "b",
+          "texte": "Une bourse pour étudier à l’étranger"
+        },
+        {
+          "id": "c",
+          "texte": "Le report d’un examen"
+        },
+        {
+          "id": "d",
+          "texte": "Son admission à l’université"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "L’objet est une demande d’inscription à l’université. L’étudiant s’adresse au président, explique son but d’accéder au savoir et demande que sa candidature soit acceptée.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c2-020",
+      "cours": 2,
+      "theme": "Exemples",
+      "type": "unique",
+      "question": "Quel est l’objet du second exemple, un courriel ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Démissionner de l’entreprise"
+        },
+        {
+          "id": "b",
+          "texte": "Remercier pour un poste obtenu"
+        },
+        {
+          "id": "c",
+          "texte": "Demander une augmentation"
+        },
+        {
+          "id": "d",
+          "texte": "Signaler une absence"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "C’est une lettre de remerciement après avoir reçu l’acceptation de sa candidature. Le nouvel employé exprime sa joie, son engagement et remercie pour la confiance.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c2-021",
+      "cours": 2,
+      "theme": "Exemples",
+      "type": "unique",
+      "question": "Dans ce courriel, que signifie « نسخة إلى » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Message transféré"
+        },
+        {
+          "id": "b",
+          "texte": "En réponse à"
+        },
+        {
+          "id": "c",
+          "texte": "Pièce jointe"
+        },
+        {
+          "id": "d",
+          "texte": "En copie à"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« نسخة إلى » indique les personnes mises en copie, ici le service des ressources humaines. « المرفقات » désigne les pièces jointes.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c2-022",
+      "cours": 2,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Que désignent les « المرفقات » d’un mail ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Les pièces jointes"
+        },
+        {
+          "id": "b",
+          "texte": "Les destinataires en copie"
+        },
+        {
+          "id": "c",
+          "texte": "Les formules de politesse"
+        },
+        {
+          "id": "d",
+          "texte": "Les titres honorifiques"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« المرفقات » sont les pièces jointes, et « الملف المرفق » le fichier joint. Les formules de politesse se disent « عبارات المجاملة ».",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c2-023",
+      "cours": 2,
+      "theme": "Formules",
+      "type": "unique",
+      "question": "Comment traduire « Nous vous écrivons concernant... » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "نكتب إليك بخصوص"
+        },
+        {
+          "id": "b",
+          "texte": "أكتب إليك نيابة عن"
+        },
+        {
+          "id": "c",
+          "texte": "يؤسفنا أن نعلمكم أن"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« بخصوص » signifie concernant : la formule annonce tout de suite le sujet. « نيابة عن » veut dire de la part de, et « يؤسفنا » nous regrettons.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c2-024",
+      "cours": 2,
+      "theme": "Formules",
+      "type": "unique",
+      "question": "Comment traduire « Je vous écris de la part de... » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "فيما يتعلق بـ"
+        },
+        {
+          "id": "b",
+          "texte": "نكتب إليك بخصوص"
+        },
+        {
+          "id": "c",
+          "texte": "أكتب إليك نيابة عن"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« نيابة عن » signifie au nom de ou de la part de. On l’emploie quand on écrit pour quelqu’un d’autre ou pour un service.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c2-025",
+      "cours": 2,
+      "theme": "Formules",
+      "type": "unique",
+      "question": "Quelle formule annonce poliment une mauvaise nouvelle ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "أكتب لأستفسر عن"
+        },
+        {
+          "id": "b",
+          "texte": "يؤسفنا أن نعلمكم أن"
+        },
+        {
+          "id": "c",
+          "texte": "يسرنا أن نعلمكم أن"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« يؤسفنا » signifie nous avons le regret. « يسرنا » annonce au contraire une bonne nouvelle, et « أكتب لأستفسر » demande un renseignement.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c2-026",
+      "cours": 2,
+      "theme": "Formules",
+      "type": "multiple",
+      "question": "Quelles formules servent à demander un renseignement ou une faveur ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "سأكون ممنونا لو"
+        },
+        {
+          "id": "b",
+          "texte": "يؤسفنا أن نعلمكم"
+        },
+        {
+          "id": "c",
+          "texte": "هلا تفضلت بأن"
+        },
+        {
+          "id": "d",
+          "texte": "أكتب لأستفسر عن"
+        },
+        {
+          "id": "e",
+          "texte": "بناء على تعليماتكم"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explication": "Elles signifient j’écris pour me renseigner, auriez-vous l’amabilité, et je vous saurais gré. Les autres annoncent un regret ou renvoient à des instructions.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c2-027",
+      "cours": 2,
+      "theme": "Formules",
+      "type": "unique",
+      "question": "Que signifie « بناء على تعليماتكم » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Merci pour votre confiance"
+        },
+        {
+          "id": "b",
+          "texte": "Conformément à vos instructions"
+        },
+        {
+          "id": "c",
+          "texte": "En référence à notre entretien"
+        },
+        {
+          "id": "d",
+          "texte": "Dans l’attente de votre réponse"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« بناء على » signifie sur la base de, et « تعليماتكم » vos instructions. La formule montre qu’on agit à la demande du destinataire.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c2-028",
+      "cours": 2,
+      "theme": "Formules",
+      "type": "unique",
+      "question": "Comment dit-on « Dans l’attente de votre réponse » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "شكرا لثقتكم بنا"
+        },
+        {
+          "id": "b",
+          "texte": "في انتظار ردكم"
+        },
+        {
+          "id": "c",
+          "texte": "مع خالص التقدير"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« في انتظار ردكم » se place vers la fin du message. La deuxième formule remercie pour la confiance, la troisième exprime la considération.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c2-029",
+      "cours": 2,
+      "theme": "Formules",
+      "type": "multiple",
+      "question": "Lesquelles de ces formules sont des salutations de fin ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "تحياتي"
+        },
+        {
+          "id": "b",
+          "texte": "تقبلوا أخلص التحيات"
+        },
+        {
+          "id": "c",
+          "texte": "مع خالص التقدير والاحترام"
+        },
+        {
+          "id": "d",
+          "texte": "اسمحوا لي بأن أطلب منكم"
+        },
+        {
+          "id": "e",
+          "texte": "بخصوص طلبكم"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explication": "Les trois premières closent un message, de la plus soutenue à la plus simple, comme « Cordialement ». Les autres introduisent un sujet ou une demande.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c2-030",
+      "cours": 2,
+      "theme": "Formules",
+      "type": "vrai_faux",
+      "question": "« أتطلع إلى الحديث معكم » exprime l’attente d’un entretien.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« أتطلع إلى » signifie j’ai hâte de ou je me réjouis de. La phrase annonce qu’on espère poursuivre l’échange de vive voix.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c2-031",
+      "cours": 2,
+      "theme": "Formules",
+      "type": "vrai_faux",
+      "question": "« اسمحوا لي » signifie « je vous remercie ».",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« اسمحوا لي » signifie permettez-moi, comme dans permettez-moi de vous demander. Pour remercier, on emploie « شكرا » ou « أشكركم ».",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c2-032",
+      "cours": 2,
+      "theme": "Rédiger un mail",
+      "type": "multiple",
+      "question": "Que doit contenir le mail de convocation à une réunion de l’exercice ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La date et l’heure"
+        },
+        {
+          "id": "b",
+          "texte": "Une demande de confirmation"
+        },
+        {
+          "id": "c",
+          "texte": "Des anecdotes personnelles"
+        },
+        {
+          "id": "d",
+          "texte": "Le salaire des participants"
+        },
+        {
+          "id": "e",
+          "texte": "L’objectif de la réunion"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explication": "L’exercice demande d’indiquer la date et l’heure, le but de la réunion, l’importance de la présence et de demander confirmation. Le ton reste formel.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c2-033",
+      "cours": 2,
+      "theme": "Rédiger un mail",
+      "type": "unique",
+      "question": "Quelle phrase demande aux collègues de confirmer leur présence ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "أشكركم على وقتكم"
+        },
+        {
+          "id": "b",
+          "texte": "أرجو منكم إرسال سيرتكم الذاتية"
+        },
+        {
+          "id": "c",
+          "texte": "أرجو منكم تأكيد حضوركم"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« تأكيد حضوركم » signifie la confirmation de votre présence. La deuxième phrase réclame un CV, et la troisième remercie sans rien demander.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c2-034",
+      "cours": 2,
+      "theme": "Règles",
+      "type": "vrai_faux",
+      "question": "L’usage de mots dialectaux est accepté dans une lettre officielle entre collègues.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Le cours exige d’éviter totalement le langage familier dans une lettre officielle. L’arabe classique reste la règle, même avec quelqu’un que l’on connaît.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c2-035",
+      "cours": 2,
+      "theme": "Structure",
+      "type": "vrai_faux",
+      "question": "La lettre se présente comme une suite de paragraphes qui s’enchaînent.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le contenu est divisé en paragraphes successifs, l’un après l’autre, dans un style fluide. Chaque paragraphe fait avancer la demande ou l’information.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c2-036",
+      "cours": 2,
+      "theme": "Formules",
+      "type": "unique",
+      "question": "Que signifie « نرجو أن تراجع موقعنا الإلكتروني » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Veuillez consulter notre site internet"
+        },
+        {
+          "id": "b",
+          "texte": "Veuillez mettre à jour votre adresse électronique"
+        },
+        {
+          "id": "c",
+          "texte": "Veuillez ne pas partager ce lien"
+        },
+        {
+          "id": "d",
+          "texte": "Veuillez répondre par courrier électronique"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« تراجع » signifie consulter, et « موقعنا الإلكتروني » notre site internet. La formule renvoie le destinataire vers des informations complémentaires.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c3-001",
+      "cours": 3,
+      "theme": "Définition",
+      "type": "unique",
+      "question": "Qu’est-ce qu’un mémo, « مذكرة », dans le cours ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Un moyen de communication interne à l’entreprise"
+        },
+        {
+          "id": "b",
+          "texte": "Une lettre commerciale adressée aux clients de l’entreprise"
+        },
+        {
+          "id": "c",
+          "texte": "Une annonce publiée à l’extérieur pour recruter du personnel"
+        },
+        {
+          "id": "d",
+          "texte": "Un texte officiel destiné aux journalistes et aux médias"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le mémo est un outil de communication interne : il transmet efficacement des informations essentielles aux employés. Pour les journalistes, on rédige plutôt un communiqué de presse.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c3-002",
+      "cours": 3,
+      "theme": "Définition",
+      "type": "multiple",
+      "question": "À quoi peut servir un mémo ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Recruter à l’extérieur"
+        },
+        {
+          "id": "b",
+          "texte": "Annoncer des promotions"
+        },
+        {
+          "id": "c",
+          "texte": "Partager des nouvelles de l’entreprise"
+        },
+        {
+          "id": "d",
+          "texte": "Vendre un produit aux clients"
+        },
+        {
+          "id": "e",
+          "texte": "Expliquer de nouvelles procédures"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explication": "Le mémo sert à informer les employés : actualités, nouvelles procédures, changements internes et promotions. Le recrutement et la vente relèvent d’autres documents.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c3-003",
+      "cours": 3,
+      "theme": "Longueur",
+      "type": "unique",
+      "question": "Quelle longueur un mémo ne doit-il pas dépasser ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Dix pages avec les annexes"
+        },
+        {
+          "id": "b",
+          "texte": "Cinq pages"
+        },
+        {
+          "id": "c",
+          "texte": "Une ou deux pages"
+        },
+        {
+          "id": "d",
+          "texte": "Trois à quatre lignes"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Sa longueur varie selon la nouvelle, mais il ne devrait pas dépasser une à deux pages. Le but est de partager l’information le plus vite possible.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c3-004",
+      "cours": 3,
+      "theme": "Longueur",
+      "type": "vrai_faux",
+      "question": "Un mémo court est généralement plus efficace.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Il ne donne que les informations nécessaires, ce qui permet de les transmettre rapidement. Le cours insiste sur un mémo bref et précis.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c3-005",
+      "cours": 3,
+      "theme": "En-tête",
+      "type": "multiple",
+      "question": "Quels éléments figurent dans l’en-tête d’un mémo ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La date"
+        },
+        {
+          "id": "b",
+          "texte": "La formule de politesse finale"
+        },
+        {
+          "id": "c",
+          "texte": "L’objet"
+        },
+        {
+          "id": "d",
+          "texte": "Les critères d’évaluation"
+        },
+        {
+          "id": "e",
+          "texte": "Le destinataire et l’expéditeur"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explication": "L’en-tête indique « إلى » pour le destinataire, puis « من » pour l’expéditeur, ainsi que « التاريخ » et « الموضوع ». Le lecteur comprend aussitôt que le message le concerne et de quoi il parle.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c3-006",
+      "cours": 3,
+      "theme": "En-tête",
+      "type": "unique",
+      "question": "Pourquoi est-il nécessaire de dater un mémo ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La date allonge le texte et lui donne un aspect plus officiel"
+        },
+        {
+          "id": "b",
+          "texte": "Il sert de trace et se retrouve plus facilement"
+        },
+        {
+          "id": "c",
+          "texte": "La date remplace la signature de l’expéditeur au bas du texte"
+        },
+        {
+          "id": "d",
+          "texte": "La date sert à désigner la personne à qui le mémo est destiné"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Les mémos servent à documenter les communications, donc la date permet aux deux parties de les retrouver plus tard. C’est un élément obligatoire de l’en-tête.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c3-007",
+      "cours": 3,
+      "theme": "Ouverture",
+      "type": "unique",
+      "question": "Que contient la déclaration d’ouverture, « البيان الافتتاحي » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le but du message et la raison de son envoi"
+        },
+        {
+          "id": "b",
+          "texte": "La liste complète des pièces jointes au message"
+        },
+        {
+          "id": "c",
+          "texte": "Les remerciements et la formule de politesse finale"
+        },
+        {
+          "id": "d",
+          "texte": "La signature et le poste de la personne qui envoie le mémo"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "La déclaration d’ouverture annonce le but et la raison du mémo, avec l’idée principale dite simplement. Les détails viennent ensuite dans la partie de discussion.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c3-008",
+      "cours": 3,
+      "theme": "Contexte",
+      "type": "unique",
+      "question": "Que fait-on juste après la déclaration d’ouverture ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "On signe le document"
+        },
+        {
+          "id": "b",
+          "texte": "On ajoute les salutations finales"
+        },
+        {
+          "id": "c",
+          "texte": "On détaille le sujet dans le corps"
+        },
+        {
+          "id": "d",
+          "texte": "On répète l’en-tête"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Après l’ouverture vient la discussion, qui développe le sujet en un ou deux paragraphes clairs et organisés. Elle précise aussi l’objectif du message.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c3-009",
+      "cours": 3,
+      "theme": "Présentation",
+      "type": "multiple",
+      "question": "Qu’est-ce qui rend le corps d’un mémo facile à lire ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Des paragraphes clairs et organisés"
+        },
+        {
+          "id": "b",
+          "texte": "Des informations cohérentes"
+        },
+        {
+          "id": "c",
+          "texte": "Des listes à puces"
+        },
+        {
+          "id": "d",
+          "texte": "Des mots familiers"
+        },
+        {
+          "id": "e",
+          "texte": "De longues phrases imbriquées"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explication": "Le corps doit être clair, organisé et cohérent, en un ou deux paragraphes. On préfère les puces ou les listes quand c’est possible.",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "com-c3-010",
+      "cours": 3,
+      "theme": "Suite",
+      "type": "unique",
+      "question": "Si les destinataires doivent agir, que faut-il ajouter ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le CV de l’expéditeur"
+        },
+        {
+          "id": "b",
+          "texte": "Une formule religieuse"
+        },
+        {
+          "id": "c",
+          "texte": "Les prochaines étapes et l’échéance"
+        },
+        {
+          "id": "d",
+          "texte": "Un résumé de l’entreprise"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Quand une action est attendue, le mémo précise les étapes suivantes, ce qui est demandé et la date limite, « الموعد النهائي ».",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c3-011",
+      "cours": 3,
+      "theme": "Clôture",
+      "type": "multiple",
+      "question": "Que peut contenir la fin d’un mémo ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Son poste"
+        },
+        {
+          "id": "b",
+          "texte": "Des pièces jointes"
+        },
+        {
+          "id": "c",
+          "texte": "L’adresse des concurrents"
+        },
+        {
+          "id": "d",
+          "texte": "Le nom de l’expéditeur"
+        },
+        {
+          "id": "e",
+          "texte": "Un nouvel objet"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explication": "La conclusion est une signature polie et professionnelle avec le nom et le poste. Elle peut aussi mentionner des pièces jointes, « مرفقات ».",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c3-012",
+      "cours": 3,
+      "theme": "Exemple",
+      "type": "unique",
+      "question": "Que lance le mémo donné en exemple ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Un programme de formation intensive en langue arabe"
+        },
+        {
+          "id": "b",
+          "texte": "Un programme de reconnaissance des employés"
+        },
+        {
+          "id": "c",
+          "texte": "Un changement général des horaires de travail du personnel"
+        },
+        {
+          "id": "d",
+          "texte": "Une nouvelle application mobile destinée à la clientèle"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Il annonce « برنامج تقدير الموظفين », un programme qui valorise les contributions des employés et favorise un environnement de travail sain.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c3-013",
+      "cours": 3,
+      "theme": "Exemple",
+      "type": "multiple",
+      "question": "Quels éléments ce programme comprend-il ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Des boîtes à suggestions"
+        },
+        {
+          "id": "b",
+          "texte": "Des congés supplémentaires"
+        },
+        {
+          "id": "c",
+          "texte": "Une prime annuelle fixe"
+        },
+        {
+          "id": "d",
+          "texte": "Une reconnaissance par service"
+        },
+        {
+          "id": "e",
+          "texte": "L’employé modèle honoré chaque mois"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explication": "Le mémo cite l’honneur rendu chaque mois à l’employé modèle, des boîtes à suggestions et la reconnaissance du travail par département.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c3-014",
+      "cours": 3,
+      "theme": "Exemple",
+      "type": "unique",
+      "question": "Comment les employés recevront-ils les procédures et les critères ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Lors d’un entretien individuel avec un responsable"
+        },
+        {
+          "id": "b",
+          "texte": "Par une lettre envoyée à leur domicile"
+        },
+        {
+          "id": "c",
+          "texte": "Sur une grande affiche placée à l’entrée"
+        },
+        {
+          "id": "d",
+          "texte": "Par courriel dans les prochains jours"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "Le mémo annonce un message électronique dans les jours suivants sur les procédures et les critères, puis encourage chacun à participer.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c3-015",
+      "cours": 3,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Comment dit-on « les nouvelles procédures » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "المعايير الأساسية"
+        },
+        {
+          "id": "b",
+          "texte": "الإجراءات الجديدة"
+        },
+        {
+          "id": "c",
+          "texte": "البيان الافتتاحي"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« الإجراءات » signifie les procédures et « الجديدة » nouvelles. « المعايير » désigne les critères et « البيان الافتتاحي » la déclaration d’ouverture.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c3-016",
+      "cours": 3,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Que signifie « بيئة العمل » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le règlement intérieur"
+        },
+        {
+          "id": "b",
+          "texte": "L’environnement de travail"
+        },
+        {
+          "id": "c",
+          "texte": "La charge de travail"
+        },
+        {
+          "id": "d",
+          "texte": "Le contrat de travail"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« بيئة » veut dire environnement et « العمل » travail. L’exemple vise une « بيئة عمل » saine et positive.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c3-017",
+      "cours": 3,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Comment dit-on « critères » en arabe ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "مبادرة"
+        },
+        {
+          "id": "b",
+          "texte": "ترقية"
+        },
+        {
+          "id": "c",
+          "texte": "معايير"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« معايير » sont les critères. « مبادرة » signifie initiative et « ترقية » promotion.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c3-018",
+      "cours": 3,
+      "theme": "Lexique",
+      "type": "vrai_faux",
+      "question": "« تعزيز » signifie renforcer.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« تعزيز » veut dire renforcer, comme dans renforcer un environnement de travail positif. C’est un verbe fréquent dans les annonces internes.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c3-019",
+      "cours": 3,
+      "theme": "Rédiger",
+      "type": "multiple",
+      "question": "Que demande l’exercice de mémo sur le planning ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Les nouveaux délais"
+        },
+        {
+          "id": "b",
+          "texte": "La raison du changement"
+        },
+        {
+          "id": "c",
+          "texte": "La date d’effet du changement"
+        },
+        {
+          "id": "d",
+          "texte": "Le budget détaillé du projet"
+        },
+        {
+          "id": "e",
+          "texte": "La liste des clients"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explication": "Il faut indiquer la date d’effet, expliquer brièvement la raison, donner les nouveaux délais et inviter les collègues à poser leurs questions.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c3-020",
+      "cours": 3,
+      "theme": "Rédiger",
+      "type": "vrai_faux",
+      "question": "Dans un mémo de changement de planning, mieux vaut ne pas inviter aux questions.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "La consigne demande au contraire d’encourager les collègues à poser des questions s’ils ont des préoccupations. Cela facilite l’acceptation du changement.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c3-021",
+      "cours": 3,
+      "theme": "Rédiger",
+      "type": "vrai_faux",
+      "question": "Le mémo demandé doit être clair, concis et professionnel.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Ce sont les trois qualités exigées par la consigne, avec les conventions du mémo et un en-tête approprié. Elles valent pour tout écrit interne.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c3-022",
+      "cours": 3,
+      "theme": "Présentation",
+      "type": "vrai_faux",
+      "question": "La forme d’un mémo doit rester cohérente quelle que soit l’annonce.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le cours demande une forme régulière, même si la longueur change avec l’information. Une structure stable aide les employés à lire vite.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c4-001",
+      "cours": 4,
+      "theme": "Objectif",
+      "type": "unique",
+      "question": "Pourquoi les questionnaires se distinguent-ils des autres méthodes de collecte ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Ils donnent des informations précises et structurées"
+        },
+        {
+          "id": "b",
+          "texte": "Ils peuvent être rédigés sans aucune préparation préalable"
+        },
+        {
+          "id": "c",
+          "texte": "Ils permettent de se passer de toute analyse des réponses"
+        },
+        {
+          "id": "d",
+          "texte": "Ils évitent par nature tout problème d’ordre éthique"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "La collecte de données est cruciale pour les enquêtes et études de marché, et le questionnaire obtient des réponses pertinentes de manière organisée. Il exige pourtant une conception soignée.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c4-002",
+      "cours": 4,
+      "theme": "Objectif",
+      "type": "multiple",
+      "question": "À quels aspects faut-il veiller en concevant un questionnaire ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Les considérations éthiques"
+        },
+        {
+          "id": "b",
+          "texte": "Leur formulation et leur ordre"
+        },
+        {
+          "id": "c",
+          "texte": "Le nom des concurrents"
+        },
+        {
+          "id": "d",
+          "texte": "Le type de questions"
+        },
+        {
+          "id": "e",
+          "texte": "La couleur du papier"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explication": "Le cours cite le type de questions, leur formulation, la logique de leur agencement et l’éthique à respecter tout au long du processus.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c4-003",
+      "cours": 4,
+      "theme": "Types",
+      "type": "unique",
+      "question": "Quelle question propose des réponses prédéfinies ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La question fermée"
+        },
+        {
+          "id": "b",
+          "texte": "La question ironique"
+        },
+        {
+          "id": "c",
+          "texte": "La question ouverte"
+        },
+        {
+          "id": "d",
+          "texte": "La question rhétorique"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "La question fermée, « سؤال مغلق », offre des choix, comme une couleur à cocher. La question ouverte laisse la personne répondre librement.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c4-004",
+      "cours": 4,
+      "theme": "Types",
+      "type": "multiple",
+      "question": "Quels sont les avantages des questions fermées ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La réponse prend moins de temps"
+        },
+        {
+          "id": "b",
+          "texte": "Elles offrent des avis très détaillés"
+        },
+        {
+          "id": "c",
+          "texte": "Elles révèlent des idées inattendues"
+        },
+        {
+          "id": "d",
+          "texte": "L’analyse des données est facile"
+        },
+        {
+          "id": "e",
+          "texte": "Les résultats se comparent aisément"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explication": "Les questions fermées s’analysent, se remplissent et se comparent facilement. Les idées inattendues et profondes sont le point fort des questions ouvertes.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c4-005",
+      "cours": 4,
+      "theme": "Types",
+      "type": "multiple",
+      "question": "Quels sont les avantages des questions ouvertes ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Des vues approfondies et variées"
+        },
+        {
+          "id": "b",
+          "texte": "La découverte d’avis inattendus"
+        },
+        {
+          "id": "c",
+          "texte": "Une comparaison immédiate"
+        },
+        {
+          "id": "d",
+          "texte": "Une réponse très rapide"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b"
+      ],
+      "explication": "Les questions ouvertes apportent des réponses riches et font apparaître des idées que l’on n’avait pas prévues. Elles sont en revanche plus longues à traiter.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c4-006",
+      "cours": 4,
+      "theme": "Types",
+      "type": "unique",
+      "question": "Quand préfère-t-on des questions fermées ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Quand on veut explorer un sujet en profondeur"
+        },
+        {
+          "id": "b",
+          "texte": "Quand on cherche des réponses précises"
+        },
+        {
+          "id": "c",
+          "texte": "Quand on attend des remarques détaillées"
+        },
+        {
+          "id": "d",
+          "texte": "Quand on n’a aucune hypothèse"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "On les choisit pour obtenir des réponses précises et comparables. Pour explorer un sujet ou recueillir des suggestions détaillées, on pose des questions ouvertes.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c4-007",
+      "cours": 4,
+      "theme": "Types",
+      "type": "vrai_faux",
+      "question": "« ما هي التحسينات التي ترغب في رؤيتها؟ » est une question ouverte.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "La question demande quelles améliorations la personne souhaite, sans proposer de choix. Elle répond librement : c’est l’exemple du cours pour la question ouverte.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c4-008",
+      "cours": 4,
+      "theme": "Formulation",
+      "type": "multiple",
+      "question": "Quelles règles rendent une question claire ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Ne pas suggérer la réponse"
+        },
+        {
+          "id": "b",
+          "texte": "Éviter l’ambiguïté"
+        },
+        {
+          "id": "c",
+          "texte": "Multiplier les termes techniques"
+        },
+        {
+          "id": "d",
+          "texte": "Employer un langage simple"
+        },
+        {
+          "id": "e",
+          "texte": "Poser deux questions en une"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explication": "Le cours demande un langage simple, de la précision et aucune question orientée. Le jargon technique risque de ne pas être compris.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c4-009",
+      "cours": 4,
+      "theme": "Formulation",
+      "type": "unique",
+      "question": "Qu’est-ce qu’une « question suggestive » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Une question qui porte sur l’âge"
+        },
+        {
+          "id": "b",
+          "texte": "Une question qui oriente vers une réponse"
+        },
+        {
+          "id": "c",
+          "texte": "Une question placée en fin de questionnaire"
+        },
+        {
+          "id": "d",
+          "texte": "Une question qui propose plusieurs cases"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Les « أسئلة استرشادية » conduisent le répondant vers une réponse attendue. Il faut les éviter pour que les résultats restent fiables.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c4-010",
+      "cours": 4,
+      "theme": "Formulation",
+      "type": "unique",
+      "question": "Quelle formulation est la meilleure selon le cours ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "ما هو تقييمك لخدمتنا على مقياس من 1 إلى 5؟"
+        },
+        {
+          "id": "b",
+          "texte": "هل توافق على أن خدمتنا ممتازة؟"
+        },
+        {
+          "id": "c",
+          "texte": "أليست خدمتنا الأفضل؟"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Demander une note sur une échelle de 1 à 5 reste neutre. Les deux autres questions poussent à approuver : elles sont suggestives.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c4-011",
+      "cours": 4,
+      "theme": "Formulation",
+      "type": "vrai_faux",
+      "question": "« هل توافق على أن خدمتنا ممتازة؟ » est une bonne formulation.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Elle suppose que le service est excellent et pousse à dire oui. Le cours propose de demander plutôt une évaluation sur une échelle.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c4-012",
+      "cours": 4,
+      "theme": "Structure",
+      "type": "unique",
+      "question": "Par quelles questions faut-il commencer ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Les questions les plus difficiles"
+        },
+        {
+          "id": "b",
+          "texte": "Des questions ouvertes longues"
+        },
+        {
+          "id": "c",
+          "texte": "Les questions les plus personnelles"
+        },
+        {
+          "id": "d",
+          "texte": "Des questions simples"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "On commence par des questions auxquelles il est facile de répondre, pour mettre la personne en confiance. Les questions ouvertes viennent plutôt à la fin.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c4-013",
+      "cours": 4,
+      "theme": "Structure",
+      "type": "unique",
+      "question": "Comment organiser les questions qui se ressemblent ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Les supprimer"
+        },
+        {
+          "id": "b",
+          "texte": "Les disperser dans tout le questionnaire"
+        },
+        {
+          "id": "c",
+          "texte": "Les regrouper par thème"
+        },
+        {
+          "id": "d",
+          "texte": "Les placer toutes en première page"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Regrouper les questions proches par sujet donne une progression logique. Le répondant n’a pas à passer sans cesse d’un thème à l’autre.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c4-014",
+      "cours": 4,
+      "theme": "Structure",
+      "type": "unique",
+      "question": "Par quoi le cours conseille-t-il de terminer ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Des questions ouvertes"
+        },
+        {
+          "id": "b",
+          "texte": "La collecte des données personnelles"
+        },
+        {
+          "id": "c",
+          "texte": "Une demande de paiement"
+        },
+        {
+          "id": "d",
+          "texte": "Des questions à choix unique"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Finir par des questions ouvertes permet aux répondants d’exprimer leurs dernières idées. C’est le cas des suggestions dans les exemples.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c4-015",
+      "cours": 4,
+      "theme": "Structure",
+      "type": "vrai_faux",
+      "question": "Un questionnaire très long améliore la qualité des réponses.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Il fatigue les répondants, ce qui nuit à la qualité des réponses. Mieux vaut limiter le nombre de questions tout en gardant l’essentiel.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c4-016",
+      "cours": 4,
+      "theme": "Éthique",
+      "type": "multiple",
+      "question": "Quels principes éthiques le cours cite-t-il ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La transparence"
+        },
+        {
+          "id": "b",
+          "texte": "La publicité des noms"
+        },
+        {
+          "id": "c",
+          "texte": "La confidentialité"
+        },
+        {
+          "id": "d",
+          "texte": "L’obligation de répondre"
+        },
+        {
+          "id": "e",
+          "texte": "Le consentement éclairé"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explication": "Il faut protéger les données personnelles, informer du but et de l’usage des réponses, et être honnête sur les résultats. La participation n’est pas imposée.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c4-017",
+      "cours": 4,
+      "theme": "Éthique",
+      "type": "unique",
+      "question": "Que signifie le consentement éclairé ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Faire signer aux participants un contrat de travail"
+        },
+        {
+          "id": "b",
+          "texte": "Rémunérer chaque participant pour le temps consacré"
+        },
+        {
+          "id": "c",
+          "texte": "Informer du but et de l’usage des données"
+        },
+        {
+          "id": "d",
+          "texte": "Publier les réponses accompagnées du nom des participants"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "La « موافقة المستنيرة » consiste à dire aux participants pourquoi on les interroge et comment les données serviront. Ils acceptent en connaissance de cause.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c4-018",
+      "cours": 4,
+      "theme": "Éthique",
+      "type": "unique",
+      "question": "Que veut dire « السرية » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La rapidité"
+        },
+        {
+          "id": "b",
+          "texte": "La confidentialité"
+        },
+        {
+          "id": "c",
+          "texte": "La transparence"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« السرية » est la confidentialité : on protège les données personnelles. La transparence se dit « الشفافية ».",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c4-019",
+      "cours": 4,
+      "theme": "Exemple",
+      "type": "unique",
+      "question": "Sur quoi porte le premier exemple de questionnaire ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La qualité d’un hôpital"
+        },
+        {
+          "id": "b",
+          "texte": "Le recrutement d’un serveur"
+        },
+        {
+          "id": "c",
+          "texte": "Les loisirs des adolescents"
+        },
+        {
+          "id": "d",
+          "texte": "La satisfaction des clients d’un café"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "C’est un « استبيان رضا العملاء » pour un café : fréquence des visites, qualité du café, rapidité du service et suggestions.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c4-020",
+      "cours": 4,
+      "theme": "Exemple",
+      "type": "multiple",
+      "question": "Quelles questions ouvertes ce questionnaire contient-il ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Les boissons commandées le plus souvent"
+        },
+        {
+          "id": "b",
+          "texte": "La note de qualité du café"
+        },
+        {
+          "id": "c",
+          "texte": "La fréquence des visites"
+        },
+        {
+          "id": "d",
+          "texte": "Les améliorations souhaitées"
+        },
+        {
+          "id": "e",
+          "texte": "Les autres commentaires"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explication": "Ces trois questions laissent une ligne libre pour répondre. La fréquence et la qualité se cochent parmi des choix : ce sont des questions fermées.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c4-021",
+      "cours": 4,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Comment dit-on « questionnaire » en arabe ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "استبيان"
+        },
+        {
+          "id": "b",
+          "texte": "إعلان"
+        },
+        {
+          "id": "c",
+          "texte": "بيان"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« استبيان », ou « استمارة », désigne le questionnaire. « بيان » évoque un communiqué et « إعلان » une annonce.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c4-022",
+      "cours": 4,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Que signifie « على الإطلاق » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Rarement"
+        },
+        {
+          "id": "b",
+          "texte": "Parfois"
+        },
+        {
+          "id": "c",
+          "texte": "Du tout"
+        },
+        {
+          "id": "d",
+          "texte": "Toujours"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« على الإطلاق » renforce une négation : « غير راض على الإطلاق » veut dire pas du tout satisfait. Rarement se dit « نادرا ».",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c4-023",
+      "cours": 4,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Comment dit-on « sondage d’opinion » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "دراسة حالة"
+        },
+        {
+          "id": "b",
+          "texte": "طلب توظيف"
+        },
+        {
+          "id": "c",
+          "texte": "استطلاع رأي"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« استطلاع » est une enquête ou un sondage et « رأي » une opinion. Le terme complète le vocabulaire du questionnaire.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c4-024",
+      "cours": 4,
+      "theme": "Lexique",
+      "type": "vrai_faux",
+      "question": "« الهيكل المنطقي » signifie la structure logique.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« الهيكل » est la structure ou l’ossature, et « المنطقي » logique. Elle désigne l’ordre raisonné des questions.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c4-025",
+      "cours": 4,
+      "theme": "Rédiger",
+      "type": "multiple",
+      "question": "Que faut-il réunir dans le questionnaire de l’exercice ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le respect de l’éthique"
+        },
+        {
+          "id": "b",
+          "texte": "Des questions fermées et ouvertes"
+        },
+        {
+          "id": "c",
+          "texte": "Uniquement des questions oui ou non"
+        },
+        {
+          "id": "d",
+          "texte": "Une organisation logique"
+        },
+        {
+          "id": "e",
+          "texte": "Une signature du directeur"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explication": "La consigne demande de mêler les deux types, de formuler clairement, d’organiser logiquement et de respecter les principes éthiques.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c4-026",
+      "cours": 4,
+      "theme": "Rédiger",
+      "type": "unique",
+      "question": "Quelle phrase introduit bien un questionnaire de satisfaction ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "أتقدم إليكم بطلب الترشح للوظيفة"
+        },
+        {
+          "id": "b",
+          "texte": "ستساعدنا إجاباتك في تحسين خدماتنا"
+        },
+        {
+          "id": "c",
+          "texte": "يؤسفنا أن نعلمكم بإلغاء الخدمة"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Dire que les réponses aideront à améliorer le service explique le but et motive le répondant. Les deux autres phrases annoncent un regret ou une candidature.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c4-027",
+      "cours": 4,
+      "theme": "Exemple",
+      "type": "vrai_faux",
+      "question": "Le questionnaire du café annonce que les réponses restent confidentielles.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Son introduction remercie le client et précise que toutes les réponses resteront secrètes. C’est l’application du principe de confidentialité.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c5-001",
+      "cours": 5,
+      "theme": "Contexte",
+      "type": "unique",
+      "question": "Selon le cours, quelle est la manière la plus rapide de trouver un emploi ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Réunir beaucoup d’offres et les étudier avant de postuler"
+        },
+        {
+          "id": "b",
+          "texte": "Envoyer le même CV à toutes les entreprises sans lire les offres"
+        },
+        {
+          "id": "c",
+          "texte": "Attendre qu’un employeur prenne contact"
+        },
+        {
+          "id": "d",
+          "texte": "Se présenter sans rendez-vous"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "On rassemble un maximum d’annonces, en ligne ou dans les bureaux de placement, puis on pèse les avantages et les inconvénients de chacune avant de postuler.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c5-002",
+      "cours": 5,
+      "theme": "Contexte",
+      "type": "unique",
+      "question": "Quel est le but d’une offre d’emploi ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Présenter au public les résultats financiers de l’année"
+        },
+        {
+          "id": "b",
+          "texte": "Convoquer tout le personnel à une réunion interne"
+        },
+        {
+          "id": "c",
+          "texte": "Annoncer le lancement prochain d’un nouveau produit"
+        },
+        {
+          "id": "d",
+          "texte": "Faire savoir largement qu’un poste est vacant"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "L’annonce diffuse l’information qu’un poste est libre et décrit l’emploi : domaine, nature, salaire prévu, horaires et type de contrat.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c5-003",
+      "cours": 5,
+      "theme": "Contexte",
+      "type": "multiple",
+      "question": "Qu’est-il utile de trouver dans une offre d’emploi ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Les qualités personnelles attendues"
+        },
+        {
+          "id": "b",
+          "texte": "Les responsabilités du poste"
+        },
+        {
+          "id": "c",
+          "texte": "Le salaire de chaque employé"
+        },
+        {
+          "id": "d",
+          "texte": "Les compétences professionnelles"
+        },
+        {
+          "id": "e",
+          "texte": "La vie privée du directeur"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explication": "Une bonne annonce détaille les tâches confiées ainsi que les compétences et les qualités demandées. Le candidat peut alors juger s’il correspond.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c5-004",
+      "cours": 5,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Que signifie « وظيفة شاغرة » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Un poste vacant"
+        },
+        {
+          "id": "b",
+          "texte": "Un emploi saisonnier"
+        },
+        {
+          "id": "c",
+          "texte": "Un travail à domicile"
+        },
+        {
+          "id": "d",
+          "texte": "Une promotion interne"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« شاغر » veut dire libre ou vacant. On dit aussi « منصب شاغر » pour un poste à pourvoir.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c5-005",
+      "cours": 5,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Que signifie « عقد مؤقت » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Un stage non rémunéré"
+        },
+        {
+          "id": "b",
+          "texte": "Un contrat à durée indéterminée à temps plein"
+        },
+        {
+          "id": "c",
+          "texte": "Un contrat à temps partiel sans fin"
+        },
+        {
+          "id": "d",
+          "texte": "Un contrat à durée déterminée"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« مؤقت » signifie temporaire : c’est le CDD. Le CDI se dit « عقد دائم ».",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c5-006",
+      "cours": 5,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Comment dit-on « un CDI à temps partiel » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "عقد دائم بدوام جزئي"
+        },
+        {
+          "id": "b",
+          "texte": "عقد مؤقت"
+        },
+        {
+          "id": "c",
+          "texte": "عقد دائم بدوام كامل"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« دائم » indique un contrat permanent et « جزئي » partiel. Le temps plein se dit « بدوام كامل ».",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c5-007",
+      "cours": 5,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Que désigne « الراتب الشهري » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La date limite"
+        },
+        {
+          "id": "b",
+          "texte": "La prime annuelle"
+        },
+        {
+          "id": "c",
+          "texte": "La durée du contrat"
+        },
+        {
+          "id": "d",
+          "texte": "Le salaire mensuel"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« الراتب » est le salaire et « الشهري » mensuel. La date limite de dépôt se dit « الموعد النهائي ».",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c5-008",
+      "cours": 5,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Comment dit-on « envoyer le CV » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "إتقان اللغة العربية"
+        },
+        {
+          "id": "b",
+          "texte": "تفاصيل الوظيفة"
+        },
+        {
+          "id": "c",
+          "texte": "إرسال السيرة الذاتية"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« السيرة الذاتية » est le curriculum vitae et « إرسال » l’envoi. « إتقان » signifie la maîtrise.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c5-009",
+      "cours": 5,
+      "theme": "Lexique",
+      "type": "multiple",
+      "question": "Quelles expressions concernent le profil recherché ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "الراتب الشهري"
+        },
+        {
+          "id": "b",
+          "texte": "قطاع الشركة"
+        },
+        {
+          "id": "c",
+          "texte": "الصفات الشخصية"
+        },
+        {
+          "id": "d",
+          "texte": "المرشح المثالي"
+        },
+        {
+          "id": "e",
+          "texte": "المهارات المطلوبة"
+        }
+      ],
+      "bonnes_reponses": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explication": "Elles désignent les compétences requises, le candidat idéal et les qualités personnelles. Le secteur et le salaire décrivent l’entreprise et le contrat.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c5-010",
+      "cours": 5,
+      "theme": "Offre 1",
+      "type": "unique",
+      "question": "Quel poste propose la première offre ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Serveur"
+        },
+        {
+          "id": "b",
+          "texte": "Réceptionniste d’hôtel"
+        },
+        {
+          "id": "c",
+          "texte": "Cuisinier"
+        },
+        {
+          "id": "d",
+          "texte": "Délégué commercial"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "La société de restauration cherche des serveurs, « نادل », pour accueillir les clients et assurer un bon service.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c5-011",
+      "cours": 5,
+      "theme": "Offre 1",
+      "type": "unique",
+      "question": "Dans quelle ville se trouve le poste de serveur ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Amman"
+        },
+        {
+          "id": "b",
+          "texte": "Le Caire"
+        },
+        {
+          "id": "c",
+          "texte": "Dubaï"
+        },
+        {
+          "id": "d",
+          "texte": "Beyrouth"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Le lieu indiqué est Dubaï, aux Émirats arabes unis. Le candidat idéal doit aussi y résider. L’offre de délégué médical, elle, se situe à Amman.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c5-012",
+      "cours": 5,
+      "theme": "Offre 1",
+      "type": "multiple",
+      "question": "Quelles missions l’offre de serveur décrit-elle ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Connaître la carte et les promotions"
+        },
+        {
+          "id": "b",
+          "texte": "Visiter les hôpitaux"
+        },
+        {
+          "id": "c",
+          "texte": "Signaler les plaintes à la direction"
+        },
+        {
+          "id": "d",
+          "texte": "Rédiger des rapports de marché"
+        },
+        {
+          "id": "e",
+          "texte": "Accueillir et placer les clients"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explication": "Le serveur accueille, place, explique la carte et les plats du jour, et informe la direction des plaintes. Les hôpitaux et rapports concernent l’autre offre.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c5-013",
+      "cours": 5,
+      "theme": "Offre 1",
+      "type": "unique",
+      "question": "Quelle expérience la première offre demande-t-elle ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Aucune, jamais"
+        },
+        {
+          "id": "b",
+          "texte": "De un à cinq ans"
+        },
+        {
+          "id": "c",
+          "texte": "Exactement dix ans"
+        },
+        {
+          "id": "d",
+          "texte": "Au moins six ans"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "L’annonce vise un niveau débutant à intermédiaire : un an au minimum et cinq ans au maximum. Elle ne cherche donc pas un profil très expérimenté.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c5-014",
+      "cours": 5,
+      "theme": "Offre 1",
+      "type": "unique",
+      "question": "Quel niveau d’études exige la première offre ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Un master en hôtellerie"
+        },
+        {
+          "id": "b",
+          "texte": "Aucun diplôme"
+        },
+        {
+          "id": "c",
+          "texte": "Le baccalauréat ou un équivalent"
+        },
+        {
+          "id": "d",
+          "texte": "Une licence en gestion"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Il faut « الشهادة الثانوية العامة » ou un diplôme équivalent. Aucun diplôme universitaire n’est demandé.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c5-015",
+      "cours": 5,
+      "theme": "Offre 1",
+      "type": "vrai_faux",
+      "question": "La première offre exige la maîtrise de l’anglais.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "L’annonce de serveur ne pose pas cette condition. C’est la seconde offre, pour le matériel médical, qui fait de l’anglais une condition nécessaire.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c5-016",
+      "cours": 5,
+      "theme": "Offre 1",
+      "type": "vrai_faux",
+      "question": "Pour postuler comme serveur, il faut envoyer une lettre de motivation.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "L’annonce demande d’envoyer le CV, « السيرة الذاتية », à l’adresse électronique indiquée. Aucune lettre de motivation n’est réclamée.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c5-017",
+      "cours": 5,
+      "theme": "Offre 1",
+      "type": "vrai_faux",
+      "question": "L’offre de serveur propose un CDI à temps plein.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le type de contrat indiqué est « عقد دائم بدوام كامل ». Le salaire mensuel annoncé est de 600 dollars.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c5-018",
+      "cours": 5,
+      "theme": "Offre 2",
+      "type": "unique",
+      "question": "Quel poste propose la seconde offre ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Serveur ou serveuse dans un restaurant de la ville"
+        },
+        {
+          "id": "b",
+          "texte": "Délégué commercial en matériel médical"
+        },
+        {
+          "id": "c",
+          "texte": "Technicien ou technicienne de laboratoire médical"
+        },
+        {
+          "id": "d",
+          "texte": "Infirmier ou infirmière dans une clinique privée"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "L’entreprise spécialisée en équipements médicaux recrute des « مندوبي مبيعات » pour présenter ses produits et développer les ventes.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c5-019",
+      "cours": 5,
+      "theme": "Offre 2",
+      "type": "multiple",
+      "question": "Quelles tâches figurent dans la seconde offre ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Présenter les produits médicaux"
+        },
+        {
+          "id": "b",
+          "texte": "Accueillir les clients à table"
+        },
+        {
+          "id": "c",
+          "texte": "Suivre les clients après la vente"
+        },
+        {
+          "id": "d",
+          "texte": "Rédiger des rapports périodiques"
+        },
+        {
+          "id": "e",
+          "texte": "Soigner les patients"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explication": "Le délégué présente les produits, contacte hôpitaux et cliniques, assure le suivi après-vente et rend compte à la direction.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c5-020",
+      "cours": 5,
+      "theme": "Offre 2",
+      "type": "unique",
+      "question": "De quoi dépend le salaire du délégué commercial ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "De l’âge du candidat"
+        },
+        {
+          "id": "b",
+          "texte": "Du nombre d’enfants"
+        },
+        {
+          "id": "c",
+          "texte": "De l’expérience et des compétences, avec des commissions"
+        },
+        {
+          "id": "d",
+          "texte": "D’une somme fixe identique pour tous les candidats"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Le salaire « يعتمد على الخبرة والكفاءة » et s’accompagne de commissions sur les ventes. Aucun montant fixe n’est annoncé, contrairement à l’offre de serveur.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c5-021",
+      "cours": 5,
+      "theme": "Offre 2",
+      "type": "vrai_faux",
+      "question": "Pour le poste de délégué, l’expérience dans le secteur médical est un plus, non une obligation.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "L’offre demande une expérience dans la vente, de préférence dans le matériel médical. « ويفضل » marque une préférence et pas une exigence.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c5-022",
+      "cours": 5,
+      "theme": "Candidature",
+      "type": "unique",
+      "question": "Comment traduire « J’espère travailler dans votre entreprise » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "آمل أن أعمل في شركتكم"
+        },
+        {
+          "id": "b",
+          "texte": "أشكركم على زيارة شركتكم"
+        },
+        {
+          "id": "c",
+          "texte": "يؤسفني أن أترك شركتكم"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« آمل أن » signifie j’espère. « يؤسفني » exprime au contraire un regret, et la troisième phrase remercie pour une visite.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c5-023",
+      "cours": 5,
+      "theme": "Candidature",
+      "type": "unique",
+      "question": "Que signifie « لدي حافز كبير » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Je suis très disponible"
+        },
+        {
+          "id": "b",
+          "texte": "Je suis très motivé"
+        },
+        {
+          "id": "c",
+          "texte": "J’ai une longue expérience"
+        },
+        {
+          "id": "d",
+          "texte": "J’ai un grand diplôme"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« حافز » désigne la motivation. La phrase complète dit la motivation à travailler et à développer ses compétences professionnelles.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c5-024",
+      "cours": 5,
+      "theme": "Candidature",
+      "type": "unique",
+      "question": "Quelle phrase dit que le candidat cherche à continuer d’apprendre ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "أتقدم إليكم بطلب إجازة سنوية"
+        },
+        {
+          "id": "b",
+          "texte": "أسعى دائما إلى إيجاد فرص جديدة للتعلم"
+        },
+        {
+          "id": "c",
+          "texte": "يسرنا الإعلان عن منتج جديد"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« أسعى دائما » signifie je cherche toujours, et « فرص للتعلم » des occasions d’apprendre. Les autres phrases demandent un congé ou annoncent un produit.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c5-025",
+      "cours": 5,
+      "theme": "Candidature",
+      "type": "vrai_faux",
+      "question": "« تلبية توقعات فريقكم » signifie répondre aux attentes de votre équipe.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« تلبية » veut dire satisfaire ou répondre à, et « توقعات » les attentes. La formule est très utile pour conclure une candidature.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c5-026",
+      "cours": 5,
+      "theme": "Offre 2",
+      "type": "vrai_faux",
+      "question": "La seconde offre recrute un seul délégué.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Elle annonce dix postes à pourvoir. « عدد الشواغر » indique le nombre de places vacantes.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c5-027",
+      "cours": 5,
+      "theme": "Offre 2",
+      "type": "multiple",
+      "question": "Quelles compétences la seconde offre exige-t-elle ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Parler cinq langues"
+        },
+        {
+          "id": "b",
+          "texte": "Savoir persuader et fidéliser"
+        },
+        {
+          "id": "c",
+          "texte": "Maîtriser l’anglais"
+        },
+        {
+          "id": "d",
+          "texte": "Travailler sous pression"
+        },
+        {
+          "id": "e",
+          "texte": "Savoir cuisiner"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explication": "Elle demande de la communication et de la persuasion, des relations durables, la résistance à la pression, l’atteinte des objectifs et l’anglais.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c6-001",
+      "cours": 6,
+      "theme": "Importance",
+      "type": "unique",
+      "question": "À quoi sert surtout la lettre de motivation ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Annoncer officiellement sa démission à son employeur"
+        },
+        {
+          "id": "b",
+          "texte": "Fixer à l’avance le salaire et les horaires du poste"
+        },
+        {
+          "id": "c",
+          "texte": "Montrer sa personnalité, ses aptitudes et son intérêt"
+        },
+        {
+          "id": "d",
+          "texte": "Remplacer le CV par un récit beaucoup plus détaillé"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Document essentiel d’une candidature, elle met en avant la personne, ses compétences et les raisons de son intérêt. Elle augmente les chances d’obtenir un entretien.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c6-002",
+      "cours": 6,
+      "theme": "Importance",
+      "type": "multiple",
+      "question": "Quels sont les objectifs d’une lettre de motivation ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Se distinguer des autres candidats"
+        },
+        {
+          "id": "b",
+          "texte": "Raconter toute sa vie"
+        },
+        {
+          "id": "c",
+          "texte": "Expliquer le lien avec les valeurs de l’entreprise"
+        },
+        {
+          "id": "d",
+          "texte": "Exprimer son désir d’obtenir le poste"
+        },
+        {
+          "id": "e",
+          "texte": "Négocier les congés"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explication": "La lettre dit clairement qu’on veut le poste, fait ressortir ses atouts et explique pourquoi ce poste et cette entreprise en particulier.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c6-003",
+      "cours": 6,
+      "theme": "En-tête",
+      "type": "multiple",
+      "question": "Que contient l’en-tête côté candidat ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le numéro de téléphone"
+        },
+        {
+          "id": "b",
+          "texte": "La liste des loisirs"
+        },
+        {
+          "id": "c",
+          "texte": "Le nom et l’adresse"
+        },
+        {
+          "id": "d",
+          "texte": "Le salaire actuel"
+        },
+        {
+          "id": "e",
+          "texte": "L’adresse électronique"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explication": "Les informations personnelles sont le nom, l’adresse, le téléphone et le courriel. Viennent ensuite les coordonnées du destinataire et la date.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c6-004",
+      "cours": 6,
+      "theme": "En-tête",
+      "type": "vrai_faux",
+      "question": "L’en-tête mentionne le responsable du recrutement si on connaît son nom.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le destinataire comprend le nom de la personne chargée du recrutement, s’il est connu, l’adresse de l’entreprise et la date d’envoi.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c6-005",
+      "cours": 6,
+      "theme": "Salutation",
+      "type": "unique",
+      "question": "Quelle salutation convient dans une lettre de motivation en arabe ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "أهلا يا صديقي"
+        },
+        {
+          "id": "b",
+          "texte": "مرحبا بالجميع"
+        },
+        {
+          "id": "c",
+          "texte": "السيد المحترم"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« السيد المحترم » ou « السيدة المحترمة » respecte le contexte professionnel arabe. Les deux autres expressions sont trop familières.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c6-006",
+      "cours": 6,
+      "theme": "Salutation",
+      "type": "vrai_faux",
+      "question": "Si le nom du responsable est inconnu, on supprime la salutation.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "On emploie alors une formule plus générale en gardant un ton respectueux. La salutation reste indispensable.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c6-007",
+      "cours": 6,
+      "theme": "Introduction",
+      "type": "multiple",
+      "question": "Que dit le paragraphe d’introduction ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Les défauts de l’ancien employeur"
+        },
+        {
+          "id": "b",
+          "texte": "Quel poste on vise"
+        },
+        {
+          "id": "c",
+          "texte": "Le salaire exigé"
+        },
+        {
+          "id": "d",
+          "texte": "Qui l’on est"
+        },
+        {
+          "id": "e",
+          "texte": "Comment on a connu l’offre"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explication": "On se présente, on nomme le poste et on précise la source, comme une annonce ou une recommandation. Le but de la lettre est alors clair.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c6-008",
+      "cours": 6,
+      "theme": "Introduction",
+      "type": "unique",
+      "question": "Pourquoi soigner la première phrase ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Elle résume en une seule ligne la totalité du CV"
+        },
+        {
+          "id": "b",
+          "texte": "Elle tient lieu de signature et engage le candidat"
+        },
+        {
+          "id": "c",
+          "texte": "Elle fixe d’avance la date et l’heure de l’entretien"
+        },
+        {
+          "id": "d",
+          "texte": "Elle attire l’attention et donne envie de lire"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "Une phrase d’accroche capte le lecteur dès le début. L’exemple commence par « لقد لفت انتباهي » pour dire que le poste a retenu l’attention.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c6-009",
+      "cours": 6,
+      "theme": "Compétences",
+      "type": "unique",
+      "question": "Comment présenter son expérience passée ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "En recopiant le CV ligne par ligne"
+        },
+        {
+          "id": "b",
+          "texte": "En montrant le bénéfice pour l’entreprise"
+        },
+        {
+          "id": "c",
+          "texte": "En critiquant ses anciens collègues"
+        },
+        {
+          "id": "d",
+          "texte": "En listant tous ses emplois sans détail"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "On choisit les expériences utiles au poste et on montre ce qu’elles apporteront. Il faut des faits précis, pas une répétition du CV.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c6-010",
+      "cours": 6,
+      "theme": "Compétences",
+      "type": "vrai_faux",
+      "question": "La lettre de motivation doit reprendre tout le contenu du CV.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Le cours demande d’éviter la répétition : la lettre met en lumière des expériences choisies qui prouvent la valeur du candidat.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c6-011",
+      "cours": 6,
+      "theme": "Compétences",
+      "type": "unique",
+      "question": "Qu’est-ce qui rend une compétence convaincante ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Des preuves concrètes comme des chiffres"
+        },
+        {
+          "id": "b",
+          "texte": "Des promesses ambitieuses présentées sans exemple"
+        },
+        {
+          "id": "c",
+          "texte": "Une série d’adjectifs très élogieux sur soi-même"
+        },
+        {
+          "id": "d",
+          "texte": "Une lettre de plusieurs pages très détaillées"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le cours recommande des faits et des résultats, « أدلة ملموسة », comme des statistiques. Un pourcentage d’amélioration pèse plus qu’une affirmation.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c6-012",
+      "cours": 6,
+      "theme": "Compétences",
+      "type": "unique",
+      "question": "Si le poste exige des compétences d’analyse, que faut-il faire ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Citer un projet précis où on les a utilisées"
+        },
+        {
+          "id": "b",
+          "texte": "Renvoyer le lecteur au CV sans ajouter de commentaire"
+        },
+        {
+          "id": "c",
+          "texte": "Parler surtout de ses loisirs et de sa vie personnelle"
+        },
+        {
+          "id": "d",
+          "texte": "Affirmer sans détour qu’on est le meilleur analyste"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "On choisit les compétences les plus liées au poste et on les illustre par un projet réussi. L’exemple rend l’affirmation crédible.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c6-013",
+      "cours": 6,
+      "theme": "Personnalisation",
+      "type": "unique",
+      "question": "Pourquoi adapter la lettre à chaque poste ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Pour éviter de signer"
+        },
+        {
+          "id": "b",
+          "texte": "Pour montrer un intérêt réel pour ce poste"
+        },
+        {
+          "id": "c",
+          "texte": "Pour cacher son parcours"
+        },
+        {
+          "id": "d",
+          "texte": "Pour la rendre plus longue"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Une lettre unique pour chaque candidature prouve qu’on s’intéresse à ce poste et à cette entreprise, et non à n’importe lesquels.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c6-014",
+      "cours": 6,
+      "theme": "Personnalisation",
+      "type": "multiple",
+      "question": "Comment personnaliser efficacement sa lettre ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Éviter de nommer l’entreprise"
+        },
+        {
+          "id": "b",
+          "texte": "Montrer un enthousiasme sincère"
+        },
+        {
+          "id": "c",
+          "texte": "Donner des exemples liés aux exigences"
+        },
+        {
+          "id": "d",
+          "texte": "Se renseigner sur les valeurs de l’entreprise"
+        },
+        {
+          "id": "e",
+          "texte": "Envoyer la même copie partout"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explication": "On étudie l’entreprise, on relie son expérience à ses valeurs et on écrit avec un intérêt visible. La copie envoyée partout se remarque.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c6-015",
+      "cours": 6,
+      "theme": "Erreurs",
+      "type": "multiple",
+      "question": "Quelles erreurs le cours demande-t-il d’éviter ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La simple redite du CV"
+        },
+        {
+          "id": "b",
+          "texte": "La formule de politesse"
+        },
+        {
+          "id": "c",
+          "texte": "La lettre générale valable pour tout poste"
+        },
+        {
+          "id": "d",
+          "texte": "Les exemples chiffrés"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "c"
+      ],
+      "explication": "Une lettre passe-partout ou qui raconte à nouveau le CV n’apporte rien. Les chiffres et la politesse sont au contraire recommandés.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c6-016",
+      "cours": 6,
+      "theme": "Motivations",
+      "type": "unique",
+      "question": "Que montre-t-on en expliquant ses motivations ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Combien d’autres offres on a reçues"
+        },
+        {
+          "id": "b",
+          "texte": "Pourquoi on a quitté chaque employeur"
+        },
+        {
+          "id": "c",
+          "texte": "Pourquoi ce rôle nous enthousiasme"
+        },
+        {
+          "id": "d",
+          "texte": "Quels jours on ne veut pas travailler"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "On relie le poste à ses objectifs professionnels à long terme, à ses intérêts et à ses valeurs, en accord avec la vision de l’entreprise.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c6-017",
+      "cours": 6,
+      "theme": "Motivations",
+      "type": "vrai_faux",
+      "question": "Il vaut mieux relier ses compétences à ses motivations.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le cours demande de les associer pour construire un argument convaincant : ce que l’on sait faire et pourquoi on veut le faire ici.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c6-018",
+      "cours": 6,
+      "theme": "Exemples",
+      "type": "unique",
+      "question": "Quel poste vise la candidate dans le premier exemple ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Professeure d’arabe"
+        },
+        {
+          "id": "b",
+          "texte": "Ingénieure en bâtiment"
+        },
+        {
+          "id": "c",
+          "texte": "Responsable des ressources humaines"
+        },
+        {
+          "id": "d",
+          "texte": "Responsable marketing"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Elle postule comme « مسؤولة موارد بشرية » dans une société d’ingénierie au Koweït, en mettant en avant formations, recrutement et gestion des conflits.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c6-019",
+      "cours": 6,
+      "theme": "Exemples",
+      "type": "unique",
+      "question": "Quel poste vise la candidate dans le second exemple ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Assistante de communication à Amman"
+        },
+        {
+          "id": "b",
+          "texte": "Traductrice à Paris"
+        },
+        {
+          "id": "c",
+          "texte": "Professeure de langue arabe à Lyon"
+        },
+        {
+          "id": "d",
+          "texte": "Directrice d’école au Koweït"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "La seconde lettre s’adresse à une école internationale de Lyon. La candidate insiste sur ses méthodes interactives et son goût de l’interculturel.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c6-020",
+      "cours": 6,
+      "theme": "Exemples",
+      "type": "unique",
+      "question": "Quel résultat chiffré le premier exemple met-il en avant ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Une équipe de deux cents personnes dirigée seule"
+        },
+        {
+          "id": "b",
+          "texte": "Une efficacité des employés améliorée de 15 %"
+        },
+        {
+          "id": "c",
+          "texte": "Des coûts de recrutement réduits de moitié"
+        },
+        {
+          "id": "d",
+          "texte": "Un chiffre d’affaires doublé en une seule année"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "La candidate dit avoir coordonné des formations ayant amélioré l’efficacité de 15 %. C’est un bon exemple de preuve concrète.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c6-021",
+      "cours": 6,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Que signifie « المقابلة الشخصية » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La recommandation"
+        },
+        {
+          "id": "b",
+          "texte": "La période d’essai"
+        },
+        {
+          "id": "c",
+          "texte": "La candidature"
+        },
+        {
+          "id": "d",
+          "texte": "L’entretien"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« المقابلة » est la rencontre ou l’entretien, ici l’entretien d’embauche. La lettre vise justement à l’obtenir.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c6-022",
+      "cours": 6,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Comment dit-on « Je suis honoré de » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "يؤسفني أن"
+        },
+        {
+          "id": "b",
+          "texte": "يزعجني أن"
+        },
+        {
+          "id": "c",
+          "texte": "يشرفني أن"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« يشرفني أن » ouvre poliment une candidature. « يؤسفني » exprime le regret et « يزعجني » la gêne.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c6-023",
+      "cours": 6,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Que signifie « أتمتع بقدرة على » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "J’ai la capacité de"
+        },
+        {
+          "id": "b",
+          "texte": "J’ai l’habitude de refuser"
+        },
+        {
+          "id": "c",
+          "texte": "J’ai l’obligation de"
+        },
+        {
+          "id": "d",
+          "texte": "J’ai envie de"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« أتمتع ب » veut dire je jouis de ou je possède, et « قدرة » la capacité. La formule introduit une compétence.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c6-024",
+      "cours": 6,
+      "theme": "Lexique",
+      "type": "multiple",
+      "question": "Quels mots servent à parler de sa motivation ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "شغف"
+        },
+        {
+          "id": "b",
+          "texte": "أهداف"
+        },
+        {
+          "id": "c",
+          "texte": "دوافع"
+        },
+        {
+          "id": "d",
+          "texte": "استقطاب"
+        },
+        {
+          "id": "e",
+          "texte": "خطط الغير"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explication": "« شغف » est la passion, « دوافع » les motivations et « أهداف » les objectifs. « استقطاب » signifie attirer, par exemple des talents.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c6-025",
+      "cours": 6,
+      "theme": "Exercice",
+      "type": "unique",
+      "question": "Que met-on dans le premier paragraphe du corps, selon l’exercice ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le parcours, les compétences et les expériences"
+        },
+        {
+          "id": "b",
+          "texte": "Les recherches sur l’entreprise"
+        },
+        {
+          "id": "c",
+          "texte": "La demande de salaire"
+        },
+        {
+          "id": "d",
+          "texte": "Les remerciements et la formule finale"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "L’introduction présente le poste, le premier paragraphe le parcours, le second les raisons de choisir cette entreprise, puis vient la conclusion.",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "com-c6-026",
+      "cours": 6,
+      "theme": "Exercice",
+      "type": "unique",
+      "question": "Que met-on dans la conclusion de la lettre ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Une seconde candidature pour un autre poste vacant"
+        },
+        {
+          "id": "b",
+          "texte": "La liste complète de tous les diplômes obtenus jusqu’ici"
+        },
+        {
+          "id": "c",
+          "texte": "Une critique polie du processus de recrutement suivi"
+        },
+        {
+          "id": "d",
+          "texte": "Remerciements, disponibilité pour un entretien et politesse"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "On remercie pour le temps accordé, on se dit disponible pour un entretien et on termine par une formule de politesse.",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "com-c6-027",
+      "cours": 6,
+      "theme": "Exercice",
+      "type": "multiple",
+      "question": "Que doit montrer le paragraphe sur l’entreprise ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Que le poste importe peu"
+        },
+        {
+          "id": "b",
+          "texte": "Que l’on est motivé"
+        },
+        {
+          "id": "c",
+          "texte": "Que l’on postule partout"
+        },
+        {
+          "id": "d",
+          "texte": "Pourquoi on la choisit"
+        },
+        {
+          "id": "e",
+          "texte": "Que l’on a fait des recherches"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explication": "Il explique pourquoi on souhaite rejoindre cette structure, avec des éléments prouvant qu’on la connaît et qu’on est motivé.",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "com-c6-028",
+      "cours": 6,
+      "theme": "Exercice",
+      "type": "vrai_faux",
+      "question": "L’exercice permet de viser un programme d’études plutôt qu’un emploi.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "On peut choisir un poste ou un programme, par exemple un master ou un stage de formation. La structure de la lettre reste la même.",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "com-c6-029",
+      "cours": 6,
+      "theme": "Introduction",
+      "type": "vrai_faux",
+      "question": "Le contexte arabe invite à exprimer respect et gratitude en postulant.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le cours demande de montrer respect et remerciement, ce qui traduit la valeur accordée à l’occasion offerte.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c6-030",
+      "cours": 6,
+      "theme": "Salutation",
+      "type": "vrai_faux",
+      "question": "« مع فائق الاحترام والتقدير » peut clore une lettre de motivation.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Cette formule exprime la plus haute considération et termine le premier exemple. La signature la suit.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c6-031",
+      "cours": 6,
+      "theme": "Importance",
+      "type": "vrai_faux",
+      "question": "Une bonne lettre peut augmenter les chances d’obtenir un entretien.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Elle donne une première image positive et éveille l’intérêt des recruteurs, ce qui favorise le passage à l’entretien personnel.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c6-032",
+      "cours": 6,
+      "theme": "Exercice",
+      "type": "multiple",
+      "question": "Quels postes ou programmes l’exercice cite-t-il en exemple ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Pilote de ligne"
+        },
+        {
+          "id": "b",
+          "texte": "Master en gestion"
+        },
+        {
+          "id": "c",
+          "texte": "Enseignant de langue"
+        },
+        {
+          "id": "d",
+          "texte": "Assistant de communication"
+        },
+        {
+          "id": "e",
+          "texte": "Chirurgien"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explication": "L’exercice propose aussi responsable marketing ou un stage de formation. Il s’agit d’adapter la lettre au poste ou au programme choisi.",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "com-c7-001",
+      "cours": 7,
+      "theme": "Définition",
+      "type": "unique",
+      "question": "Qu’est-ce qu’un communiqué de presse ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Une note interne réservée aux seuls employés d’un service"
+        },
+        {
+          "id": "b",
+          "texte": "Un document officiel destiné aux médias"
+        },
+        {
+          "id": "c",
+          "texte": "Un contrat signé entre deux sociétés partenaires"
+        },
+        {
+          "id": "d",
+          "texte": "Une lettre privée et confidentielle envoyée à un client"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Le « بيان صحفي » est publié par une entreprise ou une institution à destination des médias pour partager une nouvelle importante et soigner son image.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c7-002",
+      "cours": 7,
+      "theme": "Importance",
+      "type": "multiple",
+      "question": "Quels intérêts le communiqué présente-t-il ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Remplacer les contrats"
+        },
+        {
+          "id": "b",
+          "texte": "Renforcer la crédibilité"
+        },
+        {
+          "id": "c",
+          "texte": "Fixer les salaires"
+        },
+        {
+          "id": "d",
+          "texte": "Obtenir une couverture médiatique gratuite"
+        },
+        {
+          "id": "e",
+          "texte": "Communiquer clairement avec le public visé"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explication": "Il porte le message directement, attire les journalistes et installe la confiance grâce à des informations fiables et précises.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c7-003",
+      "cours": 7,
+      "theme": "Public",
+      "type": "unique",
+      "question": "À qui le communiqué s’adresse-t-il en premier lieu ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Aux fournisseurs"
+        },
+        {
+          "id": "b",
+          "texte": "Aux journalistes"
+        },
+        {
+          "id": "c",
+          "texte": "Aux actionnaires seuls"
+        },
+        {
+          "id": "d",
+          "texte": "Aux employés du service"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Les journalistes sont le relais vers le public. Le communiqué peut aussi viser directement le grand public quand une réaction immédiate est nécessaire.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c7-004",
+      "cours": 7,
+      "theme": "Public",
+      "type": "vrai_faux",
+      "question": "Un communiqué ne peut jamais s’adresser directement au grand public.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Il vise surtout les journalistes, mais peut parfois parler directement au public, quand la situation exige un contact immédiat.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c7-005",
+      "cours": 7,
+      "theme": "Titre",
+      "type": "multiple",
+      "question": "Quelles qualités doit avoir le titre ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Il occupe plusieurs lignes"
+        },
+        {
+          "id": "b",
+          "texte": "Il reste volontairement vague"
+        },
+        {
+          "id": "c",
+          "texte": "Il est attirant"
+        },
+        {
+          "id": "d",
+          "texte": "Il reflète l’essentiel de la nouvelle"
+        },
+        {
+          "id": "e",
+          "texte": "Il est court et direct"
+        }
+      ],
+      "bonnes_reponses": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explication": "Le titre doit donner envie de lire, avec des mots brefs qui disent le cœur de l’information. C’est la première chose que l’on voit.",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "com-c7-006",
+      "cours": 7,
+      "theme": "Structure",
+      "type": "unique",
+      "question": "À quelles questions répond l’introduction ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Aucune, elle salue le lecteur"
+        },
+        {
+          "id": "b",
+          "texte": "Qui, quoi, quand, où, pourquoi et comment"
+        },
+        {
+          "id": "c",
+          "texte": "Combien, pour qui et contre qui"
+        },
+        {
+          "id": "d",
+          "texte": "Seulement qui et quand"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "L’introduction donne les informations essentielles : « من، ماذا، متى، أين، لماذا، كيف ». Elle reste courte mais accrocheuse.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c7-007",
+      "cours": 7,
+      "theme": "Structure",
+      "type": "unique",
+      "question": "Que trouve-t-on dans le corps du communiqué ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Des détails, des données et des citations"
+        },
+        {
+          "id": "b",
+          "texte": "Les coordonnées seules"
+        },
+        {
+          "id": "c",
+          "texte": "Une salutation personnelle"
+        },
+        {
+          "id": "d",
+          "texte": "Le règlement intérieur"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le corps développe la nouvelle avec des données, des témoignages ou des statistiques, et des citations de responsables qui ajoutent du crédit.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c7-008",
+      "cours": 7,
+      "theme": "Structure",
+      "type": "unique",
+      "question": "Comment ordonner les informations du corps ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Par ordre alphabétique"
+        },
+        {
+          "id": "b",
+          "texte": "Au hasard"
+        },
+        {
+          "id": "c",
+          "texte": "De la moins importante à la plus importante"
+        },
+        {
+          "id": "d",
+          "texte": "De la plus importante à la moins importante"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "Cet ordre permet au lecteur de saisir vite les points majeurs. C’est la logique de la pyramide inversée.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c7-009",
+      "cours": 7,
+      "theme": "Structure",
+      "type": "multiple",
+      "question": "Que peut contenir la conclusion ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Un appel à l’action"
+        },
+        {
+          "id": "b",
+          "texte": "Des critiques des concurrents"
+        },
+        {
+          "id": "c",
+          "texte": "Un résumé des points essentiels"
+        },
+        {
+          "id": "d",
+          "texte": "Une nouvelle annonce sans rapport"
+        },
+        {
+          "id": "e",
+          "texte": "Les étapes à venir"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explication": "La conclusion résume, signale la suite pour un événement futur et invite à agir : assister à une conférence, visiter un site ou contacter.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c7-010",
+      "cours": 7,
+      "theme": "Structure",
+      "type": "multiple",
+      "question": "Quelles informations de contact donne-t-on ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "L’adresse électronique"
+        },
+        {
+          "id": "b",
+          "texte": "Le salaire du responsable"
+        },
+        {
+          "id": "c",
+          "texte": "Le numéro de téléphone"
+        },
+        {
+          "id": "d",
+          "texte": "Son adresse personnelle"
+        },
+        {
+          "id": "e",
+          "texte": "Le nom de la personne responsable"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explication": "On indique les coordonnées complètes, et l’on peut ajouter des liens vers le site ou les réseaux sociaux de l’entreprise.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c7-011",
+      "cours": 7,
+      "theme": "Structure",
+      "type": "unique",
+      "question": "Quel est l’ordre des parties d’un communiqué ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Introduction, contact, titre, corps"
+        },
+        {
+          "id": "b",
+          "texte": "Corps, titre, contact, introduction"
+        },
+        {
+          "id": "c",
+          "texte": "Titre, introduction, corps, conclusion, contact"
+        },
+        {
+          "id": "d",
+          "texte": "Contact, conclusion, corps, titre"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Le cours donne cinq parties dans cet ordre : « العنوان » puis l’introduction, le corps, la conclusion et les informations de contact.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c7-012",
+      "cours": 7,
+      "theme": "Style",
+      "type": "multiple",
+      "question": "Comment obtenir un texte clair et simple ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Accumuler les subordonnées"
+        },
+        {
+          "id": "b",
+          "texte": "Multiplier les termes rares"
+        },
+        {
+          "id": "c",
+          "texte": "Choisir des mots précis et faciles"
+        },
+        {
+          "id": "d",
+          "texte": "Écrire des phrases courtes et directes"
+        }
+      ],
+      "bonnes_reponses": [
+        "c",
+        "d"
+      ],
+      "explication": "Des phrases brèves évitent les longueurs et l’ambiguïté, et des mots simples font comprendre le message rapidement.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c7-013",
+      "cours": 7,
+      "theme": "Style",
+      "type": "unique",
+      "question": "Quel type de phrase le cours préfère-t-il pour donner de la vie au texte ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La phrase verbale"
+        },
+        {
+          "id": "b",
+          "texte": "La phrase nominale"
+        },
+        {
+          "id": "c",
+          "texte": "La phrase interrogative"
+        },
+        {
+          "id": "d",
+          "texte": "La phrase exclamative"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le cours conseille « الجمل الفعلية » plutôt que les phrases nominales, avec un style direct qui met l’événement en avant.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c7-014",
+      "cours": 7,
+      "theme": "Style",
+      "type": "unique",
+      "question": "Que faut-il éviter pour rester objectif ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Les faits précis et faciles à vérifier"
+        },
+        {
+          "id": "b",
+          "texte": "Le langage promotionnel exagéré"
+        },
+        {
+          "id": "c",
+          "texte": "Les citations attribuées à un responsable"
+        },
+        {
+          "id": "d",
+          "texte": "Les dates et les lieux de l’événement"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "On évite l’émotion et la publicité excessive pour s’en tenir aux faits, en laissant le lecteur se faire son avis.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c7-015",
+      "cours": 7,
+      "theme": "Style",
+      "type": "vrai_faux",
+      "question": "Les termes techniques complexes conviennent à un public général.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "On les évite, sauf si le communiqué vise des spécialistes. Pour le grand public, on simplifie et on explique les notions.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c7-016",
+      "cours": 7,
+      "theme": "Pyramide",
+      "type": "unique",
+      "question": "En quoi consiste la « pyramide inversée » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Garder la nouvelle principale pour le dernier paragraphe"
+        },
+        {
+          "id": "b",
+          "texte": "Commencer par les coordonnées complètes de l’entreprise"
+        },
+        {
+          "id": "c",
+          "texte": "Écrire un titre plus long que le corps du communiqué"
+        },
+        {
+          "id": "d",
+          "texte": "Placer l’essentiel au début puis les détails"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "Le « الهرم المقلوب » présente d’abord les informations les plus importantes. Même en lisant seulement le début, on comprend l’idée principale.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c7-017",
+      "cours": 7,
+      "theme": "Pyramide",
+      "type": "vrai_faux",
+      "question": "Avec cette méthode, les premiers paragraphes suffisent à saisir l’idée principale.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "C’est son but : le lecteur pressé obtient l’essentiel même s’il ne lit que le début, les détails moins importants venant après.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c7-018",
+      "cours": 7,
+      "theme": "Mise en forme",
+      "type": "multiple",
+      "question": "Comment alléger la présentation ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Des points quand il le faut"
+        },
+        {
+          "id": "b",
+          "texte": "Des phrases en majuscules"
+        },
+        {
+          "id": "c",
+          "texte": "Un seul bloc de texte"
+        },
+        {
+          "id": "d",
+          "texte": "Des paragraphes courts"
+        },
+        {
+          "id": "e",
+          "texte": "Des sous-titres"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explication": "Sous-titres, paragraphes courts et puces découpent le texte et évitent la surcharge d’informations.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c7-019",
+      "cours": 7,
+      "theme": "Citations",
+      "type": "unique",
+      "question": "Pourquoi ajouter la citation d’un responsable ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Pour remplacer le titre"
+        },
+        {
+          "id": "b",
+          "texte": "Pour cacher la source"
+        },
+        {
+          "id": "c",
+          "texte": "Pour renforcer la crédibilité"
+        },
+        {
+          "id": "d",
+          "texte": "Pour allonger le texte"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "Une parole attribuée à une personne influente de l’entreprise rend le communiqué plus crédible et plus vivant.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c7-020",
+      "cours": 7,
+      "theme": "Données",
+      "type": "vrai_faux",
+      "question": "Les chiffres importants doivent être mis en évidence.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Ils appuient l’information et constituent un argument fort. On peut les présenter dans un tableau ou sous forme de points.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c7-021",
+      "cours": 7,
+      "theme": "Adaptation",
+      "type": "unique",
+      "question": "Que faut-il faire avant de rédiger ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Imprimer le communiqué"
+        },
+        {
+          "id": "b",
+          "texte": "Identifier précisément le public visé"
+        },
+        {
+          "id": "c",
+          "texte": "Écrire la conclusion pour les concurrents"
+        },
+        {
+          "id": "d",
+          "texte": "Choisir la couleur du logo"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "On se demande si le public est général, spécialisé ou médiatique, et quels sont ses besoins, pour orienter le message.",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "com-c7-022",
+      "cours": 7,
+      "theme": "Adaptation",
+      "type": "multiple",
+      "question": "Comment adapter le communiqué à son public ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Traiter les sujets qui le concernent"
+        },
+        {
+          "id": "b",
+          "texte": "Ajuster la langue à son niveau"
+        },
+        {
+          "id": "c",
+          "texte": "Ignorer le média choisi"
+        },
+        {
+          "id": "d",
+          "texte": "Utiliser le même texte pour tous"
+        },
+        {
+          "id": "e",
+          "texte": "Respecter ses références culturelles"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explication": "On adapte la langue, le contenu et les éléments culturels, puis on choisit les médias les plus influents sur ce public.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c7-023",
+      "cours": 7,
+      "theme": "Adaptation",
+      "type": "vrai_faux",
+      "question": "Un même texte convient toujours à la presse écrite et à la télévision.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Le cours indique qu’il peut falloir adapter le communiqué selon qu’il vise la presse écrite, la presse en ligne ou les chaînes de télévision.",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "com-c7-024",
+      "cours": 7,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Que désigne « الجمهور المستهدف » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le service juridique"
+        },
+        {
+          "id": "b",
+          "texte": "Le public visé"
+        },
+        {
+          "id": "c",
+          "texte": "Les concurrents directs"
+        },
+        {
+          "id": "d",
+          "texte": "Les anciens employés"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« الجمهور » est le public et « المستهدف » ciblé. L’analyser est la première étape de l’adaptation.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c7-025",
+      "cours": 7,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Comment dit-on « crédibilité » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "الفعالية"
+        },
+        {
+          "id": "b",
+          "texte": "المصداقية"
+        },
+        {
+          "id": "c",
+          "texte": "الموضوعية"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« المصداقية » est la crédibilité. « الموضوعية » signifie l’objectivité et « الفعالية » l’efficacité.",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c7-026",
+      "cours": 7,
+      "theme": "Lexique",
+      "type": "unique",
+      "question": "Que signifie « الاقتباسات » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Les statistiques"
+        },
+        {
+          "id": "b",
+          "texte": "Les priorités"
+        },
+        {
+          "id": "c",
+          "texte": "Les coordonnées"
+        },
+        {
+          "id": "d",
+          "texte": "Les citations"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« الاقتباسات » sont les citations reprises mot pour mot. Les statistiques se disent « الإحصاءات ».",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "com-c7-027",
+      "cours": 7,
+      "theme": "Formules",
+      "type": "unique",
+      "question": "Quelle formule annonce un lancement ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "يسرنا الإعلان عن إطلاق"
+        },
+        {
+          "id": "b",
+          "texte": "يؤسفنا إلغاء"
+        },
+        {
+          "id": "c",
+          "texte": "نرجو منكم تأكيد الحضور"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« يسرنا الإعلان عن إطلاق » signifie nous sommes heureux d’annoncer le lancement de. C’est une ouverture classique de communiqué.",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "com-c7-028",
+      "cours": 7,
+      "theme": "Formules",
+      "type": "unique",
+      "question": "Comment traduire « سيتم تنظيم الحدث في... بتاريخ... » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le produit sera un grand succès"
+        },
+        {
+          "id": "b",
+          "texte": "L’événement se tiendra à tel lieu à telle date"
+        },
+        {
+          "id": "c",
+          "texte": "L’entreprise a un nouveau partenaire"
+        },
+        {
+          "id": "d",
+          "texte": "L’événement a été annulé à la dernière minute"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« سيتم تنظيم » veut dire sera organisé, et « بتاريخ » à la date du. La formule donne le lieu et le moment.",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "com-c7-029",
+      "cours": 7,
+      "theme": "Formules",
+      "type": "unique",
+      "question": "Quelle formule annonce un partenariat ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "أعلنت الشركة عن شراكة جديدة مع"
+        },
+        {
+          "id": "b",
+          "texte": "من المتوقع أن يحقق المنتج نجاحا"
+        },
+        {
+          "id": "c",
+          "texte": "يهدف هذا المشروع إلى تحسين"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« شراكة » signifie partenariat. Les deux autres formules prévoient le succès d’un produit et présentent le but d’un projet.",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "com-c7-030",
+      "cours": 7,
+      "theme": "Exemples",
+      "type": "unique",
+      "question": "Qu’annonce l’exemple de la société XYZ ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Un service d’assistance utilisant l’intelligence artificielle"
+        },
+        {
+          "id": "b",
+          "texte": "Une fusion complète avec la société concurrente ABC"
+        },
+        {
+          "id": "c",
+          "texte": "Une vaste campagne de recrutement d’ingénieurs"
+        },
+        {
+          "id": "d",
+          "texte": "La fermeture définitive du centre d’appels de l’entreprise"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le service « دعم العملاء الذكي » analyse les problèmes des clients grâce à l’intelligence artificielle pour répondre plus vite.",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "com-c7-031",
+      "cours": 7,
+      "theme": "Exemples",
+      "type": "unique",
+      "question": "Qu’annonce l’exemple de la société ABC ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Un service bancaire entièrement accessible en ligne"
+        },
+        {
+          "id": "b",
+          "texte": "Une application de gestion du temps"
+        },
+        {
+          "id": "c",
+          "texte": "Un programme de formation destiné aux journalistes"
+        },
+        {
+          "id": "d",
+          "texte": "Un nouveau modèle de téléphone portable professionnel"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "L’application « إدارة الوقت الذكي » propose calendrier, tâches, rappels et rapports pour gagner en productivité.",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "com-c7-032",
+      "cours": 7,
+      "theme": "Exemples",
+      "type": "multiple",
+      "question": "Quels éléments rendent le second exemple convaincant ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Un titre sans rapport"
+        },
+        {
+          "id": "b",
+          "texte": "L’absence de coordonnées"
+        },
+        {
+          "id": "c",
+          "texte": "Une citation de la directrice"
+        },
+        {
+          "id": "d",
+          "texte": "La date du lancement"
+        },
+        {
+          "id": "e",
+          "texte": "Un chiffre de 25 % d’efficacité"
+        }
+      ],
+      "bonnes_reponses": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explication": "Il cite Fatima al-Rached, avance un gain chiffré de 25 % et donne la date de lancement, avant les coordonnées de l’assistance.",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "com-c7-033",
+      "cours": 7,
+      "theme": "Exercice",
+      "type": "multiple",
+      "question": "Quelles faiblesses a le communiqué à réécrire ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Peu de détails sur le produit"
+        },
+        {
+          "id": "b",
+          "texte": "Une pyramide inversée parfaite"
+        },
+        {
+          "id": "c",
+          "texte": "Un titre trop long et vague"
+        },
+        {
+          "id": "d",
+          "texte": "Un texte répétitif"
+        },
+        {
+          "id": "e",
+          "texte": "Trop de chiffres précis"
+        }
+      ],
+      "bonnes_reponses": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explication": "Le brouillon ne dit pas quel est le produit, répète les mêmes promesses et reste vague. Il faut nommer, préciser les avantages et structurer.",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "com-c7-034",
+      "cours": 7,
+      "theme": "Exercice",
+      "type": "multiple",
+      "question": "Qu’exige la consigne de réécriture ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Un ton familier"
+        },
+        {
+          "id": "b",
+          "texte": "Un titre fidèle et attrayant"
+        },
+        {
+          "id": "c",
+          "texte": "Des paragraphes clairs avec plus de détails"
+        },
+        {
+          "id": "d",
+          "texte": "Un texte en un seul bloc"
+        },
+        {
+          "id": "e",
+          "texte": "Un style journalistique précis et direct"
+        }
+      ],
+      "bonnes_reponses": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explication": "La consigne demande une meilleure mise en forme, un style direct, un titre attirant et des détails sur les avantages pour les consommateurs.",
+      "pages": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "com-c7-035",
+      "cours": 7,
+      "theme": "Objectif",
+      "type": "vrai_faux",
+      "question": "Il faut commencer par les points les plus marquants pour accrocher le lecteur.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le cours conseille d’ouvrir avec ce qui est le plus intéressant ou important, avec des expressions attirantes dans le titre et l’introduction.",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "com-c7-036",
+      "cours": 7,
+      "theme": "Définition",
+      "type": "vrai_faux",
+      "question": "Le communiqué de presse aide à construire une image positive de l’organisation.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "C’est un outil fort pour communiquer avec le public et contribuer à une image favorable de l’entreprise ou de l’institution.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "com-c7-037",
+      "cours": 7,
+      "theme": "Structure",
+      "type": "vrai_faux",
+      "question": "L’introduction d’un communiqué doit être longue et détaillée.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "Elle doit être brève mais accrocheuse, pour livrer le cœur de la nouvelle le plus vite possible. Les détails vont dans le corps.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "com-c7-038",
+      "cours": 7,
+      "theme": "Style",
+      "type": "vrai_faux",
+      "question": "La langue doit s’accorder avec la culture et l’usage de la presse arabe.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "Le cours demande de vérifier que le vocabulaire convient à la culture et au domaine journalistique en arabe.",
+      "pages": [
+        3
+      ]
+    }
+  ],
+  "sujets": [
+    {
+      "id": "com-s-01",
+      "genre": "redaction",
+      "duree": 30,
+      "titre": "Se présenter dans un cadre professionnel",
+      "sujet": "Tu rejoins une nouvelle équipe et on te demande de te présenter par écrit, en arabe littéraire.",
+      "demande": "Rédige une présentation d’environ 100 à 150 mots : identité, lieu de résidence, profession ou études, une expérience passée ou le métier que tu vises.",
+      "plan": [
+        {
+          "titre": "Salutation et identité",
+          "points": [
+            "Saluer, puis donner son nom et son âge : « اسمي … وعمري … »",
+            "Dire sa ville ou son pays : « أقيم في … »"
+          ]
+        },
+        {
+          "titre": "Parcours",
+          "points": [
+            "Profession ou études actuelles",
+            "Une expérience professionnelle ou le métier visé : « أود أن أعمل … »",
+            "Compétences et centres d’intérêt"
+          ]
+        },
+        {
+          "titre": "Conclusion",
+          "points": [
+            "Dire sa motivation à collaborer",
+            "Formule de clôture : « سررت بالتعرف عليكم »"
+          ]
+        }
+      ],
+      "attendus": [
+        "Les quatre informations demandées : nom, âge, lieu, profession",
+        "Une expérience ou un projet professionnel concret",
+        "Un registre littéraire et poli, sans expressions familières",
+        "Des phrases courtes et correctement enchaînées"
+      ],
+      "piege": "Faire une simple liste d’informations sans lien, ou glisser vers le dialecte.",
+      "sources": [
+        {
+          "fichier": "Se présenter-parler de soi dans un cadre professionnel.pdf",
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "com-s-02",
+      "genre": "redaction",
+      "duree": 30,
+      "titre": "Convoquer l’équipe par e-mail",
+      "sujet": "En tant que responsable de projet, tu dois informer les membres de ton équipe qu’une réunion est prévue le 24 octobre 2024 à 10 h pour discuter de l’avancement et planifier les prochaines étapes.",
+      "demande": "Rédige l’e-mail en arabe : objet, salutation, corps et clôture. Insiste sur l’importance de leur présence et demande une confirmation.",
+      "plan": [
+        {
+          "titre": "Objet et salutation",
+          "points": [
+            "Un objet précis : « دعوة إلى اجتماع »",
+            "Salutation adaptée à l’équipe : « الزملاء الأعزاء »"
+          ]
+        },
+        {
+          "titre": "Corps",
+          "points": [
+            "But du message : « أكتب إليكم لإعلامكم … »",
+            "Date et heure : 24 octobre 2024 à 10 h",
+            "Ordre du jour : avancement et prochaines étapes"
+          ]
+        },
+        {
+          "titre": "Demande et clôture",
+          "points": [
+            "Importance de la présence",
+            "Demande de confirmation : « يرجى تأكيد حضوركم »",
+            "Formule finale et signature : « مع أطيب التحيات »"
+          ]
+        }
+      ],
+      "attendus": [
+        "Un objet clair et court",
+        "La date, l’heure et les deux buts de la réunion",
+        "La demande de confirmation formulée poliment",
+        "Un ton professionnel du début à la fin"
+      ],
+      "piege": "Oublier l’objet ou la demande de confirmation, ou noyer la date dans un long paragraphe.",
+      "sources": [
+        {
+          "fichier": "Rédiger une lettre et un email professionnels.pdf",
+          "pages": [
+            1,
+            2,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "com-s-03",
+      "genre": "redaction",
+      "duree": 30,
+      "titre": "Annoncer un changement de planning",
+      "sujet": "Tu es responsable d’une équipe et le planning du projet en cours change de manière importante.",
+      "demande": "Rédige un mémo en arabe à toute l’équipe, avec l’en-tête, la date d’effet, la raison du changement, les nouveaux délais et une invitation à poser des questions.",
+      "plan": [
+        {
+          "titre": "En-tête",
+          "points": [
+            "« إلى » et « من »",
+            "« التاريخ »",
+            "« الموضوع » : le changement de planning"
+          ]
+        },
+        {
+          "titre": "Ouverture et contexte",
+          "points": [
+            "Annoncer le but du mémo dès la première phrase",
+            "Date d’effet du changement",
+            "Raison expliquée brièvement"
+          ]
+        },
+        {
+          "titre": "Suite et clôture",
+          "points": [
+            "Nouvelles dates ou échéances, de préférence en liste",
+            "Invitation à poser des questions",
+            "Nom et poste de l’expéditeur"
+          ]
+        }
+      ],
+      "attendus": [
+        "Un en-tête complet",
+        "L’idée principale annoncée dès le début",
+        "Des échéances lisibles en un coup d’œil",
+        "Une longueur d’une page au maximum"
+      ],
+      "piege": "Écrire une lettre avec de longues formules au lieu d’un mémo bref et structuré.",
+      "sources": [
+        {
+          "fichier": "Rédaction de mémos et de notes de service.pdf",
+          "pages": [
+            1,
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "com-s-04",
+      "genre": "redaction",
+      "duree": 30,
+      "titre": "Construire un questionnaire",
+      "sujet": "Choisis un sujet, par exemple la satisfaction des étudiants à propos de la bibliothèque, et prépare un questionnaire en arabe.",
+      "demande": "Rédige une courte introduction et six à huit questions, en mêlant questions fermées et ouvertes.",
+      "plan": [
+        {
+          "titre": "Introduction",
+          "points": [
+            "But du questionnaire",
+            "Confidentialité : « جميع الإجابات سرية »",
+            "Remerciement"
+          ]
+        },
+        {
+          "titre": "Questions simples et fermées",
+          "points": [
+            "Commencer par des questions faciles",
+            "Regrouper par thème",
+            "Proposer des choix ou une échelle de 1 à 5"
+          ]
+        },
+        {
+          "titre": "Questions ouvertes et fin",
+          "points": [
+            "Terminer par les suggestions : « ما هي التحسينات التي ترغب في رؤيتها؟ »",
+            "Remercier à nouveau"
+          ]
+        }
+      ],
+      "attendus": [
+        "Les deux types de questions",
+        "Une formulation simple, sans question orientée",
+        "Un ordre logique, du simple au détaillé",
+        "Les principes éthiques : confidentialité, consentement, transparence"
+      ],
+      "piege": "Poser des questions suggestives du type « هل توافق على أن … ممتاز؟ » ou en poser trop.",
+      "sources": [
+        {
+          "fichier": "Élaboration de questionnaires.pdf",
+          "pages": [
+            1,
+            2,
+            3,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "com-s-05",
+      "genre": "redaction",
+      "duree": 30,
+      "titre": "Rédiger une offre d’emploi",
+      "sujet": "Une entreprise de ton choix recrute un ou une assistante de communication.",
+      "demande": "Rédige l’annonce en arabe avec toutes les rubriques utiles au candidat.",
+      "plan": [
+        {
+          "titre": "Présentation",
+          "points": [
+            "Titre de l’annonce et intitulé du poste",
+            "Entreprise, secteur, lieu et date"
+          ]
+        },
+        {
+          "titre": "Poste et profil",
+          "points": [
+            "Description et tâches principales : « المهام الرئيسية »",
+            "Compétences et qualités : « المهارات المطلوبة »",
+            "Expérience, études et langues"
+          ]
+        },
+        {
+          "titre": "Conditions et candidature",
+          "points": [
+            "Type de contrat, horaires, salaire",
+            "Nombre de postes",
+            "Adresse d’envoi du CV et date limite"
+          ]
+        }
+      ],
+      "attendus": [
+        "Des rubriques titrées et faciles à repérer",
+        "Des tâches et des compétences précises",
+        "Le type de contrat et le salaire ou son mode de calcul",
+        "La manière de postuler"
+      ],
+      "piege": "Décrire longuement l’entreprise et oublier comment et jusqu’à quand postuler.",
+      "sources": [
+        {
+          "fichier": "Rédaction des offres demploi.pdf",
+          "pages": [
+            1,
+            2,
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "com-s-06",
+      "genre": "redaction",
+      "duree": 30,
+      "titre": "Écrire une lettre de motivation",
+      "sujet": "Choisis un poste ou un programme, par exemple un stage en communication, et postule en arabe.",
+      "demande": "Rédige la lettre complète : en-tête, salutation, introduction, deux paragraphes et conclusion.",
+      "plan": [
+        {
+          "titre": "En-tête et salutation",
+          "points": [
+            "Coordonnées, destinataire, date",
+            "« السيد … المحترم » ou « السيدة … المحترمة »"
+          ]
+        },
+        {
+          "titre": "Corps",
+          "points": [
+            "Se présenter, nommer le poste et dire comment on l’a connu",
+            "Compétences et expériences avec au moins un exemple concret",
+            "Raisons de choisir cette entreprise et lien avec ses valeurs"
+          ]
+        },
+        {
+          "titre": "Conclusion",
+          "points": [
+            "Remercier",
+            "Demander ou proposer un entretien",
+            "Formule : « وتفضلوا بقبول فائق الاحترام »"
+          ]
+        }
+      ],
+      "attendus": [
+        "Une première phrase qui retient l’attention",
+        "Des preuves concrètes, si possible chiffrées",
+        "Une lettre adaptée au poste choisi",
+        "Une clôture avec remerciement et disponibilité"
+      ],
+      "piege": "Recopier le CV ou écrire une lettre générale valable pour n’importe quel poste.",
+      "sources": [
+        {
+          "fichier": "Rédaction d’une lettre de motivation.pdf",
+          "pages": [
+            1,
+            2,
+            3,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "com-s-07",
+      "genre": "redaction",
+      "duree": 30,
+      "titre": "Réécrire un communiqué de presse",
+      "sujet": "La société ABC annonce « un nouveau produit » dans un texte vague et répétitif qui ne dit ni ce qu’est le produit ni ce qu’il apporte.",
+      "demande": "Réécris le communiqué en arabe. Tu peux inventer le produit, par exemple une lampe solaire, et préciser ses avantages.",
+      "plan": [
+        {
+          "titre": "Titre et introduction",
+          "points": [
+            "Un titre court, précis et attirant",
+            "Qui, quoi, quand, où, pourquoi et comment"
+          ]
+        },
+        {
+          "titre": "Corps",
+          "points": [
+            "Avantages concrets pour les consommateurs",
+            "Un chiffre et une citation d’un responsable",
+            "Du plus important au moins important"
+          ]
+        },
+        {
+          "titre": "Conclusion et contact",
+          "points": [
+            "Date de lancement et appel à l’action",
+            "Nom, téléphone, adresse électronique, site"
+          ]
+        }
+      ],
+      "attendus": [
+        "La pyramide inversée respectée",
+        "Des paragraphes courts et des phrases directes",
+        "Un style objectif, sans publicité excessive",
+        "Des informations de contact complètes"
+      ],
+      "piege": "Garder les promesses vagues du brouillon au lieu de nommer le produit et de donner des faits.",
+      "sources": [
+        {
+          "fichier": "Rédaction de communiqués de presse.pdf",
+          "pages": [
+            1,
+            2,
+            3,
+            10,
+            11
+          ]
+        }
+      ]
+    }
+  ]
+}

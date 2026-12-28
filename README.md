@@ -53,7 +53,7 @@ Un cours avec `"transversal": true` n'a pas de `fichier` : chacune de ses questi
 
 ## Ajouter un sujet à rédiger
 
-La liste `sujets`, facultative, ajoute la page « S'entraîner à l'écrit » à la matière. Chaque sujet a un `genre` (`connaissance` ou `reflexion`), une `duree` en minutes, un `plan`, des points `attendus` et ses `sources`. `litterature.json` sert d'exemple.
+La liste `sujets`, facultative, ajoute la page « S'entraîner à l'écrit » à la matière. Chaque sujet a un `genre` (`connaissance`, `reflexion` ou `redaction`), une `duree` en minutes, un `plan`, des points `attendus` et ses `sources`. `litterature.json` sert d'exemple.
 
 ## Organisation du code
 

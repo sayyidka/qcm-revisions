@@ -35,7 +35,7 @@ export interface Cours {
   nombre_questions: number
 }
 
-export type GenreSujet = 'connaissance' | 'reflexion'
+export type GenreSujet = 'connaissance' | 'reflexion' | 'redaction'
 
 /** Sujet d'examen à rédiger, avec son plan et ses points attendus. */
 export interface Sujet {

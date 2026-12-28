@@ -101,7 +101,9 @@ export default function Quiz(props: Props) {
                 onClick={() => choisir(id)}
               >
                 <b>{i + 1}</b>
-                <span>{question.choix.find((c) => c.id === id)!.texte}</span>
+                <span>
+                  <bdi>{question.choix.find((c) => c.id === id)!.texte}</bdi>
+                </span>
                 {etat && (
                   <em>{!bon ? 'Ta réponse' : multiple && !choisi ? 'Oubliée' : 'Bonne réponse'}</em>
                 )}

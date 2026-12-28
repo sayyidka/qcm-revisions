@@ -5,6 +5,12 @@ import type { Ecrit, GenreSujet, Sujet } from '../lib/types'
 const GENRES: Record<GenreSujet, string> = {
   connaissance: 'Question de connaissance',
   reflexion: 'Question de réflexion',
+  redaction: 'Exercice de rédaction',
+}
+const TITRES: Record<GenreSujet, string> = {
+  connaissance: 'Questions de connaissance',
+  reflexion: 'Questions de réflexion',
+  redaction: 'Exercices de rédaction',
 }
 const VIDE: Ecrit = { texte: '', corrige: false, coches: [] }
 
@@ -51,24 +57,26 @@ export default function Ecrits({ sujets, ecrits, onModifier, onAccueil }: Props)
       <div className="panneau">
         <h1 className="titre-panneau">S’entraîner à l’écrit</h1>
         <p>
-          Rédige ta réponse, puis compare-la au plan et aux points attendus. Les sujets et les durées
-          sont des propositions pour t’exercer, pas des sujets officiels.
+          Rédige ta réponse, puis compare-la au plan et aux points attendus. Les sujets et les
+          durées sont des propositions pour t’exercer, pas des sujets officiels.
         </p>
-        {(Object.keys(GENRES) as GenreSujet[]).map((genre) => (
-          <section className="groupe-sujets" key={genre}>
-            <h2>{genre === 'connaissance' ? 'Questions de connaissance' : 'Questions de réflexion'}</h2>
-            <div className="liste-sujets">
-              {sujets
-                .filter((s) => s.genre === genre)
-                .map((s) => (
-                  <button key={s.id} onClick={() => ouvrir(s.id)}>
-                    <span>{s.titre}</span>
-                    <small>{etat(s)}</small>
-                  </button>
-                ))}
-            </div>
-          </section>
-        ))}
+        {(Object.keys(GENRES) as GenreSujet[])
+          .filter((genre) => sujets.some((s) => s.genre === genre))
+          .map((genre) => (
+            <section className="groupe-sujets" key={genre}>
+              <h2>{TITRES[genre]}</h2>
+              <div className="liste-sujets">
+                {sujets
+                  .filter((s) => s.genre === genre)
+                  .map((s) => (
+                    <button key={s.id} onClick={() => ouvrir(s.id)}>
+                      <span>{s.titre}</span>
+                      <small>{etat(s)}</small>
+                    </button>
+                  ))}
+              </div>
+            </section>
+          ))}
       </div>
     </>
   )
@@ -117,6 +125,7 @@ function Redaction({ sujet, ecrit, onModifier, onRetour }: RedactionProps) {
         <label className="reponse">
           <span>Ta réponse</span>
           <textarea
+            dir="auto"
             rows={12}
             value={texte}
             placeholder="Rédige ici, ou sur papier comme à l’examen."
@@ -132,7 +141,9 @@ function Redaction({ sujet, ecrit, onModifier, onRetour }: RedactionProps) {
             aria-expanded={corrige}
             onClick={() => onModifier({ ...ecrit, corrige: !corrige })}
           >
-            {corrige ? 'Masquer le plan et les points attendus' : 'Voir le plan et les points attendus'}
+            {corrige
+              ? 'Masquer le plan et les points attendus'
+              : 'Voir le plan et les points attendus'}
           </button>
         </div>
         {corrige && (
@@ -160,7 +171,11 @@ function Redaction({ sujet, ecrit, onModifier, onRetour }: RedactionProps) {
               <div className="options colonne">
                 {sujet.attendus.map((attendu, i) => (
                   <label className="option" key={attendu}>
-                    <input type="checkbox" checked={coches.includes(i)} onChange={() => cocher(i)} />
+                    <input
+                      type="checkbox"
+                      checked={coches.includes(i)}
+                      onChange={() => cocher(i)}
+                    />
                     <span>{attendu}</span>
                   </label>
                 ))}

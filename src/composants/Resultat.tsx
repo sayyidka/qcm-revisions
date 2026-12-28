@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import { LIBELLES, TYPES, estJuste, sourcesDe, texteSources } from '../lib/serie'
 import type { Matiere, Question, Serie } from '../lib/types'
 
@@ -15,8 +16,14 @@ export default function Resultat({ matiere, serie, questions, ...actions }: Prop
   const reussie = (q: Question) => estJuste(q, serie.reponses[q.id])
   const ratees = repondues.filter((q) => !reussie(q))
   const inachevee = serie.position < serie.elements.length
+  // Chaque réponse est isolée : deux réponses en arabe restent dans le bon ordre.
   const textes = (q: Question, ids: string[]) =>
-    ids.map((id) => q.choix.find((c) => c.id === id)!.texte).join(' ; ')
+    ids.map((id, i) => (
+      <Fragment key={id}>
+        {i > 0 && ' ; '}
+        <bdi>{q.choix.find((c) => c.id === id)!.texte}</bdi>
+      </Fragment>
+    ))
 
   const lignes = [
     ...matiere.cours.map((c) => ({
