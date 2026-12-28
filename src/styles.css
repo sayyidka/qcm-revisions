@@ -1,3 +1,16 @@
+/* Arabe en Naskh, plus lisible que le Kufi des titres. Ne sert que pour les caractères arabes. */
+@font-face {
+  font-family: 'Texte arabe';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 700;
+  size-adjust: 112%;
+  src: url('../node_modules/@fontsource-variable/noto-naskh-arabic/files/noto-naskh-arabic-arabic-wght-normal.woff2')
+    format('woff2-variations');
+  unicode-range:
+    U+600-6FF, U+750-77F, U+870-8FF, U+FB50-FDFF, U+FE70-FEFC;
+}
+
 :root {
   color-scheme: light;
   --fond: #14513f;
@@ -24,7 +37,7 @@ body {
   background: var(--fond);
   color: var(--ink);
   font:
-    17px/1.5 'Figtree Variable',
+    17px/1.5 'Texte arabe', 'Figtree Variable',
     system-ui,
     sans-serif;
   overflow-x: clip;
@@ -36,7 +49,7 @@ main {
 }
 h1,
 h2 {
-  font-family: 'Reem Kufi', 'Figtree Variable', sans-serif;
+  font-family: 'Texte arabe', 'Reem Kufi', 'Figtree Variable', sans-serif;
   line-height: 1.1;
   margin: 0;
   text-wrap: balance;
