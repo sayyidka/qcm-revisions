@@ -57,8 +57,9 @@ export default function Ecrits({ sujets, ecrits, onModifier, onAccueil }: Props)
       <div className="panneau">
         <h1 className="titre-panneau">S’entraîner à l’écrit</h1>
         <p>
-          Rédige ta réponse, puis compare-la au plan et aux points attendus. Les sujets et les
-          durées sont des propositions pour t’exercer, pas des sujets officiels.
+          Rédige ta réponse, puis compare-la {sujets.some((s) => s.exemple) ? 'à l’exemple' : 'au plan'}{' '}
+          et aux points attendus. Les sujets et les durées sont des propositions pour t’exercer, pas
+          des sujets officiels.
         </p>
         {(Object.keys(GENRES) as GenreSujet[])
           .filter((genre) => sujets.some((s) => s.genre === genre))
@@ -141,28 +142,39 @@ function Redaction({ sujet, ecrit, onModifier, onRetour }: RedactionProps) {
             aria-expanded={corrige}
             onClick={() => onModifier({ ...ecrit, corrige: !corrige })}
           >
-            {corrige
-              ? 'Masquer le plan et les points attendus'
-              : 'Voir le plan et les points attendus'}
+            {corrige ? 'Masquer' : 'Voir'} {sujet.exemple ? 'l’exemple' : 'le plan'} et les points
+            attendus
           </button>
         </div>
         {corrige && (
           <div className="corrige">
             <h3>Ce qui est demandé</h3>
             <p>{sujet.demande}</p>
-            <h3>Plan possible</h3>
-            <ol>
-              {sujet.plan.map((partie) => (
-                <li key={partie.titre}>
-                  <strong>{partie.titre}</strong>
-                  <ul>
-                    {partie.points.map((point) => (
-                      <li key={point}>{point}</li>
-                    ))}
-                  </ul>
-                </li>
-              ))}
-            </ol>
+            {sujet.exemple ? (
+              <>
+                <h3>Exemple de réponse</h3>
+                <p className="note">Volontairement court. D’autres réponses sont possibles.</p>
+                <div className="exemple" lang="ar" dir="rtl">
+                  {sujet.exemple}
+                </div>
+              </>
+            ) : (
+              <>
+                <h3>Plan possible</h3>
+                <ol>
+                  {sujet.plan?.map((partie) => (
+                    <li key={partie.titre}>
+                      <strong>{partie.titre}</strong>
+                      <ul>
+                        {partie.points.map((point) => (
+                          <li key={point}>{point}</li>
+                        ))}
+                      </ul>
+                    </li>
+                  ))}
+                </ol>
+              </>
+            )}
             <fieldset>
               <legend>
                 Points attendus : {coches.length} sur {sujet.attendus.length}

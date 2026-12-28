@@ -49,7 +49,8 @@ describe.each(matieres)('$cle.json', ({ cours, questions, nombre_questions, suje
     expect(new Set(sujets.map((s) => s.id)).size).toBe(sujets.length)
     for (const s of sujets) {
       expect(['connaissance', 'reflexion', 'redaction'], s.id).toContain(s.genre)
-      expect(s.plan.length, s.id).toBeGreaterThan(1)
+      if (s.exemple) expect(s.exemple.trim(), s.id).not.toBe('')
+      else expect(s.plan?.length, s.id).toBeGreaterThan(1)
       expect(s.attendus.length, s.id).toBeGreaterThan(2)
       verifierSources(s.id, s.sources)
     }

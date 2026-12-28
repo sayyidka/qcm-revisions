@@ -429,3 +429,13 @@ figcaption {
 .corrige > .note {
   margin-top: 20px;
 }
+
+/* Exemple de réponse en arabe : retours à la ligne conservés. */
+.corrige .exemple {
+  white-space: pre-line;
+  line-height: 1.9;
+  padding: 0.75rem 1rem;
+  border: 1px solid #c9d6d0;
+  border-radius: 0.5rem;
+  overflow-wrap: anywhere;
+}

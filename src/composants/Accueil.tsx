@@ -130,7 +130,9 @@ export default function Accueil(props: Props) {
           <section className="ecrit-accueil">
             <h2>S’entraîner à l’écrit</h2>
             <p>
-              {matiere.sujets.length} sujets type examen à rédiger, avec un plan et les points attendus.
+              {matiere.sujets.length} sujets type examen à rédiger, avec{' '}
+              {matiere.sujets.some((s) => s.exemple) ? 'un exemple de réponse' : 'un plan'} et les
+              points attendus.
             </p>
             <button onClick={props.onEcrits}>Voir les sujets</button>
           </section>

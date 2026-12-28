@@ -4969,31 +4969,8 @@
       "duree": 30,
       "titre": "Se présenter dans un cadre professionnel",
       "sujet": "Tu rejoins une nouvelle équipe et on te demande de te présenter par écrit, en arabe littéraire.",
-      "demande": "Rédige une présentation d’environ 100 à 150 mots : identité, lieu de résidence, profession ou études, une expérience passée ou le métier que tu vises.",
-      "plan": [
-        {
-          "titre": "Salutation et identité",
-          "points": [
-            "Saluer, puis donner son nom et son âge : « اسمي … وعمري … »",
-            "Dire sa ville ou son pays : « أقيم في … »"
-          ]
-        },
-        {
-          "titre": "Parcours",
-          "points": [
-            "Profession ou études actuelles",
-            "Une expérience professionnelle ou le métier visé : « أود أن أعمل … »",
-            "Compétences et centres d’intérêt"
-          ]
-        },
-        {
-          "titre": "Conclusion",
-          "points": [
-            "Dire sa motivation à collaborer",
-            "Formule de clôture : « سررت بالتعرف عليكم »"
-          ]
-        }
-      ],
+      "demande": "Rédige une présentation d’environ 60 à 100 mots : identité, lieu de résidence, profession ou études, une expérience passée ou le métier que tu vises.",
+      "exemple": "مرحبا، اسمي أحمد، أبلغ من العمر خمسا وعشرين سنة.\nأنا من أصول أردنية، وأعيش حاليا في عمّان.\nحصلت على شهادة جامعية في إدارة الأعمال، وأعمل منذ سنتين في قسم التسويق.\nأحب العمل ضمن فريق، ولدي مهارات جيدة في التواصل.\nأود أن أصبح مديرا لقسم التسويق في المستقبل.\nسررت بالتعرف عليكم.",
       "attendus": [
         "Les quatre informations demandées : nom, âge, lieu, profession",
         "Une expérience ou un projet professionnel concret",
@@ -5020,31 +4997,7 @@
       "titre": "Convoquer l’équipe par e-mail",
       "sujet": "En tant que responsable de projet, tu dois informer les membres de ton équipe qu’une réunion est prévue le 24 octobre 2024 à 10 h pour discuter de l’avancement et planifier les prochaines étapes.",
       "demande": "Rédige l’e-mail en arabe : objet, salutation, corps et clôture. Insiste sur l’importance de leur présence et demande une confirmation.",
-      "plan": [
-        {
-          "titre": "Objet et salutation",
-          "points": [
-            "Un objet précis : « دعوة إلى اجتماع »",
-            "Salutation adaptée à l’équipe : « الزملاء الأعزاء »"
-          ]
-        },
-        {
-          "titre": "Corps",
-          "points": [
-            "But du message : « أكتب إليكم لإعلامكم … »",
-            "Date et heure : 24 octobre 2024 à 10 h",
-            "Ordre du jour : avancement et prochaines étapes"
-          ]
-        },
-        {
-          "titre": "Demande et clôture",
-          "points": [
-            "Importance de la présence",
-            "Demande de confirmation : « يرجى تأكيد حضوركم »",
-            "Formule finale et signature : « مع أطيب التحيات »"
-          ]
-        }
-      ],
+      "exemple": "الموضوع: اجتماع فريق العمل\n\nالزملاء الأعزاء،\nتحية طيبة وبعد،\n\nأود إعلامكم بأنه سيعقد اجتماع لفريق العمل يوم الخميس 24 تشرين الأول 2024، في الساعة العاشرة صباحا، لمناقشة التقدم في المشروع والتخطيط للمراحل القادمة.\nحضوركم مهم جدا، لذا أرجو منكم تأكيد حضوركم بالرد على هذا البريد.\n\nمع خالص التحية والتقدير،\nأحمد محمود\nمسؤول المشروع",
       "attendus": [
         "Un objet clair et court",
         "La date, l’heure et les deux buts de la réunion",
@@ -5070,32 +5023,7 @@
       "titre": "Annoncer un changement de planning",
       "sujet": "Tu es responsable d’une équipe et le planning du projet en cours change de manière importante.",
       "demande": "Rédige un mémo en arabe à toute l’équipe, avec l’en-tête, la date d’effet, la raison du changement, les nouveaux délais et une invitation à poser des questions.",
-      "plan": [
-        {
-          "titre": "En-tête",
-          "points": [
-            "« إلى » et « من »",
-            "« التاريخ »",
-            "« الموضوع » : le changement de planning"
-          ]
-        },
-        {
-          "titre": "Ouverture et contexte",
-          "points": [
-            "Annoncer le but du mémo dès la première phrase",
-            "Date d’effet du changement",
-            "Raison expliquée brièvement"
-          ]
-        },
-        {
-          "titre": "Suite et clôture",
-          "points": [
-            "Nouvelles dates ou échéances, de préférence en liste",
-            "Invitation à poser des questions",
-            "Nom et poste de l’expéditeur"
-          ]
-        }
-      ],
+      "exemple": "إلى: جميع أعضاء فريق المشروع\nمن: أحمد محمود، مسؤول المشروع\nالتاريخ: 15 تشرين الأول 2026\nالموضوع: تعديل الجدول الزمني للمشروع\n\nالزملاء الأعزاء،\nأود إبلاغكم بتعديل الجدول الزمني للمشروع اعتبارا من 20 تشرين الأول، بسبب التأخر في استلام المواد اللازمة.\n\nالمواعيد الجديدة:\n• 25 تشرين الأول: انتهاء المرحلة الأولى\n• 10 تشرين الثاني: تسليم التقارير\n• 30 تشرين الثاني: تسليم المشروع\n\nإذا كانت لديكم أسئلة، يرجى التواصل معي.\n\nمع فائق الاحترام،\nأحمد محمود",
       "attendus": [
         "Un en-tête complet",
         "L’idée principale annoncée dès le début",
@@ -5121,31 +5049,7 @@
       "titre": "Construire un questionnaire",
       "sujet": "Choisis un sujet, par exemple la satisfaction des étudiants à propos de la bibliothèque, et prépare un questionnaire en arabe.",
       "demande": "Rédige une courte introduction et six à huit questions, en mêlant questions fermées et ouvertes.",
-      "plan": [
-        {
-          "titre": "Introduction",
-          "points": [
-            "But du questionnaire",
-            "Confidentialité : « جميع الإجابات سرية »",
-            "Remerciement"
-          ]
-        },
-        {
-          "titre": "Questions simples et fermées",
-          "points": [
-            "Commencer par des questions faciles",
-            "Regrouper par thème",
-            "Proposer des choix ou une échelle de 1 à 5"
-          ]
-        },
-        {
-          "titre": "Questions ouvertes et fin",
-          "points": [
-            "Terminer par les suggestions : « ما هي التحسينات التي ترغب في رؤيتها؟ »",
-            "Remercier à nouveau"
-          ]
-        }
-      ],
+      "exemple": "استبيان رضا الموظفين عن بيئة العمل\n\nيهدف هذا الاستبيان إلى تحسين بيئة العمل. المشاركة طوعية، والإجابات سرية.\n\n1. منذ متى تعمل في الشركة؟\n( ) أقل من سنة  ( ) من سنة إلى ثلاث سنوات  ( ) أكثر من ثلاث سنوات\n2. كيف تقيّم بيئة العمل؟\n( ) ممتازة  ( ) جيدة  ( ) متوسطة  ( ) سيئة\n3. هل أنت راض عن ساعات العمل؟\n( ) راض جدا  ( ) راض  ( ) محايد  ( ) غير راض\n4. هل تتوفر لك فرص للتدريب؟\n( ) نعم  ( ) إلى حد ما  ( ) لا\n5. ما الصعوبات التي تواجهها في العمل؟\n6. ما التحسينات التي تقترحها؟\n\nنشكرك على مشاركتك.",
       "attendus": [
         "Les deux types de questions",
         "Une formulation simple, sans question orientée",
@@ -5172,31 +5076,7 @@
       "titre": "Rédiger une offre d’emploi",
       "sujet": "Une entreprise de ton choix recrute un ou une assistante de communication.",
       "demande": "Rédige l’annonce en arabe avec toutes les rubriques utiles au candidat.",
-      "plan": [
-        {
-          "titre": "Présentation",
-          "points": [
-            "Titre de l’annonce et intitulé du poste",
-            "Entreprise, secteur, lieu et date"
-          ]
-        },
-        {
-          "titre": "Poste et profil",
-          "points": [
-            "Description et tâches principales : « المهام الرئيسية »",
-            "Compétences et qualités : « المهارات المطلوبة »",
-            "Expérience, études et langues"
-          ]
-        },
-        {
-          "titre": "Conditions et candidature",
-          "points": [
-            "Type de contrat, horaires, salaire",
-            "Nombre de postes",
-            "Adresse d’envoi du CV et date limite"
-          ]
-        }
-      ],
+      "exemple": "إعلان وظيفة: مساعد تواصل\n\nالشركة: شركة النور للإعلام\nالمكان: عمّان، الأردن\n\nالمهام الرئيسية:\n• كتابة الرسائل والبيانات الصحفية\n• متابعة وسائل التواصل الاجتماعي\n\nالمهارات المطلوبة:\n• شهادة جامعية في التواصل أو الإعلام\n• خبرة لا تقل عن سنة\n• إتقان العربية والعمل ضمن فريق\n\nنوع العقد: عقد دائم بدوام كامل\nالراتب الشهري: حسب الخبرة\nعدد الشواغر: 1\nترسل السيرة الذاتية إلى hr@entreprise.com قبل 30 من الشهر الحالي.",
       "attendus": [
         "Des rubriques titrées et faciles à repérer",
         "Des tâches et des compétences précises",
@@ -5223,31 +5103,7 @@
       "titre": "Écrire une lettre de motivation",
       "sujet": "Choisis un poste ou un programme, par exemple un stage en communication, et postule en arabe.",
       "demande": "Rédige la lettre complète : en-tête, salutation, introduction, deux paragraphes et conclusion.",
-      "plan": [
-        {
-          "titre": "En-tête et salutation",
-          "points": [
-            "Coordonnées, destinataire, date",
-            "« السيد … المحترم » ou « السيدة … المحترمة »"
-          ]
-        },
-        {
-          "titre": "Corps",
-          "points": [
-            "Se présenter, nommer le poste et dire comment on l’a connu",
-            "Compétences et expériences avec au moins un exemple concret",
-            "Raisons de choisir cette entreprise et lien avec ses valeurs"
-          ]
-        },
-        {
-          "titre": "Conclusion",
-          "points": [
-            "Remercier",
-            "Demander ou proposer un entretien",
-            "Formule : « وتفضلوا بقبول فائق الاحترام »"
-          ]
-        }
-      ],
+      "exemple": "الموضوع: طلب الترشح لوظيفة مساعد في قسم التواصل\n\nالسيد مدير الموارد البشرية المحترم،\nتحية طيبة وبعد،\n\nأتقدم إليكم بطلب الترشح لوظيفة مساعد في قسم التواصل، التي اطلعت على إعلانها في موقعكم.\n\nحصلت على شهادة جامعية في التواصل، واكتسبت مهارات في إدارة المحتوى وتنظيم الفعاليات، وأتمتع بقدرة على العمل ضمن فريق.\n\nأرغب في الانضمام إلى شركتكم لأن التزامكم بالابتكار أثار اهتمامي.\n\nأشكركم على وقتكم، وأتطلع إلى مقابلتكم.\n\nوتفضلوا بقبول فائق الاحترام والتقدير.\nالاسم والتوقيع",
       "attendus": [
         "Une première phrase qui retient l’attention",
         "Des preuves concrètes, si possible chiffrées",
@@ -5274,30 +5130,7 @@
       "titre": "Réécrire un communiqué de presse",
       "sujet": "La société ABC annonce « un nouveau produit » dans un texte vague et répétitif qui ne dit ni ce qu’est le produit ni ce qu’il apporte.",
       "demande": "Réécris le communiqué en arabe. Tu peux inventer le produit, par exemple une lampe solaire, et préciser ses avantages.",
-      "plan": [
-        {
-          "titre": "Titre et introduction",
-          "points": [
-            "Un titre court, précis et attirant",
-            "Qui, quoi, quand, où, pourquoi et comment"
-          ]
-        },
-        {
-          "titre": "Corps",
-          "points": [
-            "Avantages concrets pour les consommateurs",
-            "Un chiffre et une citation d’un responsable",
-            "Du plus important au moins important"
-          ]
-        },
-        {
-          "titre": "Conclusion et contact",
-          "points": [
-            "Date de lancement et appel à l’action",
-            "Nom, téléphone, adresse électronique, site"
-          ]
-        }
-      ],
+      "exemple": "شركة ABC تطلق مصباحا شمسيا لتسهيل الحياة اليومية\n\nأعلنت شركة ABC اليوم عن إطلاق مصباح شمسي جديد يساعد المستهلكين على توفير الكهرباء، وسيكون متاحا في الأسواق ابتداء من مطلع الشهر المقبل.\n\nيشحن المصباح بضوء الشمس ويعمل ثماني ساعات، وهو سهل الاستعمال.\nوقال أحمد، المسؤول في الشركة: «نريد تقديم حلول عملية تناسب الجميع».\n\nللمزيد من المعلومات يمكن زيارة موقع الشركة.\n\nللتواصل:\nأحمد\ninfo@abc.com\n‎+123456789‎",
       "attendus": [
         "La pyramide inversée respectée",
         "Des paragraphes courts et des phrases directes",

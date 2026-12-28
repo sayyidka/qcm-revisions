@@ -47,7 +47,9 @@ export interface Sujet {
   sujet: string
   documents?: { reference: string; texte: string }[]
   demande: string
-  plan: { titre: string; points: string[] }[]
+  /** Exemple de réponse rédigée en arabe. Affiché à la place du plan. */
+  exemple?: string
+  plan?: { titre: string; points: string[] }[]
   attendus: string[]
   piege: string
   sources: Source[]
