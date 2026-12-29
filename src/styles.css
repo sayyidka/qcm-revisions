@@ -114,6 +114,39 @@ legend {
   border-color: var(--choisi-bord);
   background: var(--choisi);
 }
+/* Une couleur par matière, reprise de la frise ou des zelliges. Le cycle recommence à la sixième. */
+.matieres {
+  gap: 12px;
+}
+.matieres .option {
+  --teinte: #f2b632;
+  background: var(--teinte);
+  border-color: var(--teinte);
+  font-weight: 600;
+}
+.matieres .option:nth-child(5n + 2) {
+  --teinte: #ee7a5a;
+}
+.matieres .option:nth-child(5n + 3) {
+  --teinte: #8fd0b4;
+}
+.matieres .option:nth-child(5n + 4) {
+  --teinte: #8db8e6;
+}
+.matieres .option:nth-child(5n + 5) {
+  --teinte: #cfa3c4;
+}
+.matieres .option:has(:checked) {
+  box-shadow:
+    0 0 0 2px var(--paper),
+    0 0 0 5px var(--deep);
+}
+.matieres input {
+  accent-color: var(--deep);
+}
+.matieres :focus-visible {
+  outline-color: var(--ink);
+}
 .option span:nth-child(2) {
   flex: 1;
 }

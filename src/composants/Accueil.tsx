@@ -40,7 +40,7 @@ export default function Accueil(props: Props) {
         {matieres.length > 1 && (
           <fieldset>
             <legend>Matière</legend>
-            <div className="options">
+            <div className="options matieres">
               {matieres.map((m) => (
                 <label className="option" key={m.cle}>
                   <input
