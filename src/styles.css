@@ -141,11 +141,19 @@ legend {
     0 0 0 2px var(--paper),
     0 0 0 5px var(--deep);
 }
-.matieres input {
-  accent-color: var(--deep);
+/* Pas de rond : le bouton radio reste là, invisible, pour le clavier et les lecteurs d'écran. */
+.matieres .option {
+  position: relative;
+  justify-content: center;
 }
-.matieres :focus-visible {
-  outline-color: var(--ink);
+.matieres input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.matieres .option:has(:focus-visible) {
+  outline: 3px solid #e39a00;
+  outline-offset: 7px;
 }
 .option span:nth-child(2) {
   flex: 1;
