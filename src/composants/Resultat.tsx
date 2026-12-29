@@ -74,6 +74,11 @@ export default function Resultat({ matiere, serie, questions, ...actions }: Prop
         {ratees.map((q) => (
           <details key={q.id}>
             <summary>{q.question}</summary>
+            {q.passage && (
+              <p className="passage" lang="ar" dir="rtl">
+                {q.passage}
+              </p>
+            )}
             <p>Ta réponse : {textes(q, serie.reponses[q.id])}</p>
             <p>
               <strong>Bonne réponse : {textes(q, q.bonnes_reponses)}</strong>

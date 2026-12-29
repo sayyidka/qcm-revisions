@@ -82,10 +82,15 @@ export default function Quiz(props: Props) {
         <h2 id="question" ref={titre} tabIndex={-1}>
           {question.question}
         </h2>
+        {question.passage && (
+          <p id="passage" className="passage" lang="ar" dir="rtl">
+            {question.passage}
+          </p>
+        )}
         <div
           className={`choix ${multiple ? 'multiple' : ''}`}
           role={multiple ? 'group' : 'radiogroup'}
-          aria-labelledby="question"
+          aria-labelledby={question.passage ? 'question passage' : 'question'}
         >
           {props.ordre.map((id, i) => {
             const choisi = choisis.includes(id)

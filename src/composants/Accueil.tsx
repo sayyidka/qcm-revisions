@@ -22,6 +22,7 @@ export default function Accueil(props: Props) {
   const { matiere, matieres, progression, modifier } = props
   const { reglages, serie, derniers, signalees } = progression
   const possibles = filtrer(matiere, reglages)
+  const types = TYPES.filter((t) => matiere.questions.some((q) => q.type === t))
   const nombre = reglages.nombre ? Math.min(reglages.nombre, possibles.length) : possibles.length
   const ratees = matiere.questions.filter((q) => derniers[q.id] === false)
   const enCours =
@@ -74,23 +75,25 @@ export default function Accueil(props: Props) {
             ))}
           </div>
         </fieldset>
-        <fieldset>
-          <legend>Types de questions</legend>
-          <div className="options">
-            {TYPES.map((t) => (
-              <label className="option" key={t}>
-                <input
-                  type="checkbox"
-                  checked={reglages.types.includes(t)}
-                  onChange={() =>
-                    modifier({ reglages: { ...reglages, types: basculer(reglages.types, t) } })
-                  }
-                />
-                <span>{LIBELLES[t]}</span>
-              </label>
-            ))}
-          </div>
-        </fieldset>
+        {types.length > 1 && (
+          <fieldset>
+            <legend>Types de questions</legend>
+            <div className="options">
+              {types.map((t) => (
+                <label className="option" key={t}>
+                  <input
+                    type="checkbox"
+                    checked={reglages.types.includes(t)}
+                    onChange={() =>
+                      modifier({ reglages: { ...reglages, types: basculer(reglages.types, t) } })
+                    }
+                  />
+                  <span>{LIBELLES[t]}</span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        )}
         <fieldset>
           <legend>Nombre de questions</legend>
           <div className="options">

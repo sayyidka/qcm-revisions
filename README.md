@@ -49,6 +49,8 @@ Le nom du fichier sert à enregistrer la progression. Garde aussi les `id` des q
 
 `type` vaut `unique`, `multiple` ou `vrai_faux`.
 
+Un champ facultatif `passage` affiche sous la question un texte en arabe à compléter, de droite à gauche. `arabe-affaires.json` sert d'exemple.
+
 Un cours avec `"transversal": true` n'a pas de `fichier` : chacune de ses questions remplace `pages` par `sources`, une liste de `{ "fichier": "….pdf", "pages": [3, 4] }`.
 
 ## Ajouter un sujet à rédiger
