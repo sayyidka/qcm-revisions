@@ -114,6 +114,47 @@ legend {
   border-color: var(--choisi-bord);
   background: var(--choisi);
 }
+/* Une couleur par matière, reprise de la frise ou des zelliges. Le cycle recommence à la sixième. */
+.matieres {
+  gap: 12px;
+}
+.matieres .option {
+  --teinte: #f2b632;
+  background: var(--teinte);
+  border-color: var(--teinte);
+  font-weight: 600;
+}
+.matieres .option:nth-child(5n + 2) {
+  --teinte: #ee7a5a;
+}
+.matieres .option:nth-child(5n + 3) {
+  --teinte: #8fd0b4;
+}
+.matieres .option:nth-child(5n + 4) {
+  --teinte: #8db8e6;
+}
+.matieres .option:nth-child(5n + 5) {
+  --teinte: #cfa3c4;
+}
+.matieres .option:has(:checked) {
+  box-shadow:
+    0 0 0 2px var(--paper),
+    0 0 0 5px var(--deep);
+}
+/* Pas de rond : le bouton radio reste là, invisible, pour le clavier et les lecteurs d'écran. */
+.matieres .option {
+  position: relative;
+  justify-content: center;
+}
+.matieres input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.matieres .option:has(:focus-visible) {
+  outline: 3px solid #e39a00;
+  outline-offset: 7px;
+}
 .option span:nth-child(2) {
   flex: 1;
 }
