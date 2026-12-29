@@ -17,6 +17,8 @@ export interface Question {
   theme: string
   type: TypeQuestion
   question: string
+  /** Passage en arabe à compléter, affiché sous la question de droite à gauche. */
+  passage?: string
   choix: Choix[]
   bonnes_reponses: string[]
   explication: string
