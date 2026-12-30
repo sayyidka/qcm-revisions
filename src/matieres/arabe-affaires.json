@@ -7,7 +7,7 @@
     "multiple": "Plusieurs bonnes réponses",
     "vrai_faux": "Vrai ou faux"
   },
-  "nombre_questions": 277,
+  "nombre_questions": 373,
   "cours": [
     {
       "id": 1,
@@ -68,6 +68,15 @@
         "Passages à compléter"
       ],
       "nombre_questions": 34
+    },
+    {
+      "id": 7,
+      "titre": "Vocabulaire complémentaire des six cours",
+      "transversal": true,
+      "themes": [
+        "Vocabulaire"
+      ],
+      "nombre_questions": 96
     }
   ],
   "questions": [
@@ -9035,6 +9044,3558 @@
       "explication": "« فسخ العقد » est la résiliation. Le défaut de paiement des charges en est une cause.",
       "pages": [
         17
+      ]
+    },
+    {
+      "id": "aff-c7-001",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Un courrier électronique » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "الرسالة الإلكترونية"
+        },
+        {
+          "id": "b",
+          "texte": "الرسالة التحفيزية"
+        },
+        {
+          "id": "c",
+          "texte": "الصفحة الإلكترونية"
+        },
+        {
+          "id": "d",
+          "texte": "المذكرة الإدارية"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« رسالة » est le message ou la lettre. Le pluriel est « الرسائل الإلكترونية ».",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-002",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « التاريخ » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "L’heure"
+        },
+        {
+          "id": "b",
+          "texte": "La date"
+        },
+        {
+          "id": "c",
+          "texte": "Le lieu"
+        },
+        {
+          "id": "d",
+          "texte": "La durée"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« التاريخ » désigne la date, et aussi l’histoire. L’heure se dit « الساعة ».",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-003",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « النص » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le texte"
+        },
+        {
+          "id": "b",
+          "texte": "La pièce jointe"
+        },
+        {
+          "id": "c",
+          "texte": "La signature"
+        },
+        {
+          "id": "d",
+          "texte": "Le titre"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« النص » est le corps du texte, entre la formule d’appel et la formule de fin.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-004",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « اجتماع 14 سبتمبر » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La convocation du 14 septembre"
+        },
+        {
+          "id": "b",
+          "texte": "Le bilan du 14 septembre"
+        },
+        {
+          "id": "c",
+          "texte": "La réunion du 14 septembre"
+        },
+        {
+          "id": "d",
+          "texte": "La démission du 14 septembre"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« اجتماع » est la réunion. La date se place après, sans préposition.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-005",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Le recrutement de Madame … » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "استدعاء السيدة ..."
+        },
+        {
+          "id": "b",
+          "texte": "تقييم السيدة ..."
+        },
+        {
+          "id": "c",
+          "texte": "توظيف السيدة ..."
+        },
+        {
+          "id": "d",
+          "texte": "استقالة السيدة ..."
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« توظيف » est le recrutement, de la racine de « وظيفة », l’emploi. « استدعاء » est la convocation.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-006",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « تأخر هذا الصباح » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le travail de ce matin"
+        },
+        {
+          "id": "b",
+          "texte": "L’absence de ce matin"
+        },
+        {
+          "id": "c",
+          "texte": "La réunion de ce matin"
+        },
+        {
+          "id": "d",
+          "texte": "Le retard de ce matin"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« تأخر » est le retard et « هذا الصباح » signifie ce matin. L’absence se dit « تغيب ».",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-007",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Le recrutement d’un nouveau ou d’une nouvelle responsable » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "تعيين منصب جديد"
+        },
+        {
+          "id": "b",
+          "texte": "توظيف مسؤول (ة) جديد (ة)"
+        },
+        {
+          "id": "c",
+          "texte": "تقييم مسؤول (ة) قديم (ة)"
+        },
+        {
+          "id": "d",
+          "texte": "استقالة مسؤول (ة) جديد (ة)"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« مسؤول » est le responsable et « جديد » signifie nouveau. Le féminin s’ajoute avec le tā’ marbūṭa.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-008",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « منصب جديد » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Un nouvel emploi du temps"
+        },
+        {
+          "id": "b",
+          "texte": "Un nouveau contrat"
+        },
+        {
+          "id": "c",
+          "texte": "Un nouveau dossier"
+        },
+        {
+          "id": "d",
+          "texte": "Un nouveau poste"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« منصب » est le poste ou la fonction. L’emploi du temps se dit « جدول زمني ».",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-009",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « مهندس برمجيات » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Un ingénieur géomètre"
+        },
+        {
+          "id": "b",
+          "texte": "Un technicien en électricité"
+        },
+        {
+          "id": "c",
+          "texte": "Un directeur marketing"
+        },
+        {
+          "id": "d",
+          "texte": "Un ingénieur logiciel"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« برمجيات » désigne les logiciels. L’ingénieur géomètre est « مهندس المساحة ».",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-010",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Une demande d’assistance » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "طلب نقل"
+        },
+        {
+          "id": "b",
+          "texte": "طلب مساعدة"
+        },
+        {
+          "id": "c",
+          "texte": "طلب تقرير"
+        },
+        {
+          "id": "d",
+          "texte": "طلب معلومات"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« مساعدة » est l’aide, l’assistance. « معلومات » sont les informations.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-011",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « طلب معلومات » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Une demande d’informations"
+        },
+        {
+          "id": "b",
+          "texte": "Une demande de mutation"
+        },
+        {
+          "id": "c",
+          "texte": "Une demande d’assistance"
+        },
+        {
+          "id": "d",
+          "texte": "Une demande d’emploi"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« معلومات » est le pluriel de « معلومة », information.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-012",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « L’évaluation de l’entreprise » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "زبائن الشركة"
+        },
+        {
+          "id": "b",
+          "texte": "تقييم الشركة"
+        },
+        {
+          "id": "c",
+          "texte": "ميزانية الشركة"
+        },
+        {
+          "id": "d",
+          "texte": "اجتماع الشركة"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« تقييم » est l’évaluation, de « قيمة », la valeur. « زبائن » sont les clients.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-013",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « السلام عليكم ورحمة الله وبركاته » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Avec mes meilleurs vœux de réussite"
+        },
+        {
+          "id": "b",
+          "texte": "Que la paix, la miséricorde et les bénédictions de Dieu soient sur vous"
+        },
+        {
+          "id": "c",
+          "texte": "Je vous prie d’agréer mes salutations distinguées"
+        },
+        {
+          "id": "d",
+          "texte": "Dans l’attente de votre réponse"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "C’est la formule de salut la plus complète, très courante en début de mail.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-014",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Bonjour (le matin) » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "مع أطيب التمنيات"
+        },
+        {
+          "id": "b",
+          "texte": "تحياتي الحارة"
+        },
+        {
+          "id": "c",
+          "texte": "مساء الخير"
+        },
+        {
+          "id": "d",
+          "texte": "صباح الخير"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« صباح » est le matin et « الخير » le bien. Le soir, on dit « مساء الخير ».",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-015",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « تحية عطرة » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Une salutation brève"
+        },
+        {
+          "id": "b",
+          "texte": "Une salutation parfumée (formule d’appel)"
+        },
+        {
+          "id": "c",
+          "texte": "Une salutation officielle au ministre"
+        },
+        {
+          "id": "d",
+          "texte": "Une formule de remerciement"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« عطرة » signifie parfumée. La formule ouvre un mail, comme « تحية طيبة ».",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-016",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Monsieur le Directeur général » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "إلى من يهمه الأمر"
+        },
+        {
+          "id": "b",
+          "texte": "إلى السيد المدير العام"
+        },
+        {
+          "id": "c",
+          "texte": "إلى السيد مدير قسم الاتصال"
+        },
+        {
+          "id": "d",
+          "texte": "إلى سيادة الوزير"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« المدير العام » est le directeur général. « قسم الاتصال » désigne le service communication.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-017",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Cher Monsieur, chère Madame » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "سيادة الوزير / سيادة الوزيرة"
+        },
+        {
+          "id": "b",
+          "texte": "مع أطيب التمنيات"
+        },
+        {
+          "id": "c",
+          "texte": "عزيزي السيد / عزيزتي السيدة"
+        },
+        {
+          "id": "d",
+          "texte": "تحية طيبة وبعد"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« عزيز » signifie cher. Le suffixe « ـي » veut dire mon : mon cher.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-018",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « السيد مدير قسم الاتصال » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Monsieur le Directeur du marketing"
+        },
+        {
+          "id": "b",
+          "texte": "Monsieur le Directeur général"
+        },
+        {
+          "id": "c",
+          "texte": "Monsieur le Directeur des ressources humaines"
+        },
+        {
+          "id": "d",
+          "texte": "Monsieur le Directeur du département de communication"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« قسم الاتصال » est le département de communication. On nomme le poste quand on ne connaît pas la personne.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-019",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Bonjour cher Nassim (à un collègue) » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "شكرا مجددا نسيم"
+        },
+        {
+          "id": "b",
+          "texte": "مرحبا عزيزي نسيم"
+        },
+        {
+          "id": "c",
+          "texte": "سيادة السيد نسيم"
+        },
+        {
+          "id": "d",
+          "texte": "إلى السيد المدير نسيم"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« مرحبا » est une salutation familière, pour un collègue que l’on connaît.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-020",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « تفضلوا بقبول وافر الاحترام » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Je vous prie de prendre connaissance du fichier"
+        },
+        {
+          "id": "b",
+          "texte": "Je vous prie de m’accuser réception"
+        },
+        {
+          "id": "c",
+          "texte": "Je vous prie de bien vouloir être présent"
+        },
+        {
+          "id": "d",
+          "texte": "Je vous prie d’agréer l’expression de mes meilleurs sentiments"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« بقبول » est le fait d’accepter et « وافر الاحترام » un abondant respect. C’est une formule de fin.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-021",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « تقبلوا أطيب التحيات » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Je vous remercie de votre confiance"
+        },
+        {
+          "id": "b",
+          "texte": "Veuillez répondre rapidement"
+        },
+        {
+          "id": "c",
+          "texte": "Recevez mes meilleures salutations"
+        },
+        {
+          "id": "d",
+          "texte": "Recevez mes sincères excuses"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« أطيب التحيات » signifie les meilleures salutations.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-022",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Mes salutations » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "تحياتي"
+        },
+        {
+          "id": "b",
+          "texte": "أمنياتي"
+        },
+        {
+          "id": "c",
+          "texte": "تمنياتي"
+        },
+        {
+          "id": "d",
+          "texte": "شكري"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« تحياتي » est le pluriel de « تحية » avec « ـي », mes. « تمنياتي » sont mes vœux.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-023",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « تحياتي الحارة » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Mes vœux de guérison"
+        },
+        {
+          "id": "b",
+          "texte": "Mes remerciements renouvelés"
+        },
+        {
+          "id": "c",
+          "texte": "Mes chaleureuses salutations"
+        },
+        {
+          "id": "d",
+          "texte": "Mes excuses sincères"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« الحارة » signifie chaudes, donc chaleureuses.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-024",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Joindre (un fichier) » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "أبعث"
+        },
+        {
+          "id": "b",
+          "texte": "أرفق"
+        },
+        {
+          "id": "c",
+          "texte": "أرسل"
+        },
+        {
+          "id": "d",
+          "texte": "أكتب"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« أرفق » (forme IV) signifie joindre. « أرسل » et « أبعث » veulent dire envoyer.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-025",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Prière de prendre connaissance du fichier joint » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "لا تتردد في الاتصال بي"
+        },
+        {
+          "id": "b",
+          "texte": "الرجاء الاطلاع على الملف المرفق"
+        },
+        {
+          "id": "c",
+          "texte": "إليك المستند الذي طلبته"
+        },
+        {
+          "id": "d",
+          "texte": "قمت بإرفاق الملف"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« الاطلاع على » signifie prendre connaissance de.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-026",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « يحتوي الملف المرفق » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La pièce jointe est manquante"
+        },
+        {
+          "id": "b",
+          "texte": "J’ai joint le fichier"
+        },
+        {
+          "id": "c",
+          "texte": "La pièce jointe contient"
+        },
+        {
+          "id": "d",
+          "texte": "Veuillez signer le fichier"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« يحتوي » signifie contient. On précise ensuite ce qu’elle contient avec « على ».",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-027",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « إليك المستند الذي طلبته » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Voici la facture que tu dois payer"
+        },
+        {
+          "id": "b",
+          "texte": "Voici le document que tu as demandé"
+        },
+        {
+          "id": "c",
+          "texte": "Voici le document que j’ai perdu"
+        },
+        {
+          "id": "d",
+          "texte": "Envoie-moi le document que tu as signé"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« إليك » signifie voici, à toi. « طلبته » : tu l’as demandé.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-028",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Nous souhaiterions vous informer » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "نأسف لإبلاغكم بالرفض"
+        },
+        {
+          "id": "b",
+          "texte": "نود شكركم"
+        },
+        {
+          "id": "c",
+          "texte": "نرجو حضوركم"
+        },
+        {
+          "id": "d",
+          "texte": "نرجو إبلاغكم"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« نرجو » signifie nous souhaitons et « إبلاغ » le fait d’informer.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-029",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « مع احترام كبير أردت أن » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Malgré tout mon respect, je refuse de"
+        },
+        {
+          "id": "b",
+          "texte": "Avec mes remerciements, j’ai terminé"
+        },
+        {
+          "id": "c",
+          "texte": "Avec grand respect, je voudrais… (je me permets de vous solliciter)"
+        },
+        {
+          "id": "d",
+          "texte": "Je vous demande pardon d’avoir"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« أردت أن » signifie j’ai voulu. La formule introduit poliment une demande.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-030",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Je vous envoie ce courrier électronique afin de » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "أكتب لك بخصوص"
+        },
+        {
+          "id": "b",
+          "texte": "أبعث لك هذه الرسالة الإلكترونية لكي"
+        },
+        {
+          "id": "c",
+          "texte": "قمت بإرفاق"
+        },
+        {
+          "id": "d",
+          "texte": "نود إفادتكم بأن"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« أبعث » signifie j’envoie et « لكي » afin que.",
+      "sources": [
+        {
+          "fichier": "écrire des mails.pdf",
+          "pages": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-031",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « متزوج (ة) » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Marié(e)"
+        },
+        {
+          "id": "b",
+          "texte": "Divorcé(e)"
+        },
+        {
+          "id": "c",
+          "texte": "Veuf ou veuve"
+        },
+        {
+          "id": "d",
+          "texte": "Célibataire"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« متزوج » vient de « زواج », le mariage. Célibataire se dit « أعزب / عزباء ».",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-032",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Divorcé(e) » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "منفصل (ة)"
+        },
+        {
+          "id": "b",
+          "texte": "أرمل (ة)"
+        },
+        {
+          "id": "c",
+          "texte": "متزوج (ة)"
+        },
+        {
+          "id": "d",
+          "texte": "مطلق (ة)"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« مطلق » vient de « طلاق », le divorce. « منفصل » signifie séparé.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-033",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « منفصل (ة) » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Célibataire"
+        },
+        {
+          "id": "b",
+          "texte": "Veuf ou veuve"
+        },
+        {
+          "id": "c",
+          "texte": "Séparé(e)"
+        },
+        {
+          "id": "d",
+          "texte": "Marié(e)"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« منفصل » vient de « انفصال », la séparation.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-034",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Le baccalauréat » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "الليسانس"
+        },
+        {
+          "id": "b",
+          "texte": "الدكتوراه"
+        },
+        {
+          "id": "c",
+          "texte": "البكالوريا"
+        },
+        {
+          "id": "d",
+          "texte": "الماجستير"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« البكالوريا » est le baccalauréat. « الليسانس » est la licence.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-035",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « علوم الطبيعة والحياة » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Les sciences économiques"
+        },
+        {
+          "id": "b",
+          "texte": "Les sciences de la nature et de la vie"
+        },
+        {
+          "id": "c",
+          "texte": "Les sciences de l’ingénieur"
+        },
+        {
+          "id": "d",
+          "texte": "Les sciences humaines"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« الطبيعة » est la nature et « الحياة » la vie. C’est une filière du baccalauréat.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-036",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Mathématiques » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "رياضة"
+        },
+        {
+          "id": "b",
+          "texte": "فلسفة"
+        },
+        {
+          "id": "c",
+          "texte": "اقتصاد"
+        },
+        {
+          "id": "d",
+          "texte": "رياضيات"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« رياضيات » désigne les mathématiques. « رياضة » est le sport.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-037",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « أدب وفلسفة » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Gestion et économie"
+        },
+        {
+          "id": "b",
+          "texte": "Lettres et philosophie"
+        },
+        {
+          "id": "c",
+          "texte": "Langues étrangères"
+        },
+        {
+          "id": "d",
+          "texte": "Sciences et mathématiques"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« أدب » est la littérature, les lettres, et « فلسفة » la philosophie.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-038",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Gestion et économie » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "تسيير واقتصاد"
+        },
+        {
+          "id": "b",
+          "texte": "أدب وفلسفة"
+        },
+        {
+          "id": "c",
+          "texte": "إدارة الوقت"
+        },
+        {
+          "id": "d",
+          "texte": "علوم الطبيعة والحياة"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« تسيير » est la gestion et « اقتصاد » l’économie.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-039",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « لغات أجنبية » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Langue maternelle"
+        },
+        {
+          "id": "b",
+          "texte": "Langues anciennes"
+        },
+        {
+          "id": "c",
+          "texte": "Lettres arabes"
+        },
+        {
+          "id": "d",
+          "texte": "Langues étrangères"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« لغات » est le pluriel de « لغة », langue, et « أجنبية » signifie étrangères.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-040",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « تقدير » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La note la plus basse"
+        },
+        {
+          "id": "b",
+          "texte": "La mention"
+        },
+        {
+          "id": "c",
+          "texte": "La filière"
+        },
+        {
+          "id": "d",
+          "texte": "La moyenne"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« تقدير » est la mention du diplôme. La moyenne se dit « معدل ».",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-041",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Un(e) ingénieur(e) » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "أستاذ (ة)"
+        },
+        {
+          "id": "b",
+          "texte": "مدير (ة)"
+        },
+        {
+          "id": "c",
+          "texte": "طبيب (ة)"
+        },
+        {
+          "id": "d",
+          "texte": "مهندس (ة)"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« مهندس » vient de « هندسة », l’ingénierie.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-042",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « L’intitulé de poste » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "مسمى وظيفي"
+        },
+        {
+          "id": "b",
+          "texte": "دوام رسمي"
+        },
+        {
+          "id": "c",
+          "texte": "عقد عمل"
+        },
+        {
+          "id": "d",
+          "texte": "منصب شاغر"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« مسمى » est la dénomination et « وظيفي » ce qui concerne la fonction.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-043",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « دورات تدريبية » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Des stages de formation"
+        },
+        {
+          "id": "b",
+          "texte": "Des réunions périodiques"
+        },
+        {
+          "id": "c",
+          "texte": "Des examens officiels"
+        },
+        {
+          "id": "d",
+          "texte": "Des contrats de travail"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« دورات » sont des sessions et « تدريبية » de formation.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-044",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Un(e) responsable » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "مقرر (ة)"
+        },
+        {
+          "id": "b",
+          "texte": "مسؤول (ة)"
+        },
+        {
+          "id": "c",
+          "texte": "مستشار (ة)"
+        },
+        {
+          "id": "d",
+          "texte": "مندوب (ة)"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« مسؤول » vient de « سؤال » : celui à qui on demande des comptes.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-045",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « أستاذ (ة) » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Un(e) surveillant(e)"
+        },
+        {
+          "id": "b",
+          "texte": "Un(e) enseignant(e)"
+        },
+        {
+          "id": "c",
+          "texte": "Un(e) journaliste"
+        },
+        {
+          "id": "d",
+          "texte": "Un(e) élève"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« أستاذ » est l’enseignant ou le professeur.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-046",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Un médecin » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "مترجم (ة)"
+        },
+        {
+          "id": "b",
+          "texte": "طبيب (ة)"
+        },
+        {
+          "id": "c",
+          "texte": "محاسب (ة)"
+        },
+        {
+          "id": "d",
+          "texte": "مهندس (ة)"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« طبيب » est le médecin, de « طب », la médecine.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-047",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « الأمازيغية » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le turc"
+        },
+        {
+          "id": "b",
+          "texte": "L’amazighe (le berbère)"
+        },
+        {
+          "id": "c",
+          "texte": "Le persan"
+        },
+        {
+          "id": "d",
+          "texte": "L’araméen"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« الأمازيغية » est la langue amazighe, citée comme langue maternelle.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-048",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Le français » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "الإسبانية"
+        },
+        {
+          "id": "b",
+          "texte": "الفرنسية"
+        },
+        {
+          "id": "c",
+          "texte": "الإنجليزية"
+        },
+        {
+          "id": "d",
+          "texte": "الألمانية"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« الفرنسية » est le français. « الإنجليزية » est l’anglais.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-049",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « الإنجليزية » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le français"
+        },
+        {
+          "id": "b",
+          "texte": "L’allemand"
+        },
+        {
+          "id": "c",
+          "texte": "L’anglais"
+        },
+        {
+          "id": "d",
+          "texte": "L’italien"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« الإنجليزية » est l’anglais.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-050",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « La musique » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "الرسم"
+        },
+        {
+          "id": "b",
+          "texte": "المسرح"
+        },
+        {
+          "id": "c",
+          "texte": "القراءة"
+        },
+        {
+          "id": "d",
+          "texte": "الموسيقى"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« الموسيقى » est la musique. « الرسم » est le dessin.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-051",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « La lecture » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "القراءة"
+        },
+        {
+          "id": "b",
+          "texte": "السباحة"
+        },
+        {
+          "id": "c",
+          "texte": "الرياضة"
+        },
+        {
+          "id": "d",
+          "texte": "الكتابة"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« القراءة » est la lecture et « الكتابة » l’écriture.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-052",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « الرياضة » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le sport"
+        },
+        {
+          "id": "b",
+          "texte": "La randonnée"
+        },
+        {
+          "id": "c",
+          "texte": "Les mathématiques"
+        },
+        {
+          "id": "d",
+          "texte": "La lecture"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« الرياضة » est le sport. Les mathématiques sont « الرياضيات ».",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-053",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « La gestion du groupe » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "إدارة الوقت"
+        },
+        {
+          "id": "b",
+          "texte": "إدارة الفريق"
+        },
+        {
+          "id": "c",
+          "texte": "تنظيم الاجتماع"
+        },
+        {
+          "id": "d",
+          "texte": "إدارة الأعمال"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« الفريق » est l’équipe ou le groupe. « إدارة الوقت » est la gestion du temps.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-054",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « منظم » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Motivé"
+        },
+        {
+          "id": "b",
+          "texte": "Polyvalent"
+        },
+        {
+          "id": "c",
+          "texte": "Créatif"
+        },
+        {
+          "id": "d",
+          "texte": "Organisé"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« منظم » vient de « نظام », l’ordre. C’est une compétence du CV.",
+      "sources": [
+        {
+          "fichier": "CV.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-055",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Une demande de candidature » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "طلب استقالة"
+        },
+        {
+          "id": "b",
+          "texte": "طلب ترشح"
+        },
+        {
+          "id": "c",
+          "texte": "طلب نقل"
+        },
+        {
+          "id": "d",
+          "texte": "طلب معلومات"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« ترشح » est la candidature, et « المرشح » le candidat.",
+      "sources": [
+        {
+          "fichier": "Autour du travail.pdf",
+          "pages": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-056",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Une annonce d’appel à candidatures » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "إعلان عن وظيفة شاغرة"
+        },
+        {
+          "id": "b",
+          "texte": "مقابلة العمل"
+        },
+        {
+          "id": "c",
+          "texte": "إعلان عن طلب الترشح"
+        },
+        {
+          "id": "d",
+          "texte": "طلب وظيفة"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« الترشح » est la candidature. « طلب الترشح » est l’appel à candidatures.",
+      "sources": [
+        {
+          "fichier": "Autour du travail.pdf",
+          "pages": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-057",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « مفصلة » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Signée"
+        },
+        {
+          "id": "b",
+          "texte": "Résumée"
+        },
+        {
+          "id": "c",
+          "texte": "Manquante"
+        },
+        {
+          "id": "d",
+          "texte": "Détaillée"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« مفصلة » signifie détaillée. L’annonce demande un CV détaillé.",
+      "sources": [
+        {
+          "fichier": "Autour du travail.pdf",
+          "pages": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-058",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Des arpenteurs » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "حراس"
+        },
+        {
+          "id": "b",
+          "texte": "مساحين"
+        },
+        {
+          "id": "c",
+          "texte": "مهندسين"
+        },
+        {
+          "id": "d",
+          "texte": "بستانيين"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« مساح » est celui qui mesure les terrains, de « مساحة », la superficie.",
+      "sources": [
+        {
+          "fichier": "Autour du travail.pdf",
+          "pages": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-059",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « الإخوة المواطنين » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Les salariés étrangers"
+        },
+        {
+          "id": "b",
+          "texte": "Les élus locaux"
+        },
+        {
+          "id": "c",
+          "texte": "Les confrères ingénieurs"
+        },
+        {
+          "id": "d",
+          "texte": "Les frères citoyens"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« الإخوة » sont les frères et « المواطنين » les citoyens. La formule s’adresse aux habitants.",
+      "sources": [
+        {
+          "fichier": "Autour du travail.pdf",
+          "pages": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-060",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « جامعة النجاح الوطنية » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La mairie d’An-Najah"
+        },
+        {
+          "id": "b",
+          "texte": "L’université nationale An-Najah"
+        },
+        {
+          "id": "c",
+          "texte": "La société nationale de gaz"
+        },
+        {
+          "id": "d",
+          "texte": "L’agence nationale de l’emploi"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« جامعة » est l’université et « الوطنية » nationale.",
+      "sources": [
+        {
+          "fichier": "Autour du travail.pdf",
+          "pages": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-061",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « L’aplanissement des terrains, le règlement des litiges fonciers » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "إيجار الأراضي"
+        },
+        {
+          "id": "b",
+          "texte": "مساحة الأراضي"
+        },
+        {
+          "id": "c",
+          "texte": "بيع الأراضي"
+        },
+        {
+          "id": "d",
+          "texte": "تسوية الأراضي"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« تسوية » signifie niveler et aussi régler. « الأراضي » sont les terres.",
+      "sources": [
+        {
+          "fichier": "Autour du travail.pdf",
+          "pages": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-062",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « مشروع » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Un diplôme"
+        },
+        {
+          "id": "b",
+          "texte": "Un projet"
+        },
+        {
+          "id": "c",
+          "texte": "Une offre"
+        },
+        {
+          "id": "d",
+          "texte": "Un contrat"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« مشروع » est le projet. « المشاريع » est son pluriel.",
+      "sources": [
+        {
+          "fichier": "Autour du travail.pdf",
+          "pages": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-063",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « الكترونيك » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "L’électromécanique"
+        },
+        {
+          "id": "b",
+          "texte": "L’électricité"
+        },
+        {
+          "id": "c",
+          "texte": "L’informatique"
+        },
+        {
+          "id": "d",
+          "texte": "L’électronique"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« الكترونيك » est un emprunt : l’électronique.",
+      "sources": [
+        {
+          "fichier": "Autour du travail.pdf",
+          "pages": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-064",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « L’électricité » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "كهرباء"
+        },
+        {
+          "id": "b",
+          "texte": "الكترونيك"
+        },
+        {
+          "id": "c",
+          "texte": "اتصالات"
+        },
+        {
+          "id": "d",
+          "texte": "ميكانيك"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« كهرباء » est l’électricité.",
+      "sources": [
+        {
+          "fichier": "Autour du travail.pdf",
+          "pages": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-065",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « الكتروميكانيك » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "L’électronique"
+        },
+        {
+          "id": "b",
+          "texte": "La mécanique automobile"
+        },
+        {
+          "id": "c",
+          "texte": "L’électrotechnique"
+        },
+        {
+          "id": "d",
+          "texte": "L’électromécanique"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« الكتروميكانيك » est un emprunt formé de « الكترو » et « ميكانيك ».",
+      "sources": [
+        {
+          "fichier": "Autour du travail.pdf",
+          "pages": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-066",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « La troisième année de secondaire (terminale) » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "الثالثة جامعي"
+        },
+        {
+          "id": "b",
+          "texte": "الأولى متوسط"
+        },
+        {
+          "id": "c",
+          "texte": "الثالثة ثانوي"
+        },
+        {
+          "id": "d",
+          "texte": "الثانية ابتدائي"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« ثانوي » désigne l’enseignement secondaire et « الثالثة » la troisième année.",
+      "sources": [
+        {
+          "fichier": "Autour du travail.pdf",
+          "pages": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-067",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « أشغل » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "J’obtiens"
+        },
+        {
+          "id": "b",
+          "texte": "Je cherche"
+        },
+        {
+          "id": "c",
+          "texte": "J’occupe"
+        },
+        {
+          "id": "d",
+          "texte": "Je quitte"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« أشغل » signifie j’occupe, comme dans « المنصب الذي أشغله ».",
+      "sources": [
+        {
+          "fichier": "Autour du travail.pdf",
+          "pages": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-068",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « موافاتي » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "M’inviter"
+        },
+        {
+          "id": "b",
+          "texte": "Me recruter"
+        },
+        {
+          "id": "c",
+          "texte": "Me rembourser"
+        },
+        {
+          "id": "d",
+          "texte": "Me tenir informé, me communiquer"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« موافاة » signifie informer quelqu’un, lui transmettre.",
+      "sources": [
+        {
+          "fichier": "Autour du travail.pdf",
+          "pages": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-069",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « مراسيم تنظيمية » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Des lois organiques"
+        },
+        {
+          "id": "b",
+          "texte": "Des amendements constitutionnels"
+        },
+        {
+          "id": "c",
+          "texte": "Des arrêtés municipaux"
+        },
+        {
+          "id": "d",
+          "texte": "Des décrets réglementaires"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« مراسيم » est le pluriel de « مرسوم », décret, et « تنظيمية » réglementaires.",
+      "sources": [
+        {
+          "fichier": "juridique arabe.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-070",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Les lois de finances » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "الاعتمادات المالية"
+        },
+        {
+          "id": "b",
+          "texte": "قوانين المالية"
+        },
+        {
+          "id": "c",
+          "texte": "وزارة المالية"
+        },
+        {
+          "id": "d",
+          "texte": "القوائم المالية"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« قوانين » est le pluriel de « قانون », loi.",
+      "sources": [
+        {
+          "fichier": "juridique arabe.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-071",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « بمقتضى القانون » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Avant la loi"
+        },
+        {
+          "id": "b",
+          "texte": "Contrairement à la loi"
+        },
+        {
+          "id": "c",
+          "texte": "Vu la loi, en vertu de la loi"
+        },
+        {
+          "id": "d",
+          "texte": "Malgré la loi"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« بمقتضى » signifie en vertu de, sur le fondement de.",
+      "sources": [
+        {
+          "fichier": "juridique arabe.pdf",
+          "pages": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-072",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « مقيد في تخصيص » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Non inscrit au budget"
+        },
+        {
+          "id": "b",
+          "texte": "Prélevé sur la taxe"
+        },
+        {
+          "id": "c",
+          "texte": "Retiré de la dotation"
+        },
+        {
+          "id": "d",
+          "texte": "Applicable à la dotation"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« مقيد » signifie inscrit, imputé, et « تخصيص » la dotation.",
+      "sources": [
+        {
+          "fichier": "juridique arabe.pdf",
+          "pages": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-073",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Le montant non assigné » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "رخص الالتزام"
+        },
+        {
+          "id": "b",
+          "texte": "الاعتمادات المالية غير المخصصة"
+        },
+        {
+          "id": "c",
+          "texte": "اعتمادات الدفع المفتوحة"
+        },
+        {
+          "id": "d",
+          "texte": "نفقات غير متوقعة"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« غير المخصصة » signifie non affectées à un usage précis.",
+      "sources": [
+        {
+          "fichier": "juridique arabe.pdf",
+          "pages": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-074",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « الجدول الملحق بهذا المرسوم » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La liste des ministres"
+        },
+        {
+          "id": "b",
+          "texte": "Le registre du commerce"
+        },
+        {
+          "id": "c",
+          "texte": "L’ordre du jour annexé"
+        },
+        {
+          "id": "d",
+          "texte": "L’état annexé au présent décret"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« الملحق » signifie annexé, joint.",
+      "sources": [
+        {
+          "fichier": "juridique arabe.pdf",
+          "pages": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-075",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « يقيد » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Est supprimé"
+        },
+        {
+          "id": "b",
+          "texte": "Est publié"
+        },
+        {
+          "id": "c",
+          "texte": "Est annulé"
+        },
+        {
+          "id": "d",
+          "texte": "Est applicable à, est imputé à"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« يقيد » est le passif de « قيّد », inscrire, imputer.",
+      "sources": [
+        {
+          "fichier": "juridique arabe.pdf",
+          "pages": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-076",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « يوزع » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Est réparti"
+        },
+        {
+          "id": "b",
+          "texte": "Est fait à"
+        },
+        {
+          "id": "c",
+          "texte": "Est annulé"
+        },
+        {
+          "id": "d",
+          "texte": "Est applicable"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« يوزع » est le passif de « وزّع », répartir.",
+      "sources": [
+        {
+          "fichier": "juridique arabe.pdf",
+          "pages": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-077",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Relatif à » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "المعدل"
+        },
+        {
+          "id": "b",
+          "texte": "المتعلق"
+        },
+        {
+          "id": "c",
+          "texte": "المتمم"
+        },
+        {
+          "id": "d",
+          "texte": "المشترك"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« المتعلق بـ » signifie relatif à.",
+      "sources": [
+        {
+          "fichier": "juridique arabe.pdf",
+          "pages": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-078",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Complété » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "الملحق"
+        },
+        {
+          "id": "b",
+          "texte": "المتعلق"
+        },
+        {
+          "id": "c",
+          "texte": "المعدل"
+        },
+        {
+          "id": "d",
+          "texte": "المتمم"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« المتمم » vient de « تمم », compléter.",
+      "sources": [
+        {
+          "fichier": "juridique arabe.pdf",
+          "pages": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-079",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « موضوعة » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Retirées"
+        },
+        {
+          "id": "b",
+          "texte": "Perdues"
+        },
+        {
+          "id": "c",
+          "texte": "Mises (à la disposition)"
+        },
+        {
+          "id": "d",
+          "texte": "Signées"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« موضوعة » est le participe passif de « وضع », mettre.",
+      "sources": [
+        {
+          "fichier": "juridique arabe.pdf",
+          "pages": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-080",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Ouvertes (crédits) » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "موزعة"
+        },
+        {
+          "id": "b",
+          "texte": "ملغاة"
+        },
+        {
+          "id": "c",
+          "texte": "مغلقة"
+        },
+        {
+          "id": "d",
+          "texte": "مفتوحة"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« مفتوحة » est le participe passif de « فتح », ouvrir.",
+      "sources": [
+        {
+          "fichier": "juridique arabe.pdf",
+          "pages": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-081",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « وزارة الداخلية » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le ministère de la Justice"
+        },
+        {
+          "id": "b",
+          "texte": "Le ministère de la Défense"
+        },
+        {
+          "id": "c",
+          "texte": "Le ministère de l’Intérieur"
+        },
+        {
+          "id": "d",
+          "texte": "Le ministère des Finances"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« الداخلية » est l’intérieur.",
+      "sources": [
+        {
+          "fichier": "rédaction administrative.pdf",
+          "pages": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-082",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Le ministère des finances » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "وزارة العدل"
+        },
+        {
+          "id": "b",
+          "texte": "وزارة الثقافة"
+        },
+        {
+          "id": "c",
+          "texte": "وزارة المالية"
+        },
+        {
+          "id": "d",
+          "texte": "وزارة الدفاع"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« المالية » sont les finances.",
+      "sources": [
+        {
+          "fichier": "rédaction administrative.pdf",
+          "pages": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-083",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Le ministère de l’éducation (nationale) » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "وزارة التربية والتعليم"
+        },
+        {
+          "id": "b",
+          "texte": "وزارة الثقافة"
+        },
+        {
+          "id": "c",
+          "texte": "وزارة الداخلية"
+        },
+        {
+          "id": "d",
+          "texte": "وزارة التعليم العالي والبحث العلمي"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« التربية والتعليم » est l’éducation et l’enseignement. L’enseignement supérieur est « التعليم العالي ».",
+      "sources": [
+        {
+          "fichier": "rédaction administrative.pdf",
+          "pages": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-084",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « وزارة الدفاع » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le ministère de l’Intérieur"
+        },
+        {
+          "id": "b",
+          "texte": "Le ministère de la Justice"
+        },
+        {
+          "id": "c",
+          "texte": "Le ministère de la Défense"
+        },
+        {
+          "id": "d",
+          "texte": "Le ministère de la Culture"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« الدفاع » est la défense.",
+      "sources": [
+        {
+          "fichier": "rédaction administrative.pdf",
+          "pages": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-085",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « جامعة » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Une université"
+        },
+        {
+          "id": "b",
+          "texte": "Un office"
+        },
+        {
+          "id": "c",
+          "texte": "Une direction"
+        },
+        {
+          "id": "d",
+          "texte": "Un secrétariat"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« جامعة » est l’université.",
+      "sources": [
+        {
+          "fichier": "rédaction administrative.pdf",
+          "pages": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-086",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « مديرية » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "La direction (service)"
+        },
+        {
+          "id": "b",
+          "texte": "Le cabinet ministériel"
+        },
+        {
+          "id": "c",
+          "texte": "L’université"
+        },
+        {
+          "id": "d",
+          "texte": "Le secrétariat"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« مديرية » est la direction, dirigée par un « مدير ».",
+      "sources": [
+        {
+          "fichier": "rédaction administrative.pdf",
+          "pages": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-087",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « L’office (organisme) » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "جامعة"
+        },
+        {
+          "id": "b",
+          "texte": "وزارة"
+        },
+        {
+          "id": "c",
+          "texte": "ديوان"
+        },
+        {
+          "id": "d",
+          "texte": "قسم"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« ديوان » est ici un office, comme l’Office de développement du Sud.",
+      "sources": [
+        {
+          "fichier": "rédaction administrative.pdf",
+          "pages": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-088",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « كافة المستخدمين » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "L’ensemble des usagers"
+        },
+        {
+          "id": "b",
+          "texte": "Les agents de sécurité"
+        },
+        {
+          "id": "c",
+          "texte": "Les seuls responsables"
+        },
+        {
+          "id": "d",
+          "texte": "Les usagers étrangers"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« كافة » signifie l’ensemble de et « المستخدمين » les utilisateurs, usagers.",
+      "sources": [
+        {
+          "fichier": "rédaction administrative.pdf",
+          "pages": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-089",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Le conseiller » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "المقرر"
+        },
+        {
+          "id": "b",
+          "texte": "الوزير"
+        },
+        {
+          "id": "c",
+          "texte": "المستشار"
+        },
+        {
+          "id": "d",
+          "texte": "الأمين العام"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« المستشار » est le conseiller, de « استشارة », la consultation.",
+      "sources": [
+        {
+          "fichier": "rédaction administrative.pdf",
+          "pages": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-090",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « الأمين العام » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le président"
+        },
+        {
+          "id": "b",
+          "texte": "Le secrétaire général"
+        },
+        {
+          "id": "c",
+          "texte": "Le directeur général"
+        },
+        {
+          "id": "d",
+          "texte": "Le trésorier"
+        }
+      ],
+      "bonnes_reponses": [
+        "b"
+      ],
+      "explication": "« الأمين العام » est le secrétaire général.",
+      "sources": [
+        {
+          "fichier": "rédaction administrative.pdf",
+          "pages": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-091",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « La lutte contre le coronavirus » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "الوقاية من الأمراض"
+        },
+        {
+          "id": "b",
+          "texte": "عدم التمديد"
+        },
+        {
+          "id": "c",
+          "texte": "تفشي فيروس كورونا"
+        },
+        {
+          "id": "d",
+          "texte": "مجابهة فيروس كورونا"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« مجابهة » est le fait d’affronter, de lutter contre.",
+      "sources": [
+        {
+          "fichier": "rédaction administrative.pdf",
+          "pages": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-092",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Que signifie « تم إقراره » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "A été rédigé"
+        },
+        {
+          "id": "b",
+          "texte": "A été reporté"
+        },
+        {
+          "id": "c",
+          "texte": "A été annulé"
+        },
+        {
+          "id": "d",
+          "texte": "A été décidé et maintenu"
+        }
+      ],
+      "bonnes_reponses": [
+        "d"
+      ],
+      "explication": "« تم إقراره » : il a été adopté, approuvé.",
+      "sources": [
+        {
+          "fichier": "rédaction administrative.pdf",
+          "pages": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-093",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « La séance de l’après-midi » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "راحة أسبوعية"
+        },
+        {
+          "id": "b",
+          "texte": "حصة صباحية"
+        },
+        {
+          "id": "c",
+          "texte": "حصة بعد الزوال"
+        },
+        {
+          "id": "d",
+          "texte": "حصة مسائية متأخرة"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« بعد الزوال » signifie après midi.",
+      "sources": [
+        {
+          "fichier": "rédaction administrative.pdf",
+          "pages": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-094",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Sont programmés officiellement » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "توثق"
+        },
+        {
+          "id": "b",
+          "texte": "تلغى"
+        },
+        {
+          "id": "c",
+          "texte": "تمدد"
+        },
+        {
+          "id": "d",
+          "texte": "تؤجل"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« توثق » est mot à mot sont documentés, enregistrés officiellement.",
+      "sources": [
+        {
+          "fichier": "rédaction administrative.pdf",
+          "pages": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-095",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Le nombre de jours restant (compté) » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "الأيام المحتسبة"
+        },
+        {
+          "id": "b",
+          "texte": "الأيام المتأخرة"
+        },
+        {
+          "id": "c",
+          "texte": "العطل السنوية"
+        },
+        {
+          "id": "d",
+          "texte": "الأيام الرسمية"
+        }
+      ],
+      "bonnes_reponses": [
+        "a"
+      ],
+      "explication": "« المحتسبة » signifie comptabilisés.",
+      "sources": [
+        {
+          "fichier": "rédaction administrative.pdf",
+          "pages": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-c7-096",
+      "cours": 7,
+      "theme": "Vocabulaire",
+      "type": "unique",
+      "question": "Comment dit-on en arabe « Selon les conditions citées » ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "خلافا للشروط المنصوص عليها"
+        },
+        {
+          "id": "b",
+          "texte": "دون شروط مسبقة"
+        },
+        {
+          "id": "c",
+          "texte": "حسب الشروط المنصوص عليها"
+        },
+        {
+          "id": "d",
+          "texte": "بعد إلغاء الشروط"
+        }
+      ],
+      "bonnes_reponses": [
+        "c"
+      ],
+      "explication": "« المنصوص عليها » signifie stipulées, citées dans le texte.",
+      "sources": [
+        {
+          "fichier": "Contrats et transactions commerciales.pdf",
+          "pages": [
+            "22"
+          ]
+        }
       ]
     }
   ],
