@@ -114,7 +114,7 @@ legend {
   border-color: var(--choisi-bord);
   background: var(--choisi);
 }
-/* Une couleur par matière, reprise de la frise ou des zelliges. Le cycle recommence à la sixième. */
+/* Une couleur par matière, reprise de la frise ou des zelliges. Le cycle recommence à la septième. */
 .matieres {
   gap: 12px;
 }
@@ -124,17 +124,20 @@ legend {
   border-color: var(--teinte);
   font-weight: 600;
 }
-.matieres .option:nth-child(5n + 2) {
+.matieres .option:nth-child(6n + 2) {
   --teinte: #ee7a5a;
 }
-.matieres .option:nth-child(5n + 3) {
+.matieres .option:nth-child(6n + 3) {
   --teinte: #8fd0b4;
 }
-.matieres .option:nth-child(5n + 4) {
+.matieres .option:nth-child(6n + 4) {
   --teinte: #8db8e6;
 }
-.matieres .option:nth-child(5n + 5) {
+.matieres .option:nth-child(6n + 5) {
   --teinte: #cfa3c4;
+}
+.matieres .option:nth-child(6n + 6) {
+  --teinte: #c2d95f;
 }
 .matieres .option:has(:checked) {
   box-shadow:
@@ -308,6 +311,14 @@ h2:focus {
 .choix .mauvais b {
   background: var(--ko) !important;
   border-color: var(--ko) !important;
+}
+.choix .arabe {
+  font-size: 1.35em;
+  line-height: 1.6;
+}
+.correction .arabe {
+  font-size: 1.1em;
+  line-height: 1.75;
 }
 .correction {
   border-radius: 10px;
