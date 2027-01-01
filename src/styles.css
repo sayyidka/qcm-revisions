@@ -309,6 +309,14 @@ h2:focus {
   background: var(--ko) !important;
   border-color: var(--ko) !important;
 }
+.choix .arabe {
+  font-size: 1.35em;
+  line-height: 1.6;
+}
+.correction .arabe {
+  font-size: 1.1em;
+  line-height: 1.75;
+}
 .correction {
   border-radius: 10px;
   padding: 14px 18px;

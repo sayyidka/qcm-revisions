@@ -19,6 +19,9 @@ interface Props {
   onQuitter: () => void
 }
 
+/** Les voyelles arabes se lisent mal à la taille du texte français. */
+const ARABE = /[\u0600-\u06ff]/
+
 export default function Quiz(props: Props) {
   const { question, reponse, position, total, justes } = props
   const [selection, setSelection] = useState<string[]>([])
@@ -93,6 +96,7 @@ export default function Quiz(props: Props) {
           aria-labelledby={question.passage ? 'question passage' : 'question'}
         >
           {props.ordre.map((id, i) => {
+            const texte = question.choix.find((c) => c.id === id)!.texte
             const choisi = choisis.includes(id)
             const bon = question.bonnes_reponses.includes(id)
             const etat = !corrigee ? '' : bon ? 'bon' : choisi ? 'mauvais' : ''
@@ -107,7 +111,7 @@ export default function Quiz(props: Props) {
               >
                 <b>{i + 1}</b>
                 <span>
-                  <bdi>{question.choix.find((c) => c.id === id)!.texte}</bdi>
+                  <bdi className={ARABE.test(texte) ? 'arabe' : undefined}>{texte}</bdi>
                 </span>
                 {etat && (
                   <em>{!bon ? 'Ta réponse' : multiple && !choisi ? 'Oubliée' : 'Bonne réponse'}</em>
@@ -120,7 +124,9 @@ export default function Quiz(props: Props) {
           {corrigee && (
             <div className={`correction ${juste ? 'juste' : ''}`}>
               <strong>{juste ? 'Bonne réponse' : 'Mauvaise réponse'}</strong>
-              <p>{question.explication}</p>
+              <p className={ARABE.test(question.explication) ? 'arabe' : undefined}>
+                {question.explication}
+              </p>
               <p className="note">
                 À relire : {texteSources(props.sources)}
               </p>
