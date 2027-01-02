@@ -63,5 +63,5 @@ export function sourcesDe(matiere: Matiere, question: Question): Source[] {
 }
 
 export function texteSources(sources: readonly Source[]): string {
-  return sources.map((s) => `${s.fichier}, ${textePages(s.pages)}`).join(' ; ')
+  return sources.map((s) => (s.pages ? `${s.fichier}, ${textePages(s.pages)}` : s.fichier)).join(' ; ')
 }

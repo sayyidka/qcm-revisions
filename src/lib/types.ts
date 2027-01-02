@@ -5,10 +5,10 @@ export interface Choix {
   texte: string
 }
 
-/** Pages à relire dans un PDF. */
+/** Document à relire. `pages` est absent pour un fichier Word, dont la pagination varie. */
 export interface Source {
   fichier: string
-  pages: number[]
+  pages?: number[]
 }
 
 export interface Question {

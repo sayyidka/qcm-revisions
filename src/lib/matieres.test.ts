@@ -9,8 +9,8 @@ const matieres = await chargerMatieres()
 function verifierSources(id: string, sources: Source[] = []) {
   expect(sources.length, id).toBeGreaterThan(0)
   for (const s of sources) {
-    expect(s.fichier, id).toMatch(/\S\.pdf$/)
-    expect(s.pages.length, id).toBeGreaterThan(0)
+    expect(s.fichier, id).toMatch(/\S\.(pdf|docx)$/)
+    if (s.fichier.endsWith('.pdf')) expect(s.pages?.length, id).toBeGreaterThan(0)
   }
 }
 
